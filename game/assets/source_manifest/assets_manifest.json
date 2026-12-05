@@ -1,0 +1,15 @@
+{
+  "audio": [
+    {"id": "cue_title", "status": "placeholder_missing_ok", "rights": "internal placeholder"},
+    {"id": "cue_dustcourt", "status": "placeholder_missing_ok", "rights": "internal placeholder"},
+    {"id": "cue_ivy_lake", "status": "placeholder_missing_ok", "rights": "internal placeholder"},
+    {"id": "cue_route_dustcourt_verge", "status": "placeholder_missing_ok", "rights": "internal placeholder"},
+    {"id": "cue_route_ivy_causeway", "status": "placeholder_missing_ok", "rights": "internal placeholder"},
+    {"id": "cue_spillwalk_spur", "status": "placeholder_missing_ok", "rights": "internal placeholder"},
+    {"id": "cue_bell_spec_archive", "status": "placeholder_missing_ok", "rights": "internal placeholder"},
+    {"id": "cue_false_care_ward", "status": "placeholder_missing_ok", "rights": "internal placeholder"},
+    {"id": "cue_decomposition_town", "status": "placeholder_missing_ok", "rights": "internal placeholder"},
+    {"id": "cue_final_descent", "status": "placeholder_missing_ok", "rights": "internal placeholder"},
+    {"id": "cue_low_battery_layer", "status": "placeholder_missing_ok", "rights": "internal placeholder"}
+  ]
+}

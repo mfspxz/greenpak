@@ -1,0 +1,83 @@
+[
+  {
+    "id": "dust_belt",
+    "display_name": "Dust Belt",
+    "role": "tutorial rot / roadside custody / battery desperation",
+    "truth_mode": "handheld lie over immediate resource panic",
+    "pressure_focus": ["battery", "slime", "attention"],
+    "faction_focus": ["dll_do"],
+    "map_ids": ["dustcourt", "dustcourt_verge", "spillwalk"]
+  },
+  {
+    "id": "ivy_basin",
+    "display_name": "Ivy Basin",
+    "role": "deceptive relief / false-care escalation",
+    "truth_mode": "cleaner shell, worse dependency",
+    "pressure_focus": ["battery", "attention", "vanity"],
+    "faction_focus": ["cd_ease_attendant"],
+    "map_ids": ["ivy_lake", "ivy_causeway"]
+  },
+  {
+    "id": "bell_archive_district",
+    "display_name": "Bell Archive District",
+    "role": "records / relic custody / false order",
+    "truth_mode": "catalog logic trying to own Mia",
+    "pressure_focus": ["bugs", "slime", "shame"],
+    "faction_focus": ["receipt_warden", "bell_archive_keeper"],
+    "map_ids": ["bell_spec_archive_entry", "bell_spec_archive_stacks", "bell_spec_archive_relic"]
+  },
+  {
+    "id": "decomposition_town",
+    "display_name": "Decomposition Town",
+    "role": "rot-loop civic corpse / antihero rematch / false safety",
+    "truth_mode": "installed-world civic collapse",
+    "pressure_focus": ["sanity", "shame", "battery"],
+    "faction_focus": ["drippy"],
+    "map_ids": ["decomposition_town"]
+  },
+  {
+    "id": "leisure_rot_corridor",
+    "display_name": "Leisure Rot Corridor",
+    "role": "club / resort / motel vice-space pressure routes",
+    "truth_mode": "hospitality as predation",
+    "pressure_focus": ["attention", "vanity", "battery"],
+    "faction_focus": ["master_quef"],
+    "map_ids": ["spillwalk_spur"]
+  },
+  {
+    "id": "false_care_chain",
+    "display_name": "False Care Chain",
+    "role": "wellness fraud / soothing dependency spaces",
+    "truth_mode": "relief that deepens custody",
+    "pressure_focus": ["attention", "vanity", "slime"],
+    "faction_focus": ["cd_ease_attendant"],
+    "map_ids": ["false_care_ward"]
+  },
+  {
+    "id": "signal_swamp",
+    "display_name": "Signal Swamp",
+    "role": "broadcast/static/music infection region",
+    "truth_mode": "signal possession and ad-haunting",
+    "pressure_focus": ["sanity", "attention", "shell_corruption"],
+    "faction_focus": ["8trackmarx", "cumdumstar_gz"],
+    "map_ids": []
+  },
+  {
+    "id": "final_descent_world",
+    "display_name": "Final Descent World",
+    "role": "no-return terminal custody spaces",
+    "truth_mode": "the shell has already won",
+    "pressure_focus": ["battery", "shame", "sanity", "stalked"],
+    "faction_focus": ["drippy", "stalker_redditor"],
+    "map_ids": ["final_descent_world", "final_descent_loop_a", "final_descent_loop_b"]
+  },
+  {
+    "id": "oracle_tarotte",
+    "display_name": "Twasn't Organic Oracle Tarotte",
+    "role": "truth machinery / recursion court / NG+ seed region",
+    "truth_mode": "the lie becomes sacred and then loops itself",
+    "pressure_focus": ["sanity", "shell_corruption", "battery", "vanity"],
+    "faction_focus": ["oracle_tarotte_nexus", "cooter_cache_guard", "freaky_beef_beak"],
+    "map_ids": ["oracle_threshold", "oracle_atrium", "tarotte_engine", "installed_womb", "truth_static_court", "ng_plus_foyer"]
+  }
+]

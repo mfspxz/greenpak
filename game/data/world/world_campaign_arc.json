@@ -1,0 +1,117 @@
+{
+  "campaign_id": "miazahole_green_pak_full",
+  "max_level": 69,
+  "new_game_plus_enabled": true,
+  "acts": [
+    {
+      "id": "act_0_green_boot",
+      "display_name": "Green Boot",
+      "chapter_range": [1, 1],
+      "maps": ["dustcourt", "dustcourt_verge"],
+      "required_flags": [],
+      "boss_ids": ["dustcourt_rival", "dll_do"],
+      "relic_ids": [],
+      "story_focus": "Mia boots the Green Pak under battery shame and learns the first custody loop.",
+      "unlocks_next_act_on": ["dustcourt_verge_clear", "dll_do_cleared"]
+    },
+    {
+      "id": "act_1_battery_lie",
+      "display_name": "Battery Lie",
+      "chapter_range": [2, 3],
+      "maps": ["ivy_lake", "ivy_causeway", "spillwalk_spur"],
+      "required_flags": ["dustcourt_verge_clear"],
+      "boss_ids": ["ivy_lake_roamer", "master_quef", "spillwalk_broker"],
+      "relic_ids": [],
+      "story_focus": "The world opens by pretending to stabilize, but every new lane attaches a new debt.",
+      "unlocks_next_act_on": ["master_quef_seen", "spillwalk_broker_cleared"]
+    },
+    {
+      "id": "act_2_false_care",
+      "display_name": "False Care",
+      "chapter_range": [4, 4],
+      "maps": ["false_care_ward", "cd_ease_aftercare", "saline_chapel"],
+      "required_flags": ["ivy_lake_checkpoint_seen"],
+      "boss_ids": ["cd_ease_attendant", "false_care_nurse", "quef_bouncer"],
+      "relic_ids": [],
+      "story_focus": "Soothing spaces sell recovery, but every cure deepens ownership.",
+      "unlocks_next_act_on": ["false_care_nurse_cleared", "quef_bouncer_cleared"]
+    },
+    {
+      "id": "act_3_archive_custody",
+      "display_name": "Archive Custody",
+      "chapter_range": [5, 6],
+      "maps": ["bell_spec_archive_entry", "bell_spec_archive_stacks", "bell_spec_archive_annex", "bell_spec_archive_relic"],
+      "required_flags": ["archive_switch_on"],
+      "boss_ids": ["bell_archive_keeper", "receipt_warden"],
+      "relic_ids": ["receipt_fang"],
+      "story_focus": "The archive tries to render Mia into paperwork and turn the cartridge into a custody engine.",
+      "unlocks_next_act_on": ["receipt_fang_acquired"]
+    },
+    {
+      "id": "act_4_decomposition_town",
+      "display_name": "Decomposition Town",
+      "chapter_range": [7, 8],
+      "maps": ["decomposition_town", "mourner_tramline", "relapse_square", "drippy_shed"],
+      "required_flags": ["receipt_fang_acquired"],
+      "boss_ids": ["drippy_miniboss", "dll_do_recall"],
+      "relic_ids": [],
+      "story_focus": "The midpoint town is a rotting loop where Drippy becomes structural instead of comic.",
+      "unlocks_next_act_on": ["drippy_miniboss_cleared", "dll_do_recall_cleared"]
+    },
+    {
+      "id": "act_5_signal_swamp",
+      "display_name": "Signal Swamp",
+      "chapter_range": [9, 10],
+      "maps": ["signal_swamp_boardwalk", "adstatic_marsh", "cumdumstar_gz_studio", "8trackmarx_stage"],
+      "required_flags": ["decomposition_terminal_seen"],
+      "boss_ids": ["cumdumstar_gz", "8trackmarx"],
+      "relic_ids": ["static_needle"],
+      "story_focus": "Broadcast infection and ad-haunted reality replace stable narration.",
+      "unlocks_next_act_on": ["signal_swamp_cleared"]
+    },
+    {
+      "id": "act_6_leisure_collapse",
+      "display_name": "Leisure Collapse",
+      "chapter_range": [11, 12],
+      "maps": ["pen15_klubs_lobby", "master_quef_floor", "motel_runnel", "lounge_cartilage_walk"],
+      "required_flags": ["signal_swamp_cleared"],
+      "boss_ids": ["master_quef_rematch", "ballsackian_lounge_lizard_wheezle"],
+      "relic_ids": ["club_tally"],
+      "story_focus": "Hospitality and vice-space become terminal predation engines.",
+      "unlocks_next_act_on": ["master_quef_rematch_cleared"]
+    },
+    {
+      "id": "act_7_death_point",
+      "display_name": "Death Point",
+      "chapter_range": [13, 14],
+      "maps": ["death_point_gate", "final_descent_world", "final_descent_loop_a", "final_descent_loop_b"],
+      "required_flags": ["death_point_crossed"],
+      "boss_ids": ["drippy_rematch", "oracle_tarotte_threshold"],
+      "relic_ids": [],
+      "story_focus": "After the point of no return, recovery dies and loops only shrink.",
+      "unlocks_next_act_on": ["drippy_rematch_cleared", "oracle_threshold_breached"]
+    },
+    {
+      "id": "act_8_oracle_tarotte",
+      "display_name": "Oracle Tarotte",
+      "chapter_range": [15, 16],
+      "maps": ["oracle_atrium", "tarotte_engine", "installed_womb", "truth_static_court"],
+      "required_flags": ["oracle_threshold_breached"],
+      "boss_ids": ["cooter_cache_guard", "freaky_beef_beak", "oracle_tarotte_nexus", "mia_installed_truth"],
+      "relic_ids": ["installed_sigil"],
+      "story_focus": "The TWASN'T Organic Oracle Tarotte reveals itself as a prediction lattice that installs Mia into the cartridge.",
+      "unlocks_next_act_on": ["mia_installed_truth_cleared"]
+    },
+    {
+      "id": "act_9_new_game_plus",
+      "display_name": "New Game Plus",
+      "chapter_range": [17, 17],
+      "maps": ["ng_plus_foyer"],
+      "required_flags": ["mia_installed_truth_cleared", "memorial_written"],
+      "boss_ids": ["pissinghoe_glitch", "sidepiece_oracles", "installed_mia_loop"],
+      "relic_ids": [],
+      "story_focus": "The completed cartridge becomes a recursive custody world where the player lives with Mia as resident intelligence.",
+      "unlocks_next_act_on": ["new_game_plus_started"]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "bell_spec_archive",
+    "name": "Bell Spec Archive",
+    "theme": "sound-puzzle library",
+    "floors": 3,
+    "boss_id": "receipt_warden",
+    "gimmick": "panel_toggle"
+  }
+]

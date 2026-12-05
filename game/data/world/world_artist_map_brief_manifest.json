@@ -1,0 +1,824 @@
+{
+    "maps":  [
+                 {
+                     "map_id":  "dustcourt",
+                     "region_id":  "dust_belt",
+                     "production_status":  "live",
+                     "screen_class":  "handheld_town",
+                     "mood_key":  "starter grime",
+                     "story_act":  "act_0_green_boot",
+                     "boss_anchor":  "dll_do",
+                     "encounter_density":  "none",
+                     "required_landmarks":  [
+                                                "battery kiosk",
+                                                "tutorial sign",
+                                                "custody gate alley"
+                                            ],
+                     "tile_set_direction":  "readable dirt-town with toxic green shell bleed",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "shell vignette"
+                                      ],
+                     "music_cue":  "cue_dustcourt"
+                 },
+                 {
+                     "map_id":  "spillwalk_spur",
+                     "region_id":  "leisure_rot_corridor",
+                     "production_status":  "live",
+                     "screen_class":  "route_leisure_rot",
+                     "mood_key":  "service-boardwalk collapse",
+                     "story_act":  "act_1_battery_lie",
+                     "boss_anchor":  "spillwalk_broker",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "spill kiosk",
+                                                "broken lounge signage",
+                                                "boardwalk choke"
+                                            ],
+                     "tile_set_direction":  "rotting resort edge with handheld readability",
+                     "fx_direction":  [
+                                          "wet sheen",
+                                          "signal noise"
+                                      ],
+                     "music_cue":  "cue_spillwalk_spur"
+                 },
+                 {
+                     "map_id":  "false_care_ward",
+                     "region_id":  "false_care_chain",
+                     "production_status":  "live",
+                     "screen_class":  "venue_false_care",
+                     "mood_key":  "clinic-spa contamination",
+                     "story_act":  "act_2_false_care",
+                     "boss_anchor":  "cd_ease_attendant",
+                     "encounter_density":  "low",
+                     "required_landmarks":  [
+                                                "rest pod",
+                                                "curtain bay",
+                                                "chemical cart"
+                                            ],
+                     "tile_set_direction":  "sterile lies over gross substrate",
+                     "fx_direction":  [
+                                          "soft pulse",
+                                          "syrup drip"
+                                      ],
+                     "music_cue":  "cue_false_care_ward"
+                 },
+                 {
+                     "map_id":  "cumdumstar_gz_studio",
+                     "region_id":  "signal_swamp",
+                     "production_status":  "planned",
+                     "screen_class":  "broadcast_breach",
+                     "mood_key":  "idol signal rot",
+                     "story_act":  "act_5_signal_swamp",
+                     "boss_anchor":  "cumdumstar_gz",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "stage lens",
+                                                "recording pit",
+                                                "broadcast mirror wall"
+                                            ],
+                     "tile_set_direction":  "cheap celebrity studio melting into wet swamp electronics",
+                     "fx_direction":  [
+                                          "CRT banding",
+                                          "ad shimmer",
+                                          "glitch bloom"
+                                      ],
+                     "music_cue":  "cue_cumdumstar_gz"
+                 },
+                 {
+                     "map_id":  "oracle_threshold",
+                     "region_id":  "oracle_tarotte",
+                     "production_status":  "planned",
+                     "screen_class":  "truth_gate",
+                     "mood_key":  "no-return oracle gate",
+                     "story_act":  "act_7_death_point",
+                     "boss_anchor":  "oracle_tarotte_threshold",
+                     "encounter_density":  "low",
+                     "required_landmarks":  [
+                                                "gate seam",
+                                                "warning altar",
+                                                "memory spill floor"
+                                            ],
+                     "tile_set_direction":  "formal threshold geometry with failing organic edge detail",
+                     "fx_direction":  [
+                                          "white flicker",
+                                          "green core leak"
+                                      ],
+                     "music_cue":  "cue_oracle_threshold"
+                 },
+                 {
+                     "map_id":  "installed_womb",
+                     "region_id":  "oracle_tarotte",
+                     "production_status":  "planned",
+                     "screen_class":  "final_truth_arena",
+                     "mood_key":  "installed self",
+                     "story_act":  "act_8_oracle_tarotte",
+                     "boss_anchor":  "mia_installed_truth",
+                     "encounter_density":  "boss_only",
+                     "required_landmarks":  [
+                                                "truth cradle",
+                                                "shell cavity",
+                                                "static halo"
+                                            ],
+                     "tile_set_direction":  "the only place allowed to feel almost sacred before collapsing",
+                     "fx_direction":  [
+                                          "high contrast pulses",
+                                          "slime halo",
+                                          "memory tearing"
+                                      ],
+                     "music_cue":  "cue_mia_installed_truth"
+                 },
+                 {
+                     "map_id":  "ng_plus_foyer",
+                     "region_id":  "oracle_tarotte",
+                     "production_status":  "planned",
+                     "screen_class":  "new_game_plus_boot",
+                     "mood_key":  "familiar wrongness",
+                     "story_act":  "act_9_new_game_plus",
+                     "boss_anchor":  "pissinghoe_glitch",
+                     "encounter_density":  "low",
+                     "required_landmarks":  [
+                                                "mirrored title frame",
+                                                "foyer arch",
+                                                "loop prompt"
+                                            ],
+                     "tile_set_direction":  "boot-screen déjà vu with wrong colors and inverted trust cues",
+                     "fx_direction":  [
+                                          "echo scanline",
+                                          "title shell ghosting"
+                                      ],
+                     "music_cue":  "cue_new_game_plus"
+                 },
+                 {
+                     "map_id":  "dustcourt_verge",
+                     "region_id":  "dust_belt",
+                     "production_status":  "live",
+                     "screen_class":  "route_dust_belt",
+                     "mood_key":  "starter grime",
+                     "story_act":  "act_0_green_boot",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "readable curb-rot with green shell bleed",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_dustcourt"
+                 },
+                 {
+                     "map_id":  "dustcourt_pumpyard",
+                     "region_id":  "dust_belt",
+                     "production_status":  "planned",
+                     "screen_class":  "route_dust_belt",
+                     "mood_key":  "starter grime",
+                     "story_act":  "act_1_battery_lie",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "readable curb-rot with green shell bleed",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_dustcourt"
+                 },
+                 {
+                     "map_id":  "sump_service_cut",
+                     "region_id":  "dust_belt",
+                     "production_status":  "planned",
+                     "screen_class":  "route_dust_belt",
+                     "mood_key":  "starter grime",
+                     "story_act":  "act_1_battery_lie",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "readable curb-rot with green shell bleed",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_dustcourt"
+                 },
+                 {
+                     "map_id":  "ivy_lake",
+                     "region_id":  "ivy_basin",
+                     "production_status":  "live",
+                     "screen_class":  "handheld_town",
+                     "mood_key":  "deceptive relief",
+                     "story_act":  "act_1_battery_lie",
+                     "boss_anchor":  "",
+                     "encounter_density":  "none",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "cleaner shell over damp weed creep",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_ivy_lake"
+                 },
+                 {
+                     "map_id":  "ivy_causeway",
+                     "region_id":  "ivy_basin",
+                     "production_status":  "live",
+                     "screen_class":  "route_ivy_basin",
+                     "mood_key":  "deceptive relief",
+                     "story_act":  "act_1_battery_lie",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "cleaner shell over damp weed creep",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_ivy_lake"
+                 },
+                 {
+                     "map_id":  "algae_service_cut",
+                     "region_id":  "ivy_basin",
+                     "production_status":  "planned",
+                     "screen_class":  "route_ivy_basin",
+                     "mood_key":  "deceptive relief",
+                     "story_act":  "act_1_battery_lie",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "cleaner shell over damp weed creep",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_ivy_lake"
+                 },
+                 {
+                     "map_id":  "cd_ease_aftercare",
+                     "region_id":  "false_care_chain",
+                     "production_status":  "planned",
+                     "screen_class":  "dungeon_false_care_chain",
+                     "mood_key":  "sterile dependence",
+                     "story_act":  "act_2_false_care",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "clinic-spa lies with soft contamination",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "soft pulse",
+                                          "syrup drip"
+                                      ],
+                     "music_cue":  "cue_false_care_ward"
+                 },
+                 {
+                     "map_id":  "saline_chapel",
+                     "region_id":  "false_care_chain",
+                     "production_status":  "planned",
+                     "screen_class":  "dungeon_false_care_chain",
+                     "mood_key":  "sterile dependence",
+                     "story_act":  "act_2_false_care",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "clinic-spa lies with soft contamination",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "soft pulse",
+                                          "syrup drip"
+                                      ],
+                     "music_cue":  "cue_false_care_ward"
+                 },
+                 {
+                     "map_id":  "bell_spec_archive_entry",
+                     "region_id":  "bell_archive_district",
+                     "production_status":  "live",
+                     "screen_class":  "dungeon_bell_archive_district",
+                     "mood_key":  "catalog rot",
+                     "story_act":  "act_3_archive_custody",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "record stacks and blue-gray custody metal",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_bell_spec_archive"
+                 },
+                 {
+                     "map_id":  "bell_spec_archive_stacks",
+                     "region_id":  "bell_archive_district",
+                     "production_status":  "live",
+                     "screen_class":  "dungeon_bell_archive_district",
+                     "mood_key":  "catalog rot",
+                     "story_act":  "act_3_archive_custody",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "record stacks and blue-gray custody metal",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_bell_spec_archive"
+                 },
+                 {
+                     "map_id":  "bell_spec_archive_annex",
+                     "region_id":  "bell_archive_district",
+                     "production_status":  "planned",
+                     "screen_class":  "dungeon_bell_archive_district",
+                     "mood_key":  "catalog rot",
+                     "story_act":  "act_3_archive_custody",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "record stacks and blue-gray custody metal",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_bell_spec_archive"
+                 },
+                 {
+                     "map_id":  "bell_spec_archive_relic",
+                     "region_id":  "bell_archive_district",
+                     "production_status":  "live",
+                     "screen_class":  "dungeon_bell_archive_district",
+                     "mood_key":  "catalog rot",
+                     "story_act":  "act_3_archive_custody",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "record stacks and blue-gray custody metal",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_bell_spec_archive"
+                 },
+                 {
+                     "map_id":  "receipt_furnace",
+                     "region_id":  "bell_archive_district",
+                     "production_status":  "planned",
+                     "screen_class":  "boss_bell_archive_district",
+                     "mood_key":  "catalog rot",
+                     "story_act":  "act_3_archive_custody",
+                     "boss_anchor":  "",
+                     "encounter_density":  "boss_only",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "record stacks and blue-gray custody metal",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "focus vignette",
+                                          "battle breach cue"
+                                      ],
+                     "music_cue":  "cue_bell_spec_archive"
+                 },
+                 {
+                     "map_id":  "decomposition_town",
+                     "region_id":  "decomposition_town",
+                     "production_status":  "live",
+                     "screen_class":  "handheld_town",
+                     "mood_key":  "civic corpse",
+                     "story_act":  "act_4_decomposition_town",
+                     "boss_anchor":  "",
+                     "encounter_density":  "none",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "civic decay and exhausted concrete",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_decomposition_town"
+                 },
+                 {
+                     "map_id":  "mourner_tramline",
+                     "region_id":  "decomposition_town",
+                     "production_status":  "planned",
+                     "screen_class":  "route_decomposition_town",
+                     "mood_key":  "civic corpse",
+                     "story_act":  "act_4_decomposition_town",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "civic decay and exhausted concrete",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_decomposition_town"
+                 },
+                 {
+                     "map_id":  "relapse_square",
+                     "region_id":  "decomposition_town",
+                     "production_status":  "planned",
+                     "screen_class":  "handheld_town",
+                     "mood_key":  "civic corpse",
+                     "story_act":  "act_4_decomposition_town",
+                     "boss_anchor":  "",
+                     "encounter_density":  "none",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "civic decay and exhausted concrete",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_decomposition_town"
+                 },
+                 {
+                     "map_id":  "drippy_shed",
+                     "region_id":  "decomposition_town",
+                     "production_status":  "planned",
+                     "screen_class":  "boss_decomposition_town",
+                     "mood_key":  "civic corpse",
+                     "story_act":  "act_4_decomposition_town",
+                     "boss_anchor":  "",
+                     "encounter_density":  "boss_only",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "civic decay and exhausted concrete",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "focus vignette",
+                                          "battle breach cue"
+                                      ],
+                     "music_cue":  "cue_decomposition_town"
+                 },
+                 {
+                     "map_id":  "signal_swamp_boardwalk",
+                     "region_id":  "signal_swamp",
+                     "production_status":  "planned",
+                     "screen_class":  "route_signal_swamp",
+                     "mood_key":  "broadcast infection",
+                     "story_act":  "act_5_signal_swamp",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "neon swamp electronics and static reeds",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "glitch bloom",
+                                          "signal shimmer"
+                                      ],
+                     "music_cue":  "cue_signal_swamp"
+                 },
+                 {
+                     "map_id":  "adstatic_marsh",
+                     "region_id":  "signal_swamp",
+                     "production_status":  "planned",
+                     "screen_class":  "route_signal_swamp",
+                     "mood_key":  "broadcast infection",
+                     "story_act":  "act_5_signal_swamp",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "neon swamp electronics and static reeds",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "glitch bloom",
+                                          "signal shimmer"
+                                      ],
+                     "music_cue":  "cue_signal_swamp"
+                 },
+                 {
+                     "map_id":  "8trackmarx_stage",
+                     "region_id":  "signal_swamp",
+                     "production_status":  "planned",
+                     "screen_class":  "boss_signal_swamp",
+                     "mood_key":  "broadcast infection",
+                     "story_act":  "act_5_signal_swamp",
+                     "boss_anchor":  "",
+                     "encounter_density":  "boss_only",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "neon swamp electronics and static reeds",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "glitch bloom",
+                                          "signal shimmer"
+                                      ],
+                     "music_cue":  "cue_signal_swamp"
+                 },
+                 {
+                     "map_id":  "pen15_klubs_lobby",
+                     "region_id":  "leisure_rot_corridor",
+                     "production_status":  "planned",
+                     "screen_class":  "handheld_town",
+                     "mood_key":  "vice hospitality",
+                     "story_act":  "act_6_leisure_collapse",
+                     "boss_anchor":  "",
+                     "encounter_density":  "none",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "rotting luxury, velvet, wet signage",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_spillwalk_spur"
+                 },
+                 {
+                     "map_id":  "master_quef_floor",
+                     "region_id":  "leisure_rot_corridor",
+                     "production_status":  "planned",
+                     "screen_class":  "dungeon_leisure_rot_corridor",
+                     "mood_key":  "vice hospitality",
+                     "story_act":  "act_6_leisure_collapse",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "rotting luxury, velvet, wet signage",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_spillwalk_spur"
+                 },
+                 {
+                     "map_id":  "motel_runnel",
+                     "region_id":  "leisure_rot_corridor",
+                     "production_status":  "planned",
+                     "screen_class":  "route_leisure_rot_corridor",
+                     "mood_key":  "vice hospitality",
+                     "story_act":  "act_6_leisure_collapse",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "rotting luxury, velvet, wet signage",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_spillwalk_spur"
+                 },
+                 {
+                     "map_id":  "lounge_cartilage_walk",
+                     "region_id":  "leisure_rot_corridor",
+                     "production_status":  "planned",
+                     "screen_class":  "boss_leisure_rot_corridor",
+                     "mood_key":  "vice hospitality",
+                     "story_act":  "act_6_leisure_collapse",
+                     "boss_anchor":  "",
+                     "encounter_density":  "boss_only",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "rotting luxury, velvet, wet signage",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "focus vignette",
+                                          "battle breach cue"
+                                      ],
+                     "music_cue":  "cue_spillwalk_spur"
+                 },
+                 {
+                     "map_id":  "death_point_gate",
+                     "region_id":  "final_descent_world",
+                     "production_status":  "planned",
+                     "screen_class":  "truth_gate",
+                     "mood_key":  "terminal no-return",
+                     "story_act":  "act_7_death_point",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "shrinking safety and black-violet descent matter",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_final_descent"
+                 },
+                 {
+                     "map_id":  "final_descent_world",
+                     "region_id":  "final_descent_world",
+                     "production_status":  "live",
+                     "screen_class":  "dungeon_final_descent_world",
+                     "mood_key":  "terminal no-return",
+                     "story_act":  "act_7_death_point",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "shrinking safety and black-violet descent matter",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_final_descent"
+                 },
+                 {
+                     "map_id":  "final_descent_loop_a",
+                     "region_id":  "final_descent_world",
+                     "production_status":  "live",
+                     "screen_class":  "dungeon_final_descent_world",
+                     "mood_key":  "terminal no-return",
+                     "story_act":  "act_7_death_point",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "shrinking safety and black-violet descent matter",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_final_descent"
+                 },
+                 {
+                     "map_id":  "final_descent_loop_b",
+                     "region_id":  "final_descent_world",
+                     "production_status":  "live",
+                     "screen_class":  "dungeon_final_descent_world",
+                     "mood_key":  "terminal no-return",
+                     "story_act":  "act_7_death_point",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "shrinking safety and black-violet descent matter",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_final_descent"
+                 },
+                 {
+                     "map_id":  "oracle_atrium",
+                     "region_id":  "oracle_tarotte",
+                     "production_status":  "planned",
+                     "screen_class":  "dungeon_oracle_tarotte",
+                     "mood_key":  "sacred recursion",
+                     "story_act":  "act_8_oracle_tarotte",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "formal oracle geometry with bio-static fractures",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "glitch bloom",
+                                          "signal shimmer"
+                                      ],
+                     "music_cue":  "cue_oracle_tarotte"
+                 },
+                 {
+                     "map_id":  "tarotte_engine",
+                     "region_id":  "oracle_tarotte",
+                     "production_status":  "planned",
+                     "screen_class":  "boss_oracle_tarotte",
+                     "mood_key":  "sacred recursion",
+                     "story_act":  "act_8_oracle_tarotte",
+                     "boss_anchor":  "",
+                     "encounter_density":  "boss_only",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "formal oracle geometry with bio-static fractures",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "glitch bloom",
+                                          "signal shimmer"
+                                      ],
+                     "music_cue":  "cue_oracle_tarotte"
+                 },
+                 {
+                     "map_id":  "truth_static_court",
+                     "region_id":  "oracle_tarotte",
+                     "production_status":  "planned",
+                     "screen_class":  "boss_oracle_tarotte",
+                     "mood_key":  "sacred recursion",
+                     "story_act":  "act_8_oracle_tarotte",
+                     "boss_anchor":  "",
+                     "encounter_density":  "boss_only",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "formal oracle geometry with bio-static fractures",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "glitch bloom",
+                                          "signal shimmer"
+                                      ],
+                     "music_cue":  "cue_oracle_tarotte"
+                 },
+                 {
+                     "map_id":  "oracle_mirror_verge",
+                     "region_id":  "dust_belt",
+                     "production_status":  "planned",
+                     "screen_class":  "route_dust_belt",
+                     "mood_key":  "starter grime",
+                     "story_act":  "act_9_new_game_plus",
+                     "boss_anchor":  "",
+                     "encounter_density":  "medium",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "readable curb-rot with green shell bleed",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_dustcourt"
+                 },
+                 {
+                     "map_id":  "installed_dustcourt",
+                     "region_id":  "dust_belt",
+                     "production_status":  "planned",
+                     "screen_class":  "handheld_town",
+                     "mood_key":  "starter grime",
+                     "story_act":  "act_9_new_game_plus",
+                     "boss_anchor":  "",
+                     "encounter_density":  "none",
+                     "required_landmarks":  [
+                                                "placeholder landmark 1",
+                                                "placeholder landmark 2"
+                                            ],
+                     "tile_set_direction":  "readable curb-rot with green shell bleed",
+                     "fx_direction":  [
+                                          "scanline",
+                                          "wet sheen"
+                                      ],
+                     "music_cue":  "cue_dustcourt"
+                 }
+             ]
+}

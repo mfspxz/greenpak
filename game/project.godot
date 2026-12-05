@@ -1,0 +1,34 @@
+; MIA ZAHOLE: GREEN PAK EDUSHUN — Godot 4.3 project
+; RECONSTRUCTION (Dec 2026) built from the recovered GreenPAK data+design
+; corpus (INV-2026-004). This is a new build, not the lost original project.
+; Engine configuration file. It's best edited using the editor UI.
+
+config_version=5
+
+[application]
+
+config/name="MIA ZAHOLE: GREEN PAK EDUSHUN"
+config/description="Reconstruction from the recovered GreenPAK corpus (INV-2026-004). New build, not the original project files."
+run/main_scene="res://scenes/boot/Boot.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+DebugFlags="*res://scripts/debug/DebugFlags.gd"
+DataRegistry="*res://scripts/data/DataRegistry.gd"
+GameState="*res://scripts/state/GameState.gd"
+SceneRouter="*res://scripts/core/SceneRouter.gd"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=576
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.02, 0.03, 0.025, 1)

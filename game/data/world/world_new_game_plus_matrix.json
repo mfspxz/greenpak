@@ -1,0 +1,38 @@
+{
+  "unlock_requirements": [
+    "mia_installed_truth_cleared",
+    "memorial_written"
+  ],
+  "carryover": {
+    "party_slots_retained": 1,
+    "dex_discovered_retained": true,
+    "caught_registry_retained": true,
+    "inventory_retained_ids": [
+      "receipt_fang"
+    ],
+    "memorial_state_retained": true,
+    "death_count_retained": true
+  },
+  "resets": {
+    "story_flags_reset": true,
+    "route_item_resets": true,
+    "boss_clear_flags_reset": true,
+    "battery_economy_harder": true
+  },
+  "world_remix": {
+    "starter_map": "ng_plus_foyer",
+    "mirror_route_enabled": true,
+    "installed_dustcourt_enabled": true,
+    "oracle_mirror_verge_enabled": true
+  },
+  "difficulty_modifiers": {
+    "enemy_level_floor_bonus": 4,
+    "battery_reward_penalty": 0.2,
+    "catch_rate_penalty": 0.1,
+    "pursuit_escalation_bonus": 0.15
+  },
+  "audio_overrides": {
+    "title_cue": "cue_new_game_plus",
+    "truth_cue": "cue_mia_installed_truth"
+  }
+}

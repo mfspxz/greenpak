@@ -1,0 +1,4 @@
+engine/
+.godot/
+*.import
+receipts/*.png

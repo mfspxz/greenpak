@@ -1,0 +1,63 @@
+{
+  "debug_assists": [
+    "party +5 levels (custody battle tuning — simulates verge grinding before the gate) -> Lv9",
+    "party healed before the verge encounter (post-custody tuning)",
+    "battery set to 4 to force interruption",
+    "party +8 levels (warden boss tuning) -> Lv17"
+  ],
+  "engine": "4.3-stable (official)",
+  "failures": 0,
+  "final_state": {
+    "battery": 86,
+    "map_id": "bell_spec_archive_relic",
+    "relics": [
+      "receipt_fang"
+    ],
+    "shame": 0,
+    "slice_complete": true
+  },
+  "harness": "RFC-GAME-0044 first-hour scene-flow acceptance",
+  "steps": {
+    "STEP-001": {
+      "detail": "new game started, map=dustcourt",
+      "pass": true
+    },
+    "STEP-002": {
+      "detail": "DLL.DO dialogue seen=true, battle scene=true",
+      "pass": true
+    },
+    "STEP-003": {
+      "detail": "battle=win bio_battery=3 cleared=true",
+      "pass": true
+    },
+    "STEP-004": {
+      "detail": "wild encounter on dustcourt_verge, seen=true",
+      "pass": true
+    },
+    "STEP-005": {
+      "detail": "first wild battle result=win caught=spigot_kid reserve=1",
+      "pass": true
+    },
+    "STEP-006": {
+      "detail": "returned to map=dustcourt_verge, first_battle_completed=true",
+      "pass": true
+    },
+    "STEP-007": {
+      "detail": "interruption shown=true, exit: burned bio_battery, returned, battery now 34",
+      "pass": true
+    },
+    "STEP-008": {
+      "detail": "terminal LOOK ok, invalid verb survived, returned",
+      "pass": true
+    },
+    "STEP-009": {
+      "detail": "exit chain ended at map=bell_spec_archive_relic, archive_entered=true",
+      "pass": true
+    },
+    "STEP-010": {
+      "detail": "warden battle=win fang_clear=true receipt_fang=1 relics=[\"receipt_fang\"]",
+      "pass": true
+    }
+  },
+  "verdict": "PASS"
+}

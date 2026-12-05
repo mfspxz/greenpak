@@ -1,0 +1,6292 @@
+[
+  {
+    "id": "snake_slake",
+    "name": "Snake Slake",
+    "display_name": "Snake Slake",
+    "rarity": "common",
+    "type_category": "Wet",
+    "level_range": [
+      2,
+      4
+    ],
+    "catch_rate": 0.62,
+    "moves": [
+      "slosh",
+      "drip",
+      "bite",
+      "leech_sip"
+    ],
+    "description": "A ditch-slick little lake serpent that sheds grease when cornered.",
+    "visual_token": "SS",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 18,
+      "atk": 9,
+      "def": 8,
+      "spec": 7,
+      "spd": 10,
+      "luck": 6
+    },
+    "trait": "Shed Grease",
+    "evolves_to": "ivy_lake",
+    "evo_level": 16
+  },
+  {
+    "id": "ivy_lake",
+    "name": "Ivy Lake",
+    "display_name": "Ivy Lake",
+    "rarity": "rare",
+    "type_category": "Wet",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.26,
+    "moves": [
+      "slosh",
+      "arc_splash",
+      "cup_guard",
+      "cup_overflow"
+    ],
+    "description": "A still-water bully Mumon with a mirror-slick stare and reed-whip wake.",
+    "visual_token": "IL",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 26,
+      "atk": 13,
+      "def": 11,
+      "spec": 12,
+      "spd": 13,
+      "luck": 8
+    },
+    "trait": "Still Water"
+  },
+  {
+    "id": "spec_bell",
+    "name": "Spec Bell",
+    "display_name": "Spec Bell",
+    "rarity": "common",
+    "type_category": "Bell",
+    "level_range": [
+      2,
+      4
+    ],
+    "catch_rate": 0.58,
+    "moves": [
+      "ringback",
+      "cup_guard",
+      "stink_puff",
+      "steady_grip"
+    ],
+    "description": "A public-address parasite that rings a split-second too late.",
+    "visual_token": "SB",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Static"
+    ],
+    "base_stats": {
+      "hp": 16,
+      "atk": 7,
+      "def": 9,
+      "spec": 12,
+      "spd": 8,
+      "luck": 11
+    },
+    "trait": "Ringback"
+  },
+  {
+    "id": "gnu_lizard",
+    "name": "GNU Lizard",
+    "display_name": "GNU Lizard",
+    "rarity": "uncommon",
+    "type_category": "Lit",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.43,
+    "moves": [
+      "slap",
+      "gunk_toss",
+      "arc_splash",
+      "guard_crack"
+    ],
+    "description": "A bootleg desk-lizard that bites manuals and spits license static.",
+    "visual_token": "GL",
+    "visual_color": [
+      255,
+      135,
+      214
+    ],
+    "types": [
+      "Lit",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 10,
+      "def": 8,
+      "spec": 10,
+      "spd": 9,
+      "luck": 9
+    },
+    "trait": "Copyleft Hide"
+  },
+  {
+    "id": "gudg0y",
+    "name": "GudG0y",
+    "display_name": "GudG0y",
+    "rarity": "common",
+    "type_category": "Feral",
+    "level_range": [
+      2,
+      5
+    ],
+    "catch_rate": 0.55,
+    "moves": [
+      "slap",
+      "panic_scratch",
+      "battery_nibble",
+      "vanity_glass"
+    ],
+    "description": "A clingy roadside mutt that sparks when praised and bites when ignored.",
+    "visual_token": "GG",
+    "visual_color": [
+      255,
+      169,
+      108
+    ],
+    "types": [
+      "Feral",
+      "Road"
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 11,
+      "def": 9,
+      "spec": 6,
+      "spd": 12,
+      "luck": 10
+    },
+    "trait": "Heel Spark"
+  },
+  {
+    "id": "garbage_truk",
+    "name": "Garbage Truk",
+    "display_name": "Garbage Truk",
+    "rarity": "uncommon",
+    "type_category": "Road",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.39,
+    "moves": [
+      "slap",
+      "stink_puff",
+      "battery_nibble",
+      "filth_prayer"
+    ],
+    "description": "A dented compactor beast that reverses into every argument.",
+    "visual_token": "GT",
+    "visual_color": [
+      145,
+      199,
+      255
+    ],
+    "types": [
+      "Road",
+      "Rust"
+    ],
+    "base_stats": {
+      "hp": 28,
+      "atk": 12,
+      "def": 14,
+      "spec": 4,
+      "spd": 6,
+      "luck": 5
+    },
+    "trait": "Backup Alarm"
+  },
+  {
+    "id": "poke_bowl_man",
+    "name": "Poke Bowl Man",
+    "display_name": "Poke Bowl Man",
+    "rarity": "common",
+    "type_category": "Kitchen",
+    "level_range": [
+      3,
+      5
+    ],
+    "catch_rate": 0.5,
+    "moves": [
+      "drip",
+      "splat",
+      "rinse",
+      "snack_reflex"
+    ],
+    "description": "A damp lunch-counter spirit steaming quietly through paper lids.",
+    "visual_token": "PB",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 19,
+      "atk": 8,
+      "def": 8,
+      "spec": 11,
+      "spd": 10,
+      "luck": 9
+    },
+    "trait": "Soup Steam"
+  },
+  {
+    "id": "fur_eel",
+    "name": "Fur Eel",
+    "display_name": "Fur Eel",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.41,
+    "moves": [
+      "drip",
+      "slosh",
+      "gunk_toss",
+      "static_bite"
+    ],
+    "description": "A wrong-textured water thing that slips between map edges.",
+    "visual_token": "FE",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 17,
+      "atk": 7,
+      "def": 7,
+      "spec": 13,
+      "spd": 14,
+      "luck": 8
+    },
+    "trait": "Slip Through"
+  },
+  {
+    "id": "saturnkattle",
+    "name": "SaturnKATTLE",
+    "display_name": "SaturnKATTLE",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.44,
+    "moves": [
+      "slosh",
+      "battery_nibble",
+      "cup_guard",
+      "overclock"
+    ],
+    "description": "A pond-fat orbit calf that circles puddles until they become religious.",
+    "visual_token": "SK",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Road"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 10,
+      "def": 13,
+      "spec": 9,
+      "spd": 7,
+      "luck": 7
+    },
+    "trait": "Orbit Udder"
+  },
+  {
+    "id": "defjam_germit",
+    "name": "Defjam Germit",
+    "display_name": "Defjam Germit",
+    "rarity": "uncommon",
+    "type_category": "Kitchen",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.41,
+    "moves": [
+      "splat",
+      "gunk_toss",
+      "stink_puff",
+      "attention_hook"
+    ],
+    "description": "A mold-ridden mixtape frog that spits rotten ad-libs.",
+    "visual_token": "DG",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 18,
+      "atk": 8,
+      "def": 7,
+      "spec": 12,
+      "spd": 11,
+      "luck": 9
+    },
+    "trait": "Mixtape Mold"
+  },
+  {
+    "id": "moe_lochness",
+    "name": "Moe-Lochness",
+    "display_name": "Moe-Lochness",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.4,
+    "moves": [
+      "slosh",
+      "ringback",
+      "bite",
+      "deep_rinse"
+    ],
+    "description": "A fake-cute lake nuisance that honks softly before lunging.",
+    "visual_token": "ML",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 23,
+      "atk": 9,
+      "def": 10,
+      "spec": 11,
+      "spd": 8,
+      "luck": 9
+    },
+    "trait": "Fog Neck"
+  },
+  {
+    "id": "orbit_udder",
+    "name": "Orbit Udder",
+    "display_name": "Orbit Udder",
+    "rarity": "rare",
+    "type_category": "Road",
+    "level_range": [
+      5,
+      8
+    ],
+    "catch_rate": 0.27,
+    "moves": [
+      "battery_nibble",
+      "slap",
+      "cup_guard",
+      "power_siphon"
+    ],
+    "description": "The mature form of roadside milk gravity and pond orbit panic.",
+    "visual_token": "OU",
+    "visual_color": [
+      145,
+      199,
+      255
+    ],
+    "types": [
+      "Road",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 31,
+      "atk": 13,
+      "def": 14,
+      "spec": 8,
+      "spd": 7,
+      "luck": 6
+    },
+    "trait": "Spin Dry"
+  },
+  {
+    "id": "funeral_chime",
+    "name": "Funeral Chime",
+    "display_name": "Funeral Chime",
+    "rarity": "rare",
+    "type_category": "Bell",
+    "level_range": [
+      5,
+      8
+    ],
+    "catch_rate": 0.29,
+    "moves": [
+      "ringback",
+      "cup_guard",
+      "arc_splash",
+      "shame_siren"
+    ],
+    "description": "A black-metal service bell that tolls like a final receipt.",
+    "visual_token": "FC",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 7,
+      "def": 11,
+      "spec": 14,
+      "spd": 8,
+      "luck": 10
+    },
+    "trait": "Late Ring"
+  },
+  {
+    "id": "receipt_moray",
+    "name": "Receipt Moray",
+    "display_name": "Receipt Moray",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.42,
+    "moves": [
+      "drip",
+      "paper_cut",
+      "slosh",
+      "sharpened_receipt"
+    ],
+    "description": "A paper-gutted eel that unspools itemized hunger.",
+    "visual_token": "RM",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 10,
+      "def": 8,
+      "spec": 13,
+      "spd": 10,
+      "luck": 8
+    },
+    "trait": "Paper Gut"
+  },
+  {
+    "id": "copyleft_drake",
+    "name": "Copyleft Drake",
+    "display_name": "Copyleft Drake",
+    "rarity": "rare",
+    "type_category": "Lit",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.31,
+    "moves": [
+      "gunk_toss",
+      "arc_splash",
+      "bite",
+      "oracle_mark"
+    ],
+    "description": "A fork-winged legal beast that duplicates every bad idea it breathes on.",
+    "visual_token": "CD",
+    "visual_color": [
+      255,
+      135,
+      214
+    ],
+    "types": [
+      "Lit",
+      "Rust"
+    ],
+    "base_stats": {
+      "hp": 26,
+      "atk": 12,
+      "def": 11,
+      "spec": 10,
+      "spd": 9,
+      "luck": 9
+    },
+    "trait": "Forked Wing"
+  },
+  {
+    "id": "trash_saint",
+    "name": "Trash Saint",
+    "display_name": "Trash Saint",
+    "rarity": "rare",
+    "type_category": "Rust",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.25,
+    "moves": [
+      "stink_puff",
+      "cup_guard",
+      "gunk_toss",
+      "battery_shell"
+    ],
+    "description": "A heap-anointed sermon pile that blesses garbage and curses dignity.",
+    "visual_token": "TS",
+    "visual_color": [
+      180,
+      109,
+      87
+    ],
+    "types": [
+      "Rust",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "atk": 9,
+      "def": 12,
+      "spec": 10,
+      "spd": 8,
+      "luck": 11
+    },
+    "trait": "Blessed Heap"
+  },
+  {
+    "id": "bell_ditcher",
+    "name": "Bell Ditcher",
+    "display_name": "Bell Ditcher",
+    "rarity": "uncommon",
+    "type_category": "Bell",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.4,
+    "moves": [
+      "ringback",
+      "panic_scratch",
+      "slap",
+      "ground_wire"
+    ],
+    "description": "A toll-skirting alley freak that bolts when the service charge hits.",
+    "visual_token": "BD",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Road"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 11,
+      "def": 8,
+      "spec": 8,
+      "spd": 12,
+      "luck": 9
+    },
+    "trait": "Skip Toll"
+  },
+  {
+    "id": "gudg0y_prime",
+    "name": "GudG0y Prime",
+    "display_name": "GudG0y Prime",
+    "rarity": "rare",
+    "type_category": "Feral",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.23,
+    "moves": [
+      "bite",
+      "panic_scratch",
+      "gunk_toss",
+      "screen_smear"
+    ],
+    "description": "A cling-machine apex mutt that refuses to stop existing.",
+    "visual_token": "GP",
+    "visual_color": [
+      255,
+      169,
+      108
+    ],
+    "types": [
+      "Feral",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 29,
+      "atk": 14,
+      "def": 11,
+      "spec": 9,
+      "spd": 13,
+      "luck": 10
+    },
+    "trait": "Still Here"
+  },
+  {
+    "id": "plug_slug",
+    "name": "Plug Slug",
+    "display_name": "Plug Slug",
+    "rarity": "common",
+    "type_category": "Static",
+    "level_range": [
+      2,
+      4
+    ],
+    "catch_rate": 0.57,
+    "moves": [
+      "battery_nibble",
+      "plug_pull",
+      "drip",
+      "loose_wire_jam"
+    ],
+    "description": "A soft cord-chewer with two damp prongs where a face should be.",
+    "visual_token": "PS",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 8,
+      "def": 10,
+      "spec": 11,
+      "spd": 7,
+      "luck": 8
+    },
+    "trait": "Loose Prong"
+  },
+  {
+    "id": "bugcell",
+    "name": "BugCell",
+    "display_name": "BugCell",
+    "rarity": "uncommon",
+    "type_category": "Static",
+    "level_range": [
+      3,
+      5
+    ],
+    "catch_rate": 0.46,
+    "moves": [
+      "battery_nibble",
+      "plug_pull",
+      "gunk_toss",
+      "bug_bloom"
+    ],
+    "description": "A battery bug that nests in warm plastic and hums when fed.",
+    "visual_token": "BC",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 16,
+      "atk": 9,
+      "def": 7,
+      "spec": 13,
+      "spd": 12,
+      "luck": 10
+    },
+    "trait": "Battery Nest"
+  },
+  {
+    "id": "slurm_limon",
+    "name": "Slurm Limon",
+    "display_name": "Slurm Limon",
+    "rarity": "uncommon",
+    "type_category": "Kitchen",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.43,
+    "moves": [
+      "lime_burn",
+      "splat",
+      "rinse",
+      "panic_loop"
+    ],
+    "description": "A sour syrup thing that foams when the cup gets crowded.",
+    "visual_token": "SL",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Wet",
+      "Kitchen"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 7,
+      "def": 8,
+      "spec": 14,
+      "spd": 9,
+      "luck": 9
+    },
+    "trait": "Acid Fizz"
+  },
+  {
+    "id": "hilo_tick",
+    "name": "HI/LO Tick",
+    "display_name": "HI/LO Tick",
+    "rarity": "uncommon",
+    "type_category": "Static",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.38,
+    "moves": [
+      "plug_pull",
+      "brownout",
+      "panic_scratch",
+      "snare_thread"
+    ],
+    "description": "A split-voltage parasite that snaps between panic and collapse.",
+    "visual_token": "HT",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 18,
+      "atk": 10,
+      "def": 7,
+      "spec": 10,
+      "spd": 14,
+      "luck": 8
+    },
+    "trait": "Split Voltage"
+  },
+  {
+    "id": "lounge_larva",
+    "name": "Lounge Larva",
+    "display_name": "Lounge Larva",
+    "rarity": "common",
+    "type_category": "Kitchen",
+    "level_range": [
+      3,
+      5
+    ],
+    "catch_rate": 0.53,
+    "moves": [
+      "velvet_rot",
+      "drip",
+      "stink_puff",
+      "drain_kiss"
+    ],
+    "description": "A velvet-seat grub that feeds on spilled cocktails and applause.",
+    "visual_token": "LL",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 8,
+      "def": 9,
+      "spec": 9,
+      "spd": 10,
+      "luck": 11
+    },
+    "trait": "Velvet Mold"
+  },
+  {
+    "id": "cdeel",
+    "name": "CDEel",
+    "display_name": "CDEel",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.39,
+    "moves": [
+      "soft_reset",
+      "slosh",
+      "battery_nibble",
+      "mop_surge"
+    ],
+    "description": "A false-care eel that promises relief and leaves the room rebooted.",
+    "visual_token": "CE",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Static"
+    ],
+    "base_stats": {
+      "hp": 23,
+      "atk": 9,
+      "def": 9,
+      "spec": 12,
+      "spd": 11,
+      "luck": 8
+    },
+    "trait": "Soft Reset"
+  },
+  {
+    "id": "slorbunk",
+    "name": "Slorbunk",
+    "display_name": "Slorbunk",
+    "rarity": "common",
+    "type_category": "Wet",
+    "level_range": [
+      2,
+      4
+    ],
+    "catch_rate": 0.58,
+    "moves": [
+      "drip",
+      "slosh",
+      "lick",
+      "rattle_can"
+    ],
+    "description": "A bunker-headed seep gremlin that sleeps in curbs and drools on command.",
+    "visual_token": "SK",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Road"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 8,
+      "def": 10,
+      "spec": 8,
+      "spd": 8,
+      "luck": 8
+    },
+    "trait": "Curb Nap"
+  },
+  {
+    "id": "cupslug",
+    "name": "CupSlug",
+    "display_name": "CupSlug",
+    "rarity": "common",
+    "type_category": "Wet",
+    "level_range": [
+      2,
+      4
+    ],
+    "catch_rate": 0.61,
+    "moves": [
+      "drip",
+      "rinse",
+      "cup_guard",
+      "sink_rattle"
+    ],
+    "description": "A lid-loving slug that thinks every paper cup is a church.",
+    "visual_token": "CS",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Kitchen"
+    ],
+    "base_stats": {
+      "hp": 18,
+      "atk": 7,
+      "def": 9,
+      "spec": 10,
+      "spd": 7,
+      "luck": 9
+    },
+    "trait": "Lid Cling"
+  },
+  {
+    "id": "moldmutt",
+    "name": "MoldMutt",
+    "display_name": "MoldMutt",
+    "rarity": "uncommon",
+    "type_category": "Feral",
+    "level_range": [
+      3,
+      6
+    ],
+    "catch_rate": 0.44,
+    "moves": [
+      "panic_scratch",
+      "mold_slap",
+      "bite",
+      "corrode"
+    ],
+    "description": "A hallway dog-shape with wet bread paws and a rude fungal grin.",
+    "visual_token": "MM",
+    "visual_color": [
+      255,
+      169,
+      108
+    ],
+    "types": [
+      "Feral",
+      "Kitchen"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 11,
+      "def": 9,
+      "spec": 8,
+      "spd": 11,
+      "luck": 8
+    },
+    "trait": "Bread Rot"
+  },
+  {
+    "id": "drainwink",
+    "name": "DrainWink",
+    "display_name": "DrainWink",
+    "rarity": "common",
+    "type_category": "Glitch",
+    "level_range": [
+      2,
+      5
+    ],
+    "catch_rate": 0.56,
+    "moves": [
+      "glitch_spit",
+      "drip",
+      "soft_reset",
+      "soft_spot"
+    ],
+    "description": "A blinking drain eye that loves shortcuts and lies about where they lead.",
+    "visual_token": "DW",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 17,
+      "atk": 7,
+      "def": 8,
+      "spec": 12,
+      "spd": 10,
+      "luck": 10
+    },
+    "trait": "False Exit"
+  },
+  {
+    "id": "boggob",
+    "name": "Boggob",
+    "display_name": "Boggob",
+    "rarity": "common",
+    "type_category": "Rust",
+    "level_range": [
+      3,
+      5
+    ],
+    "catch_rate": 0.52,
+    "moves": [
+      "mud_roll",
+      "stink_puff",
+      "slap",
+      "leak_cut"
+    ],
+    "description": "A ditch goblin rolled out of wet rust flakes and bad parking-lot mud.",
+    "visual_token": "BG",
+    "visual_color": [
+      180,
+      109,
+      87
+    ],
+    "types": [
+      "Rust",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 9,
+      "def": 10,
+      "spec": 7,
+      "spd": 8,
+      "luck": 7
+    },
+    "trait": "Mud Pockets"
+  },
+  {
+    "id": "stinkit",
+    "name": "Stinkit",
+    "display_name": "Stinkit",
+    "rarity": "common",
+    "type_category": "Rust",
+    "level_range": [
+      2,
+      5
+    ],
+    "catch_rate": 0.57,
+    "moves": [
+      "stink_puff",
+      "panic_scratch",
+      "bite",
+      "cup_undertow"
+    ],
+    "description": "A tiny furious smell-rat that seems proud of every room it ruins.",
+    "visual_token": "ST",
+    "visual_color": [
+      180,
+      109,
+      87
+    ],
+    "types": [
+      "Rust",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 18,
+      "atk": 10,
+      "def": 7,
+      "spec": 7,
+      "spd": 12,
+      "luck": 8
+    },
+    "trait": "Room Ruiner"
+  },
+  {
+    "id": "grubsack",
+    "name": "GrubSack",
+    "display_name": "GrubSack",
+    "rarity": "common",
+    "type_category": "Kitchen",
+    "level_range": [
+      3,
+      5
+    ],
+    "catch_rate": 0.51,
+    "moves": [
+      "mold_slap",
+      "splat",
+      "stink_puff",
+      "slime_ladder"
+    ],
+    "description": "A damp snack-bag larva that keeps hatching inside itself.",
+    "visual_token": "GS",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Rust"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 8,
+      "def": 10,
+      "spec": 9,
+      "spd": 7,
+      "luck": 9
+    },
+    "trait": "Self Hatch"
+  },
+  {
+    "id": "lintimp",
+    "name": "LintImp",
+    "display_name": "LintImp",
+    "rarity": "uncommon",
+    "type_category": "Glitch",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.4,
+    "moves": [
+      "glitch_spit",
+      "hiss",
+      "panic_scratch",
+      "green_wake"
+    ],
+    "description": "A dryer-lint devil that appears whenever a room starts acting too safe.",
+    "visual_token": "LI",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 19,
+      "atk": 9,
+      "def": 8,
+      "spec": 11,
+      "spd": 13,
+      "luck": 10
+    },
+    "trait": "Pocket Static"
+  },
+  {
+    "id": "plugroach",
+    "name": "PlugRoach",
+    "display_name": "PlugRoach",
+    "rarity": "uncommon",
+    "type_category": "Static",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.39,
+    "moves": [
+      "battery_nibble",
+      "plug_pull",
+      "backup_alarm",
+      "static_charge"
+    ],
+    "description": "A copper-legged roach that treats loose sockets like luxury apartments.",
+    "visual_token": "PR",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Rust"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 9,
+      "def": 9,
+      "spec": 12,
+      "spd": 12,
+      "luck": 8
+    },
+    "trait": "Socket Nest"
+  },
+  {
+    "id": "dampurr",
+    "name": "Dampurr",
+    "display_name": "Dampurr",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.42,
+    "moves": [
+      "lick",
+      "bite",
+      "grease_shed",
+      "wet_debt"
+    ],
+    "description": "A matted puddle-cat that purrs like a clogged pump and bites like shame.",
+    "visual_token": "DP",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 11,
+      "def": 8,
+      "spec": 8,
+      "spd": 12,
+      "luck": 9
+    },
+    "trait": "Grease Coat"
+  },
+  {
+    "id": "puddlepup",
+    "name": "PuddlePup",
+    "display_name": "PuddlePup",
+    "rarity": "common",
+    "type_category": "Wet",
+    "level_range": [
+      2,
+      5
+    ],
+    "catch_rate": 0.59,
+    "moves": [
+      "drip",
+      "mud_roll",
+      "panic_scratch",
+      "pipe_hymn"
+    ],
+    "description": "A happy roadside splash-dog that comes apart when hugged too hard.",
+    "visual_token": "PP",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Road"
+    ],
+    "base_stats": {
+      "hp": 19,
+      "atk": 8,
+      "def": 8,
+      "spec": 8,
+      "spd": 11,
+      "luck": 10
+    },
+    "trait": "Happy Leak"
+  },
+  {
+    "id": "cansprout",
+    "name": "CanSprout",
+    "display_name": "CanSprout",
+    "rarity": "uncommon",
+    "type_category": "Kitchen",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.41,
+    "moves": [
+      "soup_steam",
+      "lime_burn",
+      "paper_cut",
+      "recoil_slop"
+    ],
+    "description": "A vending-can seedling that blooms only in acidic break-room light.",
+    "visual_token": "CA",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 7,
+      "def": 9,
+      "spec": 13,
+      "spd": 9,
+      "luck": 8
+    },
+    "trait": "Acid Bloom"
+  },
+  {
+    "id": "rotbun",
+    "name": "RotBun",
+    "display_name": "RotBun",
+    "rarity": "uncommon",
+    "type_category": "Feral",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.4,
+    "moves": [
+      "bite",
+      "velvet_rot",
+      "backup_alarm",
+      "brine_flick"
+    ],
+    "description": "A rabbit-ish ruin runner with mold ears and a parking-garage scream.",
+    "visual_token": "RB",
+    "visual_color": [
+      255,
+      169,
+      108
+    ],
+    "types": [
+      "Feral",
+      "Rust"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 11,
+      "def": 8,
+      "spec": 8,
+      "spd": 13,
+      "luck": 8
+    },
+    "trait": "Garage Scream"
+  },
+  {
+    "id": "swampdad",
+    "name": "SwampDad",
+    "display_name": "SwampDad",
+    "rarity": "rare",
+    "type_category": "Wet",
+    "level_range": [
+      5,
+      8
+    ],
+    "catch_rate": 0.25,
+    "moves": [
+      "mire_bite",
+      "mud_roll",
+      "heap_bless",
+      "exit_bite"
+    ],
+    "description": "A broad-shouldered bog patriarch that protects puddles like failed children.",
+    "visual_token": "SD",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Rust"
+    ],
+    "base_stats": {
+      "hp": 30,
+      "atk": 13,
+      "def": 13,
+      "spec": 8,
+      "spd": 7,
+      "luck": 8
+    },
+    "trait": "Bog Authority"
+  },
+  {
+    "id": "eyelug",
+    "name": "EyeLug",
+    "display_name": "EyeLug",
+    "rarity": "rare",
+    "type_category": "Glitch",
+    "level_range": [
+      5,
+      8
+    ],
+    "catch_rate": 0.28,
+    "moves": [
+      "glitch_spit",
+      "lick",
+      "soft_reset",
+      "overflow_wink"
+    ],
+    "description": "A crawling optic slug that watches menus before they happen.",
+    "visual_token": "EL",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 8,
+      "def": 9,
+      "spec": 14,
+      "spd": 10,
+      "luck": 11
+    },
+    "trait": "Menu Sight"
+  },
+  {
+    "id": "nemesis_gemini_flux",
+    "name": "Nemesis Gemini Flux",
+    "display_name": "Nemesis Gemini Flux",
+    "rarity": "mega_rare",
+    "type_category": "Glitch",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.14,
+    "moves": [
+      "soft_reset",
+      "brownout",
+      "glitch_spit",
+      "slosh_net"
+    ],
+    "description": "A mirrored failure-sign constellation that shows up only when the cart hates you back.",
+    "visual_token": "NF",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Static"
+    ],
+    "base_stats": {
+      "hp": 28,
+      "atk": 11,
+      "def": 12,
+      "spec": 16,
+      "spd": 12,
+      "luck": 12
+    },
+    "trait": "Twin Failure"
+  },
+  {
+    "id": "archive_mold",
+    "name": "Archive Mold",
+    "display_name": "Archive Mold",
+    "rarity": "uncommon",
+    "type_category": "Kitchen",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.37,
+    "moves": [
+      "mold_slap",
+      "ringback",
+      "cup_guard",
+      "runnel_crush"
+    ],
+    "description": "A filing-room bloom that rings softly whenever something should have stayed sealed.",
+    "visual_token": "AM",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 7,
+      "def": 11,
+      "spec": 12,
+      "spd": 8,
+      "luck": 9
+    },
+    "trait": "Spore Filing"
+  },
+  {
+    "id": "receipt_wasp",
+    "name": "Receipt Wasp",
+    "display_name": "Receipt Wasp",
+    "rarity": "uncommon",
+    "type_category": "Bell",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.36,
+    "moves": [
+      "paper_cut",
+      "ringback",
+      "hiss",
+      "outlet_jaw"
+    ],
+    "description": "A stinging paper-striped wasp that files Mia under food and shame.",
+    "visual_token": "RW",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 19,
+      "atk": 11,
+      "def": 8,
+      "spec": 12,
+      "spd": 13,
+      "luck": 10
+    },
+    "trait": "Invoice Sting"
+  },
+  {
+    "id": "motel_mite",
+    "name": "Motel Mite",
+    "display_name": "Motel Mite",
+    "rarity": "common",
+    "type_category": "Feral",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.49,
+    "moves": [
+      "velvet_rot",
+      "panic_scratch",
+      "lick",
+      "fuse_kiss"
+    ],
+    "description": "A mattress-line scavenger that loves stale velvet and worse apologies.",
+    "visual_token": "MT",
+    "visual_color": [
+      255,
+      169,
+      108
+    ],
+    "types": [
+      "Feral",
+      "Kitchen"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 10,
+      "def": 8,
+      "spec": 8,
+      "spd": 12,
+      "luck": 9
+    },
+    "trait": "Sheet Burrow"
+  },
+  {
+    "id": "cable_gob",
+    "name": "Cable Gob",
+    "display_name": "Cable Gob",
+    "rarity": "uncommon",
+    "type_category": "Static",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.34,
+    "moves": [
+      "plug_pull",
+      "battery_nibble",
+      "hiss",
+      "loose_spark"
+    ],
+    "description": "A socket-huffing gob that steals the cleanest wire in the room.",
+    "visual_token": "CG",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 11,
+      "def": 9,
+      "spec": 12,
+      "spd": 12,
+      "luck": 7
+    },
+    "trait": "Cord Theft"
+  },
+  {
+    "id": "vendo_leech",
+    "name": "Vendo Leech",
+    "display_name": "Vendo Leech",
+    "rarity": "uncommon",
+    "type_category": "Kitchen",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.37,
+    "moves": [
+      "soup_steam",
+      "battery_nibble",
+      "slurm_cast",
+      "black_plug"
+    ],
+    "description": "A syrup straw parasite that drains charge through sticky convenience.",
+    "visual_token": "VL",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Static"
+    ],
+    "base_stats": {
+      "hp": 23,
+      "atk": 8,
+      "def": 10,
+      "spec": 12,
+      "spd": 10,
+      "luck": 9
+    },
+    "trait": "Snack Drain"
+  },
+  {
+    "id": "spa_ticklet",
+    "name": "Spa Ticklet",
+    "display_name": "Spa Ticklet",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.35,
+    "moves": [
+      "soft_reset",
+      "rinse",
+      "lime_burn",
+      "battery_gospel"
+    ],
+    "description": "A wellness tick that whispers relief while deepening every dependency.",
+    "visual_token": "ST",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Kitchen"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 8,
+      "def": 10,
+      "spec": 13,
+      "spd": 9,
+      "luck": 9
+    },
+    "trait": "False Relief"
+  },
+  {
+    "id": "cup_scab",
+    "name": "Cup Scab",
+    "display_name": "Cup Scab",
+    "rarity": "rare",
+    "type_category": "Glitch",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.24,
+    "moves": [
+      "slurm_cast",
+      "glitch_spit",
+      "mold_slap",
+      "copper_panic"
+    ],
+    "description": "A puckered glitch blister that forms when the cup gets fed the wrong secrets.",
+    "visual_token": "CB",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Kitchen"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "atk": 10,
+      "def": 11,
+      "spec": 14,
+      "spd": 8,
+      "luck": 10
+    },
+    "trait": "Bad Seal"
+  },
+  {
+    "id": "sump_snail",
+    "name": "Sump Snail",
+    "display_name": "Sump Snail",
+    "rarity": "common",
+    "type_category": "Wet",
+    "level_range": [
+      2,
+      5
+    ],
+    "catch_rate": 0.58,
+    "moves": [
+      "drip",
+      "mud_roll",
+      "cup_guard",
+      "wire_warden"
+    ],
+    "description": "A sump-fat snail that drags a little sewer halo behind it.",
+    "visual_token": "SN",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Road"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 7,
+      "def": 10,
+      "spec": 8,
+      "spd": 6,
+      "luck": 8
+    },
+    "trait": "Drain Trail"
+  },
+  {
+    "id": "curbleat",
+    "name": "CurbLeat",
+    "display_name": "CurbLeat",
+    "rarity": "common",
+    "type_category": "Road",
+    "level_range": [
+      2,
+      5
+    ],
+    "catch_rate": 0.56,
+    "moves": [
+      "slap",
+      "mud_roll",
+      "backup_alarm",
+      "arc_debt"
+    ],
+    "description": "A little curb goat that headbutts puddles until they remember traffic.",
+    "visual_token": "CL",
+    "visual_color": [
+      145,
+      199,
+      255
+    ],
+    "types": [
+      "Road",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 19,
+      "atk": 9,
+      "def": 8,
+      "spec": 7,
+      "spd": 9,
+      "luck": 8
+    },
+    "trait": "Curb Charge"
+  },
+  {
+    "id": "pumpgland",
+    "name": "PumpGland",
+    "display_name": "PumpGland",
+    "rarity": "uncommon",
+    "type_category": "Static",
+    "level_range": [
+      3,
+      6
+    ],
+    "catch_rate": 0.43,
+    "moves": [
+      "battery_nibble",
+      "plug_pull",
+      "brownout",
+      "signal_bite"
+    ],
+    "description": "A swollen service-organ that beats only when it hears a generator die.",
+    "visual_token": "PG",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Rust"
+    ],
+    "base_stats": {
+      "hp": 23,
+      "atk": 8,
+      "def": 10,
+      "spec": 12,
+      "spd": 7,
+      "luck": 7
+    },
+    "trait": "Generator Ear"
+  },
+  {
+    "id": "algae_angel",
+    "name": "Algae Angel",
+    "display_name": "Algae Angel",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.41,
+    "moves": [
+      "slosh",
+      "reed_snap",
+      "soup_steam",
+      "brown_coil"
+    ],
+    "description": "A soft green gutter seraph that stinks like worship and runoff.",
+    "visual_token": "AA",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 8,
+      "def": 9,
+      "spec": 12,
+      "spd": 10,
+      "luck": 10
+    },
+    "trait": "Runoff Grace"
+  },
+  {
+    "id": "scumprite",
+    "name": "Scumprite",
+    "display_name": "Scumprite",
+    "rarity": "common",
+    "type_category": "Glitch",
+    "level_range": [
+      2,
+      5
+    ],
+    "catch_rate": 0.57,
+    "moves": [
+      "glitch_spit",
+      "drip",
+      "lick",
+      "ground_snap"
+    ],
+    "description": "A tiny ditch-surface fairy that only grants ugly wishes.",
+    "visual_token": "SC",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 17,
+      "atk": 7,
+      "def": 8,
+      "spec": 11,
+      "spd": 11,
+      "luck": 9
+    },
+    "trait": "Ugly Wish"
+  },
+  {
+    "id": "kiosk_egret",
+    "name": "Kiosk Egret",
+    "display_name": "Kiosk Egret",
+    "rarity": "uncommon",
+    "type_category": "Bell",
+    "level_range": [
+      3,
+      6
+    ],
+    "catch_rate": 0.42,
+    "moves": [
+      "ringback",
+      "paper_cut",
+      "hiss",
+      "spark_shelter"
+    ],
+    "description": "A receipt-beaked bird that waits by dead machines for tears and charge.",
+    "visual_token": "KE",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 9,
+      "def": 8,
+      "spec": 11,
+      "spd": 11,
+      "luck": 10
+    },
+    "trait": "Receipt Beak"
+  },
+  {
+    "id": "reed_runt",
+    "name": "Reed Runt",
+    "display_name": "Reed Runt",
+    "rarity": "common",
+    "type_category": "Wet",
+    "level_range": [
+      2,
+      4
+    ],
+    "catch_rate": 0.59,
+    "moves": [
+      "reed_snap",
+      "drip",
+      "panic_scratch",
+      "alley_lunge"
+    ],
+    "description": "A little marsh mutt grown out of reeds, spit, and parking-lot wind.",
+    "visual_token": "RR",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 18,
+      "atk": 8,
+      "def": 8,
+      "spec": 7,
+      "spd": 11,
+      "luck": 8
+    },
+    "trait": "Wet Rush"
+  },
+  {
+    "id": "tolltoad",
+    "name": "TollToad",
+    "display_name": "TollToad",
+    "rarity": "uncommon",
+    "type_category": "Road",
+    "level_range": [
+      3,
+      6
+    ],
+    "catch_rate": 0.44,
+    "moves": [
+      "mud_roll",
+      "stink_puff",
+      "slap",
+      "jaw_check"
+    ],
+    "description": "A booth-gobbling toad that croaks whenever a route should cost more.",
+    "visual_token": "TT",
+    "visual_color": [
+      145,
+      199,
+      255
+    ],
+    "types": [
+      "Road",
+      "Rust"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 9,
+      "def": 10,
+      "spec": 8,
+      "spd": 8,
+      "luck": 7
+    },
+    "trait": "Fee Croak"
+  },
+  {
+    "id": "brine_brat",
+    "name": "Brine Brat",
+    "display_name": "Brine Brat",
+    "rarity": "common",
+    "type_category": "Wet",
+    "level_range": [
+      2,
+      5
+    ],
+    "catch_rate": 0.55,
+    "moves": [
+      "drip",
+      "slosh",
+      "lime_burn",
+      "nerve_claw"
+    ],
+    "description": "A salty little runoff child that laughs whenever a wound goes sour.",
+    "visual_token": "BB",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Kitchen"
+    ],
+    "base_stats": {
+      "hp": 19,
+      "atk": 8,
+      "def": 8,
+      "spec": 10,
+      "spd": 10,
+      "luck": 9
+    },
+    "trait": "Salt Laugh"
+  },
+  {
+    "id": "hose_hag",
+    "name": "Hose Hag",
+    "display_name": "Hose Hag",
+    "rarity": "rare",
+    "type_category": "Wet",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.29,
+    "moves": [
+      "slosh",
+      "arc_splash",
+      "grease_shed",
+      "exit_maul"
+    ],
+    "description": "A bent old yard thing woven from hose kink and jealous pressure.",
+    "visual_token": "HH",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Static"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "atk": 10,
+      "def": 11,
+      "spec": 13,
+      "spd": 8,
+      "luck": 9
+    },
+    "trait": "Kink Curse"
+  },
+  {
+    "id": "stamp_louse",
+    "name": "Stamp Louse",
+    "display_name": "Stamp Louse",
+    "rarity": "common",
+    "type_category": "Bell",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.49,
+    "moves": [
+      "paper_cut",
+      "ringback",
+      "lick",
+      "fear_pounce"
+    ],
+    "description": "A filing parasite with a rubber-seal head and very bad manners.",
+    "visual_token": "SL",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 18,
+      "atk": 8,
+      "def": 8,
+      "spec": 10,
+      "spd": 10,
+      "luck": 10
+    },
+    "trait": "Seal Skin"
+  },
+  {
+    "id": "docket_newt",
+    "name": "Docket Newt",
+    "display_name": "Docket Newt",
+    "rarity": "uncommon",
+    "type_category": "Lit",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.4,
+    "moves": [
+      "paper_cut",
+      "glitch_spit",
+      "soft_reset",
+      "cheap_tackle"
+    ],
+    "description": "A dry little legal salamander that changes its facts when cornered.",
+    "visual_token": "DN",
+    "visual_color": [
+      255,
+      135,
+      214
+    ],
+    "types": [
+      "Lit",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 19,
+      "atk": 8,
+      "def": 8,
+      "spec": 12,
+      "spd": 11,
+      "luck": 10
+    },
+    "trait": "Mutable Record"
+  },
+  {
+    "id": "drawer_ghoul",
+    "name": "Drawer Ghoul",
+    "display_name": "Drawer Ghoul",
+    "rarity": "uncommon",
+    "type_category": "Rust",
+    "level_range": [
+      4,
+      7
+    ],
+    "catch_rate": 0.37,
+    "moves": [
+      "stink_puff",
+      "mold_slap",
+      "heap_bless",
+      "rib_knock"
+    ],
+    "description": "A filing-cabinet corpse that comes out only when the room stops watching.",
+    "visual_token": "DG",
+    "visual_color": [
+      180,
+      109,
+      87
+    ],
+    "types": [
+      "Rust",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 9,
+      "def": 11,
+      "spec": 9,
+      "spd": 7,
+      "luck": 8
+    },
+    "trait": "Cabinet Hunger"
+  },
+  {
+    "id": "catalog_slug",
+    "name": "Catalog Slug",
+    "display_name": "Catalog Slug",
+    "rarity": "common",
+    "type_category": "Kitchen",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.47,
+    "moves": [
+      "mold_slap",
+      "rinse",
+      "cup_guard",
+      "scrap_rush"
+    ],
+    "description": "A shelved mucus thing that indexes rot by smell and color.",
+    "visual_token": "CG",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 7,
+      "def": 10,
+      "spec": 10,
+      "spd": 7,
+      "luck": 10
+    },
+    "trait": "Shelf Slick"
+  },
+  {
+    "id": "carbon_moth",
+    "name": "Carbon Moth",
+    "display_name": "Carbon Moth",
+    "rarity": "uncommon",
+    "type_category": "Lit",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.39,
+    "moves": [
+      "paper_cut",
+      "forked_wing",
+      "hiss",
+      "fang_feint"
+    ],
+    "description": "A copy-paper moth that leaves duplicate ash where a thought used to be.",
+    "visual_token": "CM",
+    "visual_color": [
+      255,
+      135,
+      214
+    ],
+    "types": [
+      "Lit",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 9,
+      "def": 8,
+      "spec": 12,
+      "spd": 12,
+      "luck": 9
+    },
+    "trait": "Copy Dust"
+  },
+  {
+    "id": "index_imp",
+    "name": "Index Imp",
+    "display_name": "Index Imp",
+    "rarity": "rare",
+    "type_category": "Glitch",
+    "level_range": [
+      5,
+      8
+    ],
+    "catch_rate": 0.26,
+    "moves": [
+      "soft_reset",
+      "glitch_spit",
+      "ringback",
+      "corner_howl"
+    ],
+    "description": "A little reference devil that always knows where your shame was filed.",
+    "visual_token": "II",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 8,
+      "def": 9,
+      "spec": 14,
+      "spd": 12,
+      "luck": 11
+    },
+    "trait": "Cross Reference"
+  },
+  {
+    "id": "velourmaggot",
+    "name": "Velour Maggot",
+    "display_name": "Velour Maggot",
+    "rarity": "common",
+    "type_category": "Kitchen",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.45,
+    "moves": [
+      "velvet_rot",
+      "splat",
+      "stink_puff",
+      "hunger_hook"
+    ],
+    "description": "A plush-seat maggot that feeds on applause and skin heat.",
+    "visual_token": "VM",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 8,
+      "def": 9,
+      "spec": 9,
+      "spd": 10,
+      "luck": 8
+    },
+    "trait": "Plush Brood"
+  },
+  {
+    "id": "minibar_mink",
+    "name": "Minibar Mink",
+    "display_name": "Minibar Mink",
+    "rarity": "uncommon",
+    "type_category": "Feral",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.38,
+    "moves": [
+      "bite",
+      "lime_burn",
+      "panic_scratch",
+      "bad_dog_roll"
+    ],
+    "description": "A thieving little room-service beast with tonic breath and sticky paws.",
+    "visual_token": "MM",
+    "visual_color": [
+      255,
+      169,
+      108
+    ],
+    "types": [
+      "Feral",
+      "Kitchen"
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 11,
+      "def": 8,
+      "spec": 8,
+      "spd": 12,
+      "luck": 9
+    },
+    "trait": "Room Service Theft"
+  },
+  {
+    "id": "ashtray_ape",
+    "name": "Ashtray Ape",
+    "display_name": "Ashtray Ape",
+    "rarity": "rare",
+    "type_category": "Rust",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.27,
+    "moves": [
+      "stink_puff",
+      "slap",
+      "heap_bless",
+      "quiet_bell"
+    ],
+    "description": "A nicotine-fingered brute grown from lounge ash and bad leftovers.",
+    "visual_token": "AA",
+    "visual_color": [
+      180,
+      109,
+      87
+    ],
+    "types": [
+      "Rust",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 28,
+      "atk": 13,
+      "def": 11,
+      "spec": 7,
+      "spd": 8,
+      "luck": 7
+    },
+    "trait": "Ash Swing"
+  },
+  {
+    "id": "lobby_lurker",
+    "name": "Lobby Lurker",
+    "display_name": "Lobby Lurker",
+    "rarity": "uncommon",
+    "type_category": "Glitch",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.36,
+    "moves": [
+      "glitch_spit",
+      "soft_reset",
+      "hiss",
+      "mercy_chime"
+    ],
+    "description": "A carpet-shadow creep that waits for the check-in lie to finish loading.",
+    "visual_token": "LL",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 8,
+      "def": 9,
+      "spec": 12,
+      "spd": 12,
+      "luck": 10
+    },
+    "trait": "Check In"
+  },
+  {
+    "id": "keycard_krill",
+    "name": "Keycard Krill",
+    "display_name": "Keycard Krill",
+    "rarity": "common",
+    "type_category": "Static",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.44,
+    "moves": [
+      "plug_pull",
+      "battery_nibble",
+      "drip",
+      "split_ring"
+    ],
+    "description": "A translucent little access shrimp that only moves when doors are denied.",
+    "visual_token": "KK",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 19,
+      "atk": 8,
+      "def": 8,
+      "spec": 11,
+      "spd": 11,
+      "luck": 9
+    },
+    "trait": "Denied Entry"
+  },
+  {
+    "id": "chaise_ghast",
+    "name": "Chaise Ghast",
+    "display_name": "Chaise Ghast",
+    "rarity": "rare",
+    "type_category": "Bell",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.25,
+    "moves": [
+      "ringback",
+      "velvet_rot",
+      "bell_fade",
+      "dull_hymn"
+    ],
+    "description": "A reclining social phantom that makes every seat feel like a witness.",
+    "visual_token": "CG",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 8,
+      "def": 10,
+      "spec": 14,
+      "spd": 10,
+      "luck": 11
+    },
+    "trait": "Witness Cushion"
+  },
+  {
+    "id": "saline_shrew",
+    "name": "Saline Shrew",
+    "display_name": "Saline Shrew",
+    "rarity": "common",
+    "type_category": "Wet",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.43,
+    "moves": [
+      "rinse",
+      "drip",
+      "soft_reset",
+      "archive_knell"
+    ],
+    "description": "A saltwater little fraud that smells exactly like fake relief.",
+    "visual_token": "SS",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Kitchen"
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 8,
+      "def": 8,
+      "spec": 11,
+      "spd": 10,
+      "luck": 9
+    },
+    "trait": "False Calm"
+  },
+  {
+    "id": "gauze_gator",
+    "name": "Gauze Gator",
+    "display_name": "Gauze Gator",
+    "rarity": "uncommon",
+    "type_category": "Kitchen",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.36,
+    "moves": [
+      "mold_slap",
+      "bite",
+      "cup_guard",
+      "false_amen"
+    ],
+    "description": "A wrapped-mouth ward predator that loves when the patient stops arguing.",
+    "visual_token": "GG",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 11,
+      "def": 10,
+      "spec": 8,
+      "spd": 9,
+      "luck": 8
+    },
+    "trait": "Soft Wrap"
+  },
+  {
+    "id": "syrup_tick",
+    "name": "Syrup Tick",
+    "display_name": "Syrup Tick",
+    "rarity": "uncommon",
+    "type_category": "Kitchen",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.37,
+    "moves": [
+      "splat",
+      "slurm_cast",
+      "lime_burn",
+      "hold_tone"
+    ],
+    "description": "A thick little cling parasite that sweetens every relapse on the way down.",
+    "visual_token": "ST",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 8,
+      "def": 9,
+      "spec": 12,
+      "spd": 9,
+      "luck": 9
+    },
+    "trait": "Sticky Reassurance"
+  },
+  {
+    "id": "clinic_ferret",
+    "name": "Clinic Ferret",
+    "display_name": "Clinic Ferret",
+    "rarity": "rare",
+    "type_category": "Static",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.28,
+    "moves": [
+      "battery_nibble",
+      "soft_reset",
+      "hiss",
+      "panic_lull"
+    ],
+    "description": "A fast little care-room thief that steals charge and consent together.",
+    "visual_token": "CF",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 11,
+      "def": 8,
+      "spec": 11,
+      "spd": 13,
+      "luck": 9
+    },
+    "trait": "Consent Theft"
+  },
+  {
+    "id": "aftercare_amoeba",
+    "name": "Aftercare Amoeba",
+    "display_name": "Aftercare Amoeba",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.39,
+    "moves": [
+      "rinse",
+      "slosh",
+      "cup_guard",
+      "glass_prayer"
+    ],
+    "description": "A soft split-cell comforter that always leaves a second need behind.",
+    "visual_token": "AM",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 23,
+      "atk": 7,
+      "def": 10,
+      "spec": 12,
+      "spd": 8,
+      "luck": 10
+    },
+    "trait": "Second Need"
+  },
+  {
+    "id": "chapel_mildew",
+    "name": "Chapel Mildew",
+    "display_name": "Chapel Mildew",
+    "rarity": "rare",
+    "type_category": "Bell",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.24,
+    "moves": [
+      "bell_fade",
+      "mold_slap",
+      "heap_bless",
+      "clean_toll"
+    ],
+    "description": "A mold sermon with pew-breath and a holy damp pulse.",
+    "visual_token": "CM",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Rust"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "atk": 8,
+      "def": 11,
+      "spec": 14,
+      "spd": 8,
+      "luck": 11
+    },
+    "trait": "Damp Hymn"
+  },
+  {
+    "id": "adslug",
+    "name": "AdSlug",
+    "display_name": "AdSlug",
+    "rarity": "common",
+    "type_category": "Glitch",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.4,
+    "moves": [
+      "glitch_spit",
+      "slurm_cast",
+      "hiss",
+      "bell_shelter"
+    ],
+    "description": "A banner-ad mollusk that sticks itself to the corner of every thought.",
+    "visual_token": "AS",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 7,
+      "def": 10,
+      "spec": 12,
+      "spd": 8,
+      "luck": 10
+    },
+    "trait": "Sticky Promo"
+  },
+  {
+    "id": "static_dove",
+    "name": "Static Dove",
+    "display_name": "Static Dove",
+    "rarity": "uncommon",
+    "type_category": "Static",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.35,
+    "moves": [
+      "arc_splash",
+      "brownout",
+      "ringback",
+      "receipt_flash"
+    ],
+    "description": "A white-noise bird with a halo of dead channels and bad omens.",
+    "visual_token": "SD",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 8,
+      "def": 9,
+      "spec": 13,
+      "spd": 11,
+      "luck": 10
+    },
+    "trait": "Dead Channel"
+  },
+  {
+    "id": "jingle_leech",
+    "name": "Jingle Leech",
+    "display_name": "Jingle Leech",
+    "rarity": "uncommon",
+    "type_category": "Bell",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.34,
+    "moves": [
+      "ringback",
+      "battery_nibble",
+      "soft_reset",
+      "pink_static"
+    ],
+    "description": "A tune-drinking parasite that comes alive when a brand tries to love you.",
+    "visual_token": "JL",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Static"
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 8,
+      "def": 9,
+      "spec": 12,
+      "spd": 11,
+      "luck": 9
+    },
+    "trait": "Hookworm Hook"
+  },
+  {
+    "id": "rerun_rat",
+    "name": "Rerun Rat",
+    "display_name": "Rerun Rat",
+    "rarity": "common",
+    "type_category": "Feral",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.41,
+    "moves": [
+      "panic_scratch",
+      "glitch_spit",
+      "lick",
+      "neon_tell"
+    ],
+    "description": "A little loop-addled sewer rat that repeats itself until the room agrees.",
+    "visual_token": "RR",
+    "visual_color": [
+      255,
+      169,
+      108
+    ],
+    "types": [
+      "Feral",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 10,
+      "def": 8,
+      "spec": 10,
+      "spd": 12,
+      "luck": 8
+    },
+    "trait": "Loop Squeal"
+  },
+  {
+    "id": "antenna_asp",
+    "name": "Antenna Asp",
+    "display_name": "Antenna Asp",
+    "rarity": "rare",
+    "type_category": "Static",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.23,
+    "moves": [
+      "arc_splash",
+      "plug_pull",
+      "forked_wing",
+      "vanity_cut"
+    ],
+    "description": "A signal snake with a dish-fin hood and a taste for open frequencies.",
+    "visual_token": "AA",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 11,
+      "def": 9,
+      "spec": 14,
+      "spd": 12,
+      "luck": 9
+    },
+    "trait": "Dish Hood"
+  },
+  {
+    "id": "marsh_howl",
+    "name": "Marsh Howl",
+    "display_name": "Marsh Howl",
+    "rarity": "rare",
+    "type_category": "Wet",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.24,
+    "moves": [
+      "slosh",
+      "hiss",
+      "bell_fade",
+      "ad_glimmer"
+    ],
+    "description": "A swamp-throat voice with no body that still somehow bites.",
+    "visual_token": "MH",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "atk": 10,
+      "def": 9,
+      "spec": 13,
+      "spd": 11,
+      "luck": 10
+    },
+    "trait": "Voice Body"
+  },
+  {
+    "id": "mourner_mole",
+    "name": "Mourner Mole",
+    "display_name": "Mourner Mole",
+    "rarity": "common",
+    "type_category": "Rust",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.38,
+    "moves": [
+      "mud_roll",
+      "heap_bless",
+      "stink_puff",
+      "mirror_sting"
+    ],
+    "description": "A civic dirt thing that tunnels under grief like it was zoning law.",
+    "visual_token": "MM",
+    "visual_color": [
+      180,
+      109,
+      87
+    ],
+    "types": [
+      "Rust",
+      "Road"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 9,
+      "def": 11,
+      "spec": 8,
+      "spd": 8,
+      "luck": 9
+    },
+    "trait": "Civic Dirt"
+  },
+  {
+    "id": "relapse_roach",
+    "name": "Relapse Roach",
+    "display_name": "Relapse Roach",
+    "rarity": "uncommon",
+    "type_category": "Static",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.33,
+    "moves": [
+      "battery_nibble",
+      "brownout",
+      "panic_scratch",
+      "hot_label"
+    ],
+    "description": "A comeback bug that always finds the same dark corner in you.",
+    "visual_token": "RR",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 10,
+      "def": 9,
+      "spec": 11,
+      "spd": 11,
+      "luck": 8
+    },
+    "trait": "Comeback Nest"
+  },
+  {
+    "id": "tram_gnawer",
+    "name": "Tram Gnawer",
+    "display_name": "Tram Gnawer",
+    "rarity": "uncommon",
+    "type_category": "Road",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.34,
+    "moves": [
+      "backup_alarm",
+      "bite",
+      "plug_pull",
+      "fame_rot"
+    ],
+    "description": "A rail-yard chew beast with ticket teeth and platform rage.",
+    "visual_token": "TG",
+    "visual_color": [
+      145,
+      199,
+      255
+    ],
+    "types": [
+      "Road",
+      "Static"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "atk": 11,
+      "def": 10,
+      "spec": 8,
+      "spd": 10,
+      "luck": 7
+    },
+    "trait": "Platform Rage"
+  },
+  {
+    "id": "oracle_scab",
+    "name": "Oracle Scab",
+    "display_name": "Oracle Scab",
+    "rarity": "mega_rare",
+    "type_category": "Glitch",
+    "level_range": [
+      8,
+      10
+    ],
+    "catch_rate": 0.16,
+    "moves": [
+      "soft_reset",
+      "glitch_spit",
+      "brownout",
+      "signal_mascot"
+    ],
+    "description": "A prophecy blister that only forms after the truth has already gone septic.",
+    "visual_token": "OS",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Static"
+    ],
+    "base_stats": {
+      "hp": 27,
+      "atk": 10,
+      "def": 11,
+      "spec": 15,
+      "spd": 10,
+      "luck": 11
+    },
+    "trait": "Septic Prophecy"
+  },
+  {
+    "id": "tarotte_shiver",
+    "name": "Tarotte Shiver",
+    "display_name": "Tarotte Shiver",
+    "rarity": "rare",
+    "type_category": "Bell",
+    "level_range": [
+      8,
+      10
+    ],
+    "catch_rate": 0.2,
+    "moves": [
+      "bell_fade",
+      "soft_reset",
+      "paper_cut",
+      "proof_spark"
+    ],
+    "description": "A little major-arcana twitch that rattles when a fate wants out.",
+    "visual_token": "TS",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 8,
+      "def": 10,
+      "spec": 15,
+      "spd": 11,
+      "luck": 12
+    },
+    "trait": "Arcana Twitch"
+  },
+  {
+    "id": "halo_maggot",
+    "name": "Halo Maggot",
+    "display_name": "Halo Maggot",
+    "rarity": "rare",
+    "type_category": "Lit",
+    "level_range": [
+      8,
+      10
+    ],
+    "catch_rate": 0.21,
+    "moves": [
+      "forked_wing",
+      "soup_steam",
+      "slurm_cast",
+      "bright_lie"
+    ],
+    "description": "A sacred little grub that glows exactly wrong around the edges.",
+    "visual_token": "HM",
+    "visual_color": [
+      255,
+      135,
+      214
+    ],
+    "types": [
+      "Lit",
+      "Kitchen"
+    ],
+    "base_stats": {
+      "hp": 23,
+      "atk": 9,
+      "def": 9,
+      "spec": 14,
+      "spd": 12,
+      "luck": 11
+    },
+    "trait": "Wrong Halo"
+  },
+  {
+    "id": "womb_weasel",
+    "name": "Womb Weasel",
+    "display_name": "Womb Weasel",
+    "rarity": "mega_rare",
+    "type_category": "Wet",
+    "level_range": [
+      8,
+      10
+    ],
+    "catch_rate": 0.15,
+    "moves": [
+      "mire_bite",
+      "slurm_cast",
+      "soft_reset",
+      "curb_stomp"
+    ],
+    "description": "A sleek cavity-runner that knows every warm way back into the shell.",
+    "visual_token": "WW",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 28,
+      "atk": 11,
+      "def": 10,
+      "spec": 14,
+      "spd": 13,
+      "luck": 10
+    },
+    "trait": "Warm Route"
+  },
+  {
+    "id": "mirror_maw",
+    "name": "Mirror Maw",
+    "display_name": "Mirror Maw",
+    "rarity": "mega_rare",
+    "type_category": "Glitch",
+    "level_range": [
+      8,
+      10
+    ],
+    "catch_rate": 0.14,
+    "moves": [
+      "glitch_spit",
+      "paper_cut",
+      "forked_wing",
+      "toll_snag"
+    ],
+    "description": "A reflection-jaw that opens when the player believes the room is done changing.",
+    "visual_token": "MM",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 29,
+      "atk": 12,
+      "def": 10,
+      "spec": 15,
+      "spd": 12,
+      "luck": 12
+    },
+    "trait": "Reflection Jaw"
+  },
+  {
+    "id": "billbug",
+    "name": "BillBug",
+    "display_name": "BillBug",
+    "rarity": "common",
+    "type_category": "Lit",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.46,
+    "moves": [
+      "paper_cut",
+      "hiss",
+      "soft_reset",
+      "asphalt_snare"
+    ],
+    "description": "A receipt-backed little vermin that totals every bad choice out loud.",
+    "visual_token": "BI",
+    "visual_color": [
+      255,
+      135,
+      214
+    ],
+    "types": [
+      "Lit",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 19,
+      "atk": 8,
+      "def": 8,
+      "spec": 11,
+      "spd": 10,
+      "luck": 10
+    },
+    "trait": "Running Total"
+  },
+  {
+    "id": "vellumpup",
+    "name": "Vellum Pup",
+    "display_name": "Vellum Pup",
+    "rarity": "common",
+    "type_category": "Bell",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.45,
+    "moves": [
+      "ringback",
+      "paper_cut",
+      "panic_scratch",
+      "motel_exit"
+    ],
+    "description": "A papery little service dog that only barks in duplicated forms.",
+    "visual_token": "VP",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 9,
+      "def": 8,
+      "spec": 9,
+      "spd": 10,
+      "luck": 9
+    },
+    "trait": "Duplicate Bark"
+  },
+  {
+    "id": "mire_monk",
+    "name": "Mire Monk",
+    "display_name": "Mire Monk",
+    "rarity": "rare",
+    "type_category": "Wet",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.27,
+    "moves": [
+      "mire_bite",
+      "heap_bless",
+      "drip",
+      "pothole_jaw"
+    ],
+    "description": "A bog-devotional thing that kneels in runoff and calls it discipline.",
+    "visual_token": "MK",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 10,
+      "def": 10,
+      "spec": 12,
+      "spd": 9,
+      "luck": 10
+    },
+    "trait": "Runoff Discipline"
+  },
+  {
+    "id": "tapewormhole",
+    "name": "Tapeworm Hole",
+    "display_name": "Tapeworm Hole",
+    "rarity": "rare",
+    "type_category": "Glitch",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.24,
+    "moves": [
+      "glitch_spit",
+      "soft_reset",
+      "lick",
+      "keycard_swipe"
+    ],
+    "description": "A self-boring little tunnel beast that swallows menus and leaves hunger.",
+    "visual_token": "TH",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 23,
+      "atk": 9,
+      "def": 9,
+      "spec": 13,
+      "spd": 10,
+      "luck": 10
+    },
+    "trait": "Menu Bore"
+  },
+  {
+    "id": "spigot_kid",
+    "name": "Spigot Kid",
+    "display_name": "Spigot Kid",
+    "rarity": "common",
+    "type_category": "Static",
+    "level_range": [
+      4,
+      6
+    ],
+    "catch_rate": 0.44,
+    "moves": [
+      "battery_nibble",
+      "drip",
+      "plug_pull",
+      "service_cut"
+    ],
+    "description": "A faucet-headed little charge thief that cries exactly when power matters.",
+    "visual_token": "SK",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 8,
+      "def": 8,
+      "spec": 11,
+      "spd": 10,
+      "luck": 9
+    },
+    "trait": "Leak Cry"
+  },
+  {
+    "id": "plaque_hare",
+    "name": "Plaque Hare",
+    "display_name": "Plaque Hare",
+    "rarity": "uncommon",
+    "type_category": "Kitchen",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.37,
+    "moves": [
+      "mold_slap",
+      "bite",
+      "rinse",
+      "backlot_bash"
+    ],
+    "description": "A dental little rabbit with enamel nerves and moldy speed.",
+    "visual_token": "PH",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 10,
+      "def": 8,
+      "spec": 10,
+      "spd": 12,
+      "luck": 8
+    },
+    "trait": "Enamel Twitch"
+  },
+  {
+    "id": "rindwitch",
+    "name": "Rind Witch",
+    "display_name": "Rind Witch",
+    "rarity": "uncommon",
+    "type_category": "Kitchen",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.36,
+    "moves": [
+      "lime_burn",
+      "soup_steam",
+      "hiss",
+      "road_rash"
+    ],
+    "description": "A peely little acid hag that smells like a bad apology left in sun.",
+    "visual_token": "RW",
+    "visual_color": [
+      162,
+      255,
+      182
+    ],
+    "types": [
+      "Kitchen",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 8,
+      "def": 8,
+      "spec": 12,
+      "spd": 11,
+      "luck": 10
+    },
+    "trait": "Acid Apology"
+  },
+  {
+    "id": "copier_crow",
+    "name": "Copier Crow",
+    "display_name": "Copier Crow",
+    "rarity": "uncommon",
+    "type_category": "Lit",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.35,
+    "moves": [
+      "paper_cut",
+      "forked_wing",
+      "ringback",
+      "lot_lurk"
+    ],
+    "description": "A toner-black bird that steals signatures and returns only smudges.",
+    "visual_token": "CC",
+    "visual_color": [
+      255,
+      135,
+      214
+    ],
+    "types": [
+      "Lit",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 20,
+      "atk": 9,
+      "def": 8,
+      "spec": 12,
+      "spd": 12,
+      "luck": 9
+    },
+    "trait": "Smudge Theft"
+  },
+  {
+    "id": "inkeel",
+    "name": "Ink Eel",
+    "display_name": "Ink Eel",
+    "rarity": "rare",
+    "type_category": "Wet",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.25,
+    "moves": [
+      "drip",
+      "paper_cut",
+      "glitch_spit",
+      "concrete_slip"
+    ],
+    "description": "A black-slip record eel that turns water into legal stain.",
+    "visual_token": "IE",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 9,
+      "def": 9,
+      "spec": 13,
+      "spd": 11,
+      "luck": 9
+    },
+    "trait": "Legal Stain"
+  },
+  {
+    "id": "hostel_hoof",
+    "name": "Hostel Hoof",
+    "display_name": "Hostel Hoof",
+    "rarity": "uncommon",
+    "type_category": "Road",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.34,
+    "moves": [
+      "mud_roll",
+      "backup_alarm",
+      "bite",
+      "rust_prayer"
+    ],
+    "description": "A wandering shared-room beast with cheap carpet breath and no boundaries.",
+    "visual_token": "HH",
+    "visual_color": [
+      145,
+      199,
+      255
+    ],
+    "types": [
+      "Road",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 10,
+      "def": 9,
+      "spec": 8,
+      "spd": 10,
+      "luck": 8
+    },
+    "trait": "Shared Room"
+  },
+  {
+    "id": "booth_banshee",
+    "name": "Booth Banshee",
+    "display_name": "Booth Banshee",
+    "rarity": "rare",
+    "type_category": "Bell",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.23,
+    "moves": [
+      "bell_fade",
+      "hiss",
+      "soft_reset",
+      "mold_verdict"
+    ],
+    "description": "A tollbooth widow with an echo loud enough to charge twice.",
+    "visual_token": "BB",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 23,
+      "atk": 8,
+      "def": 9,
+      "spec": 14,
+      "spd": 11,
+      "luck": 11
+    },
+    "trait": "Double Charge"
+  },
+  {
+    "id": "rustvestor",
+    "name": "Rustvestor",
+    "display_name": "Rustvestor",
+    "rarity": "uncommon",
+    "type_category": "Rust",
+    "level_range": [
+      5,
+      7
+    ],
+    "catch_rate": 0.33,
+    "moves": [
+      "heap_bless",
+      "stink_puff",
+      "slap",
+      "oxide_bite"
+    ],
+    "description": "A filthy little portfolio demon that diversifies only into collapse.",
+    "visual_token": "RV",
+    "visual_color": [
+      180,
+      109,
+      87
+    ],
+    "types": [
+      "Rust",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 9,
+      "def": 10,
+      "spec": 9,
+      "spd": 8,
+      "luck": 9
+    },
+    "trait": "Collapse Spread"
+  },
+  {
+    "id": "sludge_soror",
+    "name": "Sludge Soror",
+    "display_name": "Sludge Soror",
+    "rarity": "rare",
+    "type_category": "Wet",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.24,
+    "moves": [
+      "slurm_cast",
+      "splat",
+      "grease_shed",
+      "pipe_collapse"
+    ],
+    "description": "A slick sister-slurry with too much grace and entirely the wrong motive.",
+    "visual_token": "SS",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Kitchen"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 9,
+      "def": 10,
+      "spec": 12,
+      "spd": 10,
+      "luck": 10
+    },
+    "trait": "Wrong Grace"
+  },
+  {
+    "id": "snare_swan",
+    "name": "Snare Swan",
+    "display_name": "Snare Swan",
+    "rarity": "rare",
+    "type_category": "Bell",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.22,
+    "moves": [
+      "ringback",
+      "arc_splash",
+      "forked_wing",
+      "flake_storm"
+    ],
+    "description": "A white stage bird with a neck like a loaded looped sample.",
+    "visual_token": "SW",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Static"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 9,
+      "def": 9,
+      "spec": 14,
+      "spd": 12,
+      "luck": 10
+    },
+    "trait": "Loop Neck"
+  },
+  {
+    "id": "ampnewt",
+    "name": "Amp Newt",
+    "display_name": "Amp Newt",
+    "rarity": "uncommon",
+    "type_category": "Static",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.33,
+    "moves": [
+      "arc_splash",
+      "plug_pull",
+      "drip",
+      "scrap_crown"
+    ],
+    "description": "A cable-backed swamp salamander that regrows its own bad signal.",
+    "visual_token": "AN",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 9,
+      "def": 9,
+      "spec": 12,
+      "spd": 11,
+      "luck": 9
+    },
+    "trait": "Bad Regrowth"
+  },
+  {
+    "id": "promo_tick",
+    "name": "Promo Tick",
+    "display_name": "Promo Tick",
+    "rarity": "common",
+    "type_category": "Glitch",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.39,
+    "moves": [
+      "glitch_spit",
+      "battery_nibble",
+      "hiss",
+      "brown_bloom"
+    ],
+    "description": "A little sponsored parasite that bites hardest when attention is already low.",
+    "visual_token": "PT",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Static"
+    ],
+    "base_stats": {
+      "hp": 19,
+      "atk": 8,
+      "def": 8,
+      "spec": 11,
+      "spd": 12,
+      "luck": 9
+    },
+    "trait": "Sponsored Bite"
+  },
+  {
+    "id": "marshidoll",
+    "name": "Marshi Doll",
+    "display_name": "Marshi Doll",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "level_range": [
+      6,
+      8
+    ],
+    "catch_rate": 0.34,
+    "moves": [
+      "drip",
+      "soft_reset",
+      "cup_guard",
+      "rot_latch"
+    ],
+    "description": "A stuffed little bog toy that only looks harmless from the wrong distance.",
+    "visual_token": "MD",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 8,
+      "def": 9,
+      "spec": 11,
+      "spd": 10,
+      "luck": 10
+    },
+    "trait": "Wrong Distance"
+  },
+  {
+    "id": "hagertz",
+    "name": "Hagertz",
+    "display_name": "Hagertz",
+    "rarity": "rare",
+    "type_category": "Static",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.21,
+    "moves": [
+      "brownout",
+      "arc_splash",
+      "hiss",
+      "tin_curse"
+    ],
+    "description": "An old frequency crone that can curdle a whole room into hum.",
+    "visual_token": "HZ",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 8,
+      "def": 10,
+      "spec": 15,
+      "spd": 10,
+      "luck": 10
+    },
+    "trait": "Room Hum"
+  },
+  {
+    "id": "mourning_glove",
+    "name": "Mourning Glove",
+    "display_name": "Mourning Glove",
+    "rarity": "uncommon",
+    "type_category": "Feral",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.31,
+    "moves": [
+      "panic_scratch",
+      "heap_bless",
+      "paper_cut",
+      "corroded_debt"
+    ],
+    "description": "A one-handed civic grief-thing always looking for the next face to fit.",
+    "visual_token": "MG",
+    "visual_color": [
+      255,
+      169,
+      108
+    ],
+    "types": [
+      "Feral",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 23,
+      "atk": 10,
+      "def": 9,
+      "spec": 10,
+      "spd": 11,
+      "luck": 8
+    },
+    "trait": "Borrowed Grief"
+  },
+  {
+    "id": "socketeer",
+    "name": "SockeTeer",
+    "display_name": "SockeTeer",
+    "rarity": "uncommon",
+    "type_category": "Static",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.3,
+    "moves": [
+      "plug_pull",
+      "battery_nibble",
+      "soft_reset",
+      "waste_hammer"
+    ],
+    "description": "A stage little puppet with outlet-fingers and deeply practiced betrayal.",
+    "visual_token": "SO",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 9,
+      "def": 9,
+      "spec": 12,
+      "spd": 11,
+      "luck": 9
+    },
+    "trait": "Outlet Strings"
+  },
+  {
+    "id": "griefgoose",
+    "name": "Grief Goose",
+    "display_name": "Grief Goose",
+    "rarity": "rare",
+    "type_category": "Bell",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.22,
+    "moves": [
+      "bell_fade",
+      "bite",
+      "hiss",
+      "snack_panic"
+    ],
+    "description": "A corpse-town honker that announces every loss like fresh gossip.",
+    "visual_token": "GG",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Feral"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "atk": 10,
+      "def": 9,
+      "spec": 13,
+      "spd": 10,
+      "luck": 10
+    },
+    "trait": "Fresh Gossip"
+  },
+  {
+    "id": "civic_mucus",
+    "name": "Civic Mucus",
+    "display_name": "Civic Mucus",
+    "rarity": "common",
+    "type_category": "Wet",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.36,
+    "moves": [
+      "slurm_cast",
+      "drip",
+      "mold_slap",
+      "sink_bless"
+    ],
+    "description": "A municipal ooze that clings to every failed effort at improvement.",
+    "visual_token": "CM",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Rust"
+    ],
+    "base_stats": {
+      "hp": 23,
+      "atk": 8,
+      "def": 10,
+      "spec": 10,
+      "spd": 8,
+      "luck": 9
+    },
+    "trait": "Improvement Allergy"
+  },
+  {
+    "id": "loopleech",
+    "name": "Loop Leech",
+    "display_name": "Loop Leech",
+    "rarity": "rare",
+    "type_category": "Glitch",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.2,
+    "moves": [
+      "soft_reset",
+      "battery_nibble",
+      "glitch_spit",
+      "grease_bell"
+    ],
+    "description": "A recurrence parasite that fattens on failed exits and brave retries.",
+    "visual_token": "LL",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Static"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 9,
+      "def": 10,
+      "spec": 14,
+      "spd": 10,
+      "luck": 11
+    },
+    "trait": "Retry Feed"
+  },
+  {
+    "id": "tarotoad",
+    "name": "Tarotoad",
+    "display_name": "Tarotoad",
+    "rarity": "rare",
+    "type_category": "Bell",
+    "level_range": [
+      8,
+      10
+    ],
+    "catch_rate": 0.19,
+    "moves": [
+      "bell_fade",
+      "mud_roll",
+      "soft_reset",
+      "mold_fridge"
+    ],
+    "description": "A lily-pad oracle croaker that reveals futures no sane route asked for.",
+    "visual_token": "TO",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "atk": 9,
+      "def": 10,
+      "spec": 14,
+      "spd": 10,
+      "luck": 11
+    },
+    "trait": "Croaked Future"
+  },
+  {
+    "id": "oracle_lint",
+    "name": "Oracle Lint",
+    "display_name": "Oracle Lint",
+    "rarity": "mega_rare",
+    "type_category": "Glitch",
+    "level_range": [
+      8,
+      10
+    ],
+    "catch_rate": 0.15,
+    "moves": [
+      "glitch_spit",
+      "paper_cut",
+      "brownout",
+      "rinse_job"
+    ],
+    "description": "A static little prophecy clot that forms where reality catches on itself.",
+    "visual_token": "OL",
+    "visual_color": [
+      206,
+      206,
+      206
+    ],
+    "types": [
+      "Glitch",
+      "Bell"
+    ],
+    "base_stats": {
+      "hp": 26,
+      "atk": 9,
+      "def": 10,
+      "spec": 15,
+      "spd": 11,
+      "luck": 12
+    },
+    "trait": "Reality Snag"
+  },
+  {
+    "id": "thrum_host",
+    "name": "Thrum Host",
+    "display_name": "Thrum Host",
+    "rarity": "mega_rare",
+    "type_category": "Static",
+    "level_range": [
+      8,
+      10
+    ],
+    "catch_rate": 0.14,
+    "moves": [
+      "arc_splash",
+      "brownout",
+      "slurm_cast",
+      "cup_nap"
+    ],
+    "description": "A wet little battery host that vibrates with someone else's afterlife.",
+    "visual_token": "TH",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Wet"
+    ],
+    "base_stats": {
+      "hp": 27,
+      "atk": 10,
+      "def": 10,
+      "spec": 15,
+      "spd": 11,
+      "luck": 11
+    },
+    "trait": "Borrowed Afterlife"
+  },
+  {
+    "id": "fate_silt",
+    "name": "Fate Silt",
+    "display_name": "Fate Silt",
+    "rarity": "rare",
+    "type_category": "Wet",
+    "level_range": [
+      8,
+      10
+    ],
+    "catch_rate": 0.18,
+    "moves": [
+      "mire_bite",
+      "paper_cut",
+      "soft_reset",
+      "bug_soup"
+    ],
+    "description": "A riverbed of tiny futures pretending to be one creature.",
+    "visual_token": "FS",
+    "visual_color": [
+      97,
+      255,
+      157
+    ],
+    "types": [
+      "Wet",
+      "Lit"
+    ],
+    "base_stats": {
+      "hp": 25,
+      "atk": 10,
+      "def": 10,
+      "spec": 14,
+      "spd": 11,
+      "luck": 11
+    },
+    "trait": "Tiny Futures"
+  },
+  {
+    "id": "cache_scarab",
+    "name": "Cache Scarab",
+    "display_name": "Cache Scarab",
+    "rarity": "rare",
+    "type_category": "Bell",
+    "level_range": [
+      8,
+      10
+    ],
+    "catch_rate": 0.17,
+    "moves": [
+      "paper_cut",
+      "ringback",
+      "cup_guard",
+      "lime_flick"
+    ],
+    "description": "A filing jewel bug that stores names in its shell and returns them wrong.",
+    "visual_token": "CS",
+    "visual_color": [
+      255,
+      227,
+      112
+    ],
+    "types": [
+      "Bell",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 9,
+      "def": 11,
+      "spec": 13,
+      "spd": 10,
+      "luck": 11
+    },
+    "trait": "Wrong Return"
+  },
+  {
+    "id": "beakblister",
+    "name": "Beak Blister",
+    "display_name": "Beak Blister",
+    "rarity": "mega_rare",
+    "type_category": "Lit",
+    "level_range": [
+      8,
+      10
+    ],
+    "catch_rate": 0.13,
+    "moves": [
+      "paper_cut",
+      "forked_wing",
+      "glitch_spit",
+      "stale_mercy"
+    ],
+    "description": "A little snapping sore that thinks ingestion is a form of literacy.",
+    "visual_token": "BE",
+    "visual_color": [
+      255,
+      135,
+      214
+    ],
+    "types": [
+      "Lit",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 26,
+      "atk": 11,
+      "def": 9,
+      "spec": 15,
+      "spd": 12,
+      "luck": 11
+    },
+    "trait": "Ingestive Reading"
+  },
+  {
+    "id": "foyer_fiend",
+    "name": "Foyer Fiend",
+    "display_name": "Foyer Fiend",
+    "rarity": "rare",
+    "type_category": "Feral",
+    "level_range": [
+      8,
+      10
+    ],
+    "catch_rate": 0.18,
+    "moves": [
+      "panic_scratch",
+      "soft_reset",
+      "hiss",
+      "counter_spill"
+    ],
+    "description": "A greeting-desk little devil that remembers every first impression forever.",
+    "visual_token": "FF",
+    "visual_color": [
+      255,
+      169,
+      108
+    ],
+    "types": [
+      "Feral",
+      "Glitch"
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 10,
+      "def": 9,
+      "spec": 12,
+      "spd": 12,
+      "luck": 10
+    },
+    "trait": "First Impression"
+  },
+  {
+    "id": "socket_saint",
+    "name": "Socket Saint",
+    "display_name": "Socket Saint",
+    "rarity": "rare",
+    "type_category": "Static",
+    "level_range": [
+      7,
+      9
+    ],
+    "catch_rate": 0.19,
+    "moves": [
+      "battery_nibble",
+      "heap_bless",
+      "arc_splash",
+      "null_kiss"
+    ],
+    "description": "A plugged-in little martyr that mistakes every surge for grace.",
+    "visual_token": "SS",
+    "visual_color": [
+      154,
+      255,
+      246
+    ],
+    "types": [
+      "Static",
+      "Rust"
+    ],
+    "base_stats": {
+      "def": 11,
+      "spec": 14,
+      "atk": 9,
+      "spd": 10,
+      "hp": 25,
+      "luck": 10
+    },
+    "trait": "Surge Grace"
+  },
+  {
+    "id": "sewer_psalm",
+    "name": "Sewer Psalm",
+    "display_name": "Sewer Psalm",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "types": [
+      "Wet",
+      "Bell"
+    ],
+    "level_range": [
+      9,
+      14
+    ],
+    "catch_rate": 0.42,
+    "moves": [
+      "slosh",
+      "ringback",
+      "sour_hymn",
+      "bad_pointer"
+    ],
+    "description": "A drain-channel cantor that sings over Mia's trail until the walls get teeth.",
+    "visual_token": "SP",
+    "visual_color": [
+      88,
+      178,
+      132
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 10,
+      "def": 12,
+      "spd": 8
+    },
+    "trait": "sings through sewer slurry and makes pursuit holy."
+  },
+  {
+    "id": "grudge_roach",
+    "name": "Grudge Roach",
+    "display_name": "Grudge Roach",
+    "rarity": "common",
+    "type_category": "Feral",
+    "types": [
+      "Feral",
+      "Rust"
+    ],
+    "level_range": [
+      8,
+      13
+    ],
+    "catch_rate": 0.55,
+    "moves": [
+      "panic_scratch",
+      "bite",
+      "stink_puff",
+      "menu_rot"
+    ],
+    "description": "A flat little hater with motel grease and a lifelong score to settle.",
+    "visual_token": "GR",
+    "visual_color": [
+      162,
+      128,
+      88
+    ],
+    "base_stats": {
+      "hp": 22,
+      "atk": 11,
+      "def": 8,
+      "spd": 11
+    },
+    "trait": "tracks slime trails and comes back madder."
+  },
+  {
+    "id": "snailshame",
+    "name": "Snailshame",
+    "display_name": "Snailshame",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "types": [
+      "Wet",
+      "Glitch"
+    ],
+    "level_range": [
+      10,
+      15
+    ],
+    "catch_rate": 0.38,
+    "moves": [
+      "drip",
+      "slosh",
+      "pressure_crush",
+      "cache_blink"
+    ],
+    "description": "It drags a bright humiliating trail that makes every room know too much.",
+    "visual_token": "SS",
+    "visual_color": [
+      110,
+      220,
+      148
+    ],
+    "base_stats": {
+      "hp": 27,
+      "atk": 9,
+      "def": 12,
+      "spd": 7
+    },
+    "trait": "turns slime into pursuit and embarrassment."
+  },
+  {
+    "id": "rathole_oracle",
+    "name": "Rathole Oracle",
+    "display_name": "Rathole Oracle",
+    "rarity": "rare",
+    "type_category": "Glitch",
+    "types": [
+      "Glitch",
+      "Bell"
+    ],
+    "level_range": [
+      15,
+      21
+    ],
+    "catch_rate": 0.24,
+    "moves": [
+      "arc_splash",
+      "ringback",
+      "glitch_gaze",
+      "oracle_static"
+    ],
+    "description": "A hole-reader that predicts where Mia will panic before Mia does.",
+    "visual_token": "RO",
+    "visual_color": [
+      166,
+      150,
+      214
+    ],
+    "base_stats": {
+      "hp": 28,
+      "atk": 12,
+      "def": 11,
+      "spd": 14
+    },
+    "trait": "calls bad futures out loud until they happen."
+  },
+  {
+    "id": "bog_witness",
+    "name": "Bog Witness",
+    "display_name": "Bog Witness",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "types": [
+      "Wet",
+      "Road"
+    ],
+    "level_range": [
+      11,
+      16
+    ],
+    "catch_rate": 0.4,
+    "moves": [
+      "slosh",
+      "drip",
+      "cup_guard",
+      "wrong_slot"
+    ],
+    "description": "It never intervenes. It just remembers every ugly decision in the marsh.",
+    "visual_token": "BW",
+    "visual_color": [
+      92,
+      160,
+      124
+    ],
+    "base_stats": {
+      "hp": 26,
+      "atk": 10,
+      "def": 13,
+      "spd": 8
+    },
+    "trait": "stores shame in waterlogged memory."
+  },
+  {
+    "id": "pamphlet_hag",
+    "name": "Pamphlet Hag",
+    "display_name": "Pamphlet Hag",
+    "rarity": "uncommon",
+    "type_category": "Lit",
+    "types": [
+      "Lit",
+      "Glitch"
+    ],
+    "level_range": [
+      12,
+      17
+    ],
+    "catch_rate": 0.36,
+    "moves": [
+      "gunk_toss",
+      "mute_burst",
+      "glitch_gaze",
+      "soft_lie"
+    ],
+    "description": "A folded menace from a damp rack of lies and treatment promises.",
+    "visual_token": "PH",
+    "visual_color": [
+      228,
+      144,
+      206
+    ],
+    "base_stats": {
+      "hp": 25,
+      "atk": 11,
+      "def": 10,
+      "spd": 11
+    },
+    "trait": "weaponizes fake information and soft panic."
+  },
+  {
+    "id": "shiver_stapler",
+    "name": "Shiver Stapler",
+    "display_name": "Shiver Stapler",
+    "rarity": "common",
+    "type_category": "Static",
+    "types": [
+      "Static",
+      "Lit"
+    ],
+    "level_range": [
+      10,
+      15
+    ],
+    "catch_rate": 0.48,
+    "moves": [
+      "battery_nibble",
+      "arc_splash",
+      "cup_guard",
+      "save_scab"
+    ],
+    "description": "A twitchy office clamp that bites harder when the battery flickers.",
+    "visual_token": "SH",
+    "visual_color": [
+      138,
+      240,
+      246
+    ],
+    "base_stats": {
+      "hp": 23,
+      "atk": 10,
+      "def": 9,
+      "spd": 12
+    },
+    "trait": "jolts loose wires and pins panic in place."
+  },
+  {
+    "id": "grim_canary",
+    "name": "Grim Canary",
+    "display_name": "Grim Canary",
+    "rarity": "rare",
+    "type_category": "Bell",
+    "types": [
+      "Bell",
+      "Feral"
+    ],
+    "level_range": [
+      14,
+      20
+    ],
+    "catch_rate": 0.29,
+    "moves": [
+      "ringback",
+      "bite",
+      "sour_hymn",
+      "cursor_bite"
+    ],
+    "description": "A warning bird for rooms nobody should enter twice.",
+    "visual_token": "GC",
+    "visual_color": [
+      250,
+      224,
+      112
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 13,
+      "def": 10,
+      "spd": 14
+    },
+    "trait": "screams before battery deaths and contamination spikes."
+  },
+  {
+    "id": "slurm_vicar",
+    "name": "Slurm Vicar",
+    "display_name": "Slurm Vicar",
+    "rarity": "rare",
+    "type_category": "Bell",
+    "types": [
+      "Bell",
+      "Wet"
+    ],
+    "level_range": [
+      16,
+      22
+    ],
+    "catch_rate": 0.27,
+    "moves": [
+      "ringback",
+      "slosh",
+      "pressure_crush",
+      "dream_fault"
+    ],
+    "description": "A clergy substitute made of ritual ooze and stale permission slips.",
+    "visual_token": "SV",
+    "visual_color": [
+      160,
+      220,
+      126
+    ],
+    "base_stats": {
+      "hp": 30,
+      "atk": 12,
+      "def": 13,
+      "spd": 9
+    },
+    "trait": "blesses slime trails into organized suffering."
+  },
+  {
+    "id": "parlor_lichen",
+    "name": "Parlor Lichen",
+    "display_name": "Parlor Lichen",
+    "rarity": "common",
+    "type_category": "Rust",
+    "types": [
+      "Rust",
+      "Wet"
+    ],
+    "level_range": [
+      11,
+      16
+    ],
+    "catch_rate": 0.5,
+    "moves": [
+      "stink_puff",
+      "drip",
+      "gunk_toss",
+      "acid_reflux"
+    ],
+    "description": "An upholstery mold that learned how to keep conversations going too long.",
+    "visual_token": "PL",
+    "visual_color": [
+      142,
+      132,
+      98
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 9,
+      "def": 11,
+      "spd": 8
+    },
+    "trait": "turns soft rooms into mold pressure traps."
+  },
+  {
+    "id": "doom_qtip",
+    "name": "Doom Q-Tip",
+    "display_name": "Doom Q-Tip",
+    "rarity": "common",
+    "type_category": "Kitchen",
+    "types": [
+      "Kitchen",
+      "Glitch"
+    ],
+    "level_range": [
+      9,
+      14
+    ],
+    "catch_rate": 0.52,
+    "moves": [
+      "drip",
+      "rinse",
+      "panic_scratch"
+    ],
+    "description": "A tiny cleaning implement that somehow makes everything filthier and meaner.",
+    "visual_token": "DQ",
+    "visual_color": [
+      198,
+      244,
+      188
+    ],
+    "base_stats": {
+      "hp": 21,
+      "atk": 9,
+      "def": 9,
+      "spd": 12
+    },
+    "trait": "fake cleaning raises shame instead of reducing it."
+  },
+  {
+    "id": "vape_lament",
+    "name": "Vape Lament",
+    "display_name": "Vape Lament",
+    "rarity": "uncommon",
+    "type_category": "Lit",
+    "types": [
+      "Lit",
+      "Static"
+    ],
+    "level_range": [
+      13,
+      18
+    ],
+    "catch_rate": 0.39,
+    "moves": [
+      "stink_puff",
+      "arc_splash",
+      "mute_burst",
+      "wire_whip"
+    ],
+    "description": "A perfumed grief cloud with a dead battery under its tongue.",
+    "visual_token": "VL",
+    "visual_color": [
+      208,
+      166,
+      236
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 11,
+      "def": 10,
+      "spd": 12
+    },
+    "trait": "fills the shell with perfumed brownout static."
+  },
+  {
+    "id": "chorus_leech",
+    "name": "Chorus Leech",
+    "display_name": "Chorus Leech",
+    "rarity": "uncommon",
+    "type_category": "Bell",
+    "types": [
+      "Bell",
+      "Wet"
+    ],
+    "level_range": [
+      14,
+      19
+    ],
+    "catch_rate": 0.37,
+    "moves": [
+      "ringback",
+      "drip",
+      "pressure_crush",
+      "void_stare"
+    ],
+    "description": "It harmonizes with nearby cries until the whole lane feels complicit.",
+    "visual_token": "CL",
+    "visual_color": [
+      130,
+      208,
+      156
+    ],
+    "base_stats": {
+      "hp": 26,
+      "atk": 10,
+      "def": 12,
+      "spd": 10
+    },
+    "trait": "multiplies panic through call-and-response."
+  },
+  {
+    "id": "battery_penance",
+    "name": "Battery Penance",
+    "display_name": "Battery Penance",
+    "rarity": "rare",
+    "type_category": "Static",
+    "types": [
+      "Static",
+      "Bell"
+    ],
+    "level_range": [
+      17,
+      24
+    ],
+    "catch_rate": 0.24,
+    "moves": [
+      "battery_nibble",
+      "arc_splash",
+      "ringback",
+      "system_leech"
+    ],
+    "description": "A walking apology of overcharge and guilt that feeds on low-power desperation.",
+    "visual_token": "BP",
+    "visual_color": [
+      142,
+      242,
+      224
+    ],
+    "base_stats": {
+      "hp": 29,
+      "atk": 13,
+      "def": 12,
+      "spd": 11
+    },
+    "trait": "low battery makes it holier and more violent."
+  },
+  {
+    "id": "fiberglass_fawn",
+    "name": "Fiberglass Fawn",
+    "display_name": "Fiberglass Fawn",
+    "rarity": "uncommon",
+    "type_category": "Road",
+    "types": [
+      "Road",
+      "Lit"
+    ],
+    "level_range": [
+      14,
+      20
+    ],
+    "catch_rate": 0.35,
+    "moves": [
+      "panic_scratch",
+      "gunk_toss",
+      "cup_guard"
+    ],
+    "description": "A decorative roadside baby-deer lie with splinter lungs and fake innocence.",
+    "visual_token": "FF",
+    "visual_color": [
+      188,
+      182,
+      132
+    ],
+    "base_stats": {
+      "hp": 26,
+      "atk": 11,
+      "def": 11,
+      "spd": 11
+    },
+    "trait": "looks harmless until it pins Mia in place."
+  },
+  {
+    "id": "septic_emoji",
+    "name": "Septic Emoji",
+    "display_name": "Septic Emoji",
+    "rarity": "common",
+    "type_category": "Glitch",
+    "types": [
+      "Glitch",
+      "Rust"
+    ],
+    "level_range": [
+      15,
+      20
+    ],
+    "catch_rate": 0.43,
+    "moves": [
+      "glitch_gaze",
+      "stink_puff",
+      "mute_burst"
+    ],
+    "description": "A dead little face that keeps rendering anyway out of sheer disrespect.",
+    "visual_token": "SE",
+    "visual_color": [
+      176,
+      174,
+      114
+    ],
+    "base_stats": {
+      "hp": 23,
+      "atk": 10,
+      "def": 9,
+      "spd": 13
+    },
+    "trait": "turns UI rot into aggressive morale damage."
+  },
+  {
+    "id": "prong_choir",
+    "name": "Prong Choir",
+    "display_name": "Prong Choir",
+    "rarity": "rare",
+    "type_category": "Static",
+    "types": [
+      "Static",
+      "Bell"
+    ],
+    "level_range": [
+      18,
+      24
+    ],
+    "catch_rate": 0.23,
+    "moves": [
+      "arc_splash",
+      "ringback",
+      "battery_nibble"
+    ],
+    "description": "A lattice of singing plugs that treats outlet hum like sacred law.",
+    "visual_token": "PC",
+    "visual_color": [
+      154,
+      250,
+      238
+    ],
+    "base_stats": {
+      "hp": 30,
+      "atk": 13,
+      "def": 13,
+      "spd": 12
+    },
+    "trait": "organizes battery pain into music."
+  },
+  {
+    "id": "oracle_phlegm",
+    "name": "Oracle Phlegm",
+    "display_name": "Oracle Phlegm",
+    "rarity": "rare",
+    "type_category": "Glitch",
+    "types": [
+      "Glitch",
+      "Wet"
+    ],
+    "level_range": [
+      22,
+      28
+    ],
+    "catch_rate": 0.2,
+    "moves": [
+      "glitch_gaze",
+      "arc_splash",
+      "pressure_crush"
+    ],
+    "description": "A wad of prophetic residue coughed up by the Tarotte engine itself.",
+    "visual_token": "OP",
+    "visual_color": [
+      170,
+      154,
+      214
+    ],
+    "base_stats": {
+      "hp": 32,
+      "atk": 14,
+      "def": 13,
+      "spd": 12
+    },
+    "trait": "predicts every bad outcome and still makes one happen."
+  },
+  {
+    "id": "tarot_larva",
+    "name": "Tarot Larva",
+    "display_name": "Tarot Larva",
+    "rarity": "uncommon",
+    "type_category": "Glitch",
+    "types": [
+      "Glitch",
+      "Bell"
+    ],
+    "level_range": [
+      21,
+      27
+    ],
+    "catch_rate": 0.31,
+    "moves": [
+      "glitch_gaze",
+      "ringback",
+      "mute_burst"
+    ],
+    "description": "A minor arcana grub that molts into worse probabilities under pressure.",
+    "visual_token": "TL",
+    "visual_color": [
+      184,
+      168,
+      226
+    ],
+    "base_stats": {
+      "hp": 28,
+      "atk": 12,
+      "def": 11,
+      "spd": 13
+    },
+    "trait": "changes pattern as soon as Mia thinks she understands it."
+  },
+  {
+    "id": "womb_cache",
+    "name": "Womb Cache",
+    "display_name": "Womb Cache",
+    "rarity": "rare",
+    "type_category": "Wet",
+    "types": [
+      "Wet",
+      "Glitch"
+    ],
+    "level_range": [
+      23,
+      29
+    ],
+    "catch_rate": 0.18,
+    "moves": [
+      "slosh",
+      "glitch_gaze",
+      "cup_guard"
+    ],
+    "description": "A storage sac in the Installed Womb that keeps things nobody should ever get back.",
+    "visual_token": "WC",
+    "visual_color": [
+      194,
+      132,
+      174
+    ],
+    "base_stats": {
+      "hp": 34,
+      "atk": 12,
+      "def": 15,
+      "spd": 10
+    },
+    "trait": "stores injuries and returns them later."
+  },
+  {
+    "id": "beak_static",
+    "name": "Beak Static",
+    "display_name": "Beak Static",
+    "rarity": "rare",
+    "type_category": "Static",
+    "types": [
+      "Static",
+      "Glitch"
+    ],
+    "level_range": [
+      23,
+      29
+    ],
+    "catch_rate": 0.19,
+    "moves": [
+      "battery_nibble",
+      "glitch_gaze",
+      "arc_splash"
+    ],
+    "description": "A fragment of the Freaky Beef Beak's intake chatter, now hunting on its own.",
+    "visual_token": "BS",
+    "visual_color": [
+      168,
+      214,
+      242
+    ],
+    "base_stats": {
+      "hp": 30,
+      "atk": 14,
+      "def": 12,
+      "spd": 14
+    },
+    "trait": "turns scanning into damage spikes."
+  },
+  {
+    "id": "foreskin_flag",
+    "name": "Foreskin Flag",
+    "display_name": "Foreskin Flag",
+    "rarity": "uncommon",
+    "type_category": "Lit",
+    "types": [
+      "Lit",
+      "Wet"
+    ],
+    "level_range": [
+      20,
+      25
+    ],
+    "catch_rate": 0.29,
+    "moves": [
+      "gunk_toss",
+      "slosh",
+      "sour_hymn"
+    ],
+    "description": "A vulgar banner of treated fabric and old slime that refuses to stop waving.",
+    "visual_token": "FF",
+    "visual_color": [
+      228,
+      150,
+      160
+    ],
+    "base_stats": {
+      "hp": 29,
+      "atk": 12,
+      "def": 11,
+      "spd": 11
+    },
+    "trait": "broadcasts humiliation until the whole room leans in."
+  },
+  {
+    "id": "slug_judge",
+    "name": "Slug Judge",
+    "display_name": "Slug Judge",
+    "rarity": "rare",
+    "type_category": "Wet",
+    "types": [
+      "Wet",
+      "Road"
+    ],
+    "level_range": [
+      21,
+      27
+    ],
+    "catch_rate": 0.22,
+    "moves": [
+      "drip",
+      "pressure_crush",
+      "bite"
+    ],
+    "description": "A bench-sized mollusk that passes sentence by making retreat impossible.",
+    "visual_token": "SJ",
+    "visual_color": [
+      136,
+      198,
+      142
+    ],
+    "base_stats": {
+      "hp": 35,
+      "atk": 13,
+      "def": 15,
+      "spd": 8
+    },
+    "trait": "punishes backtracking and indecision."
+  },
+  {
+    "id": "gallowplug",
+    "name": "Gallowplug",
+    "display_name": "Gallowplug",
+    "rarity": "rare",
+    "type_category": "Static",
+    "types": [
+      "Static",
+      "Rust"
+    ],
+    "level_range": [
+      22,
+      28
+    ],
+    "catch_rate": 0.21,
+    "moves": [
+      "battery_nibble",
+      "stink_puff",
+      "arc_splash"
+    ],
+    "description": "A hanging socket bundle that smells like cooked plastic and final choices.",
+    "visual_token": "GP",
+    "visual_color": [
+      166,
+      196,
+      146
+    ],
+    "base_stats": {
+      "hp": 31,
+      "atk": 14,
+      "def": 13,
+      "spd": 11
+    },
+    "trait": "feeds on terminal low-power states."
+  },
+  {
+    "id": "mucus_deacon",
+    "name": "Mucus Deacon",
+    "display_name": "Mucus Deacon",
+    "rarity": "uncommon",
+    "type_category": "Bell",
+    "types": [
+      "Bell",
+      "Kitchen"
+    ],
+    "level_range": [
+      19,
+      24
+    ],
+    "catch_rate": 0.3,
+    "moves": [
+      "ringback",
+      "rinse",
+      "sour_hymn"
+    ],
+    "description": "It officiates a church of runoff and petty spiritual blackmail.",
+    "visual_token": "MD",
+    "visual_color": [
+      182,
+      216,
+      146
+    ],
+    "base_stats": {
+      "hp": 28,
+      "atk": 11,
+      "def": 13,
+      "spd": 10
+    },
+    "trait": "converts relief into obligation."
+  },
+  {
+    "id": "angel_of_mildew",
+    "name": "Angel of Mildew",
+    "display_name": "Angel of Mildew",
+    "rarity": "mega_rare",
+    "type_category": "Rust",
+    "types": [
+      "Rust",
+      "Bell"
+    ],
+    "level_range": [
+      24,
+      30
+    ],
+    "catch_rate": 0.14,
+    "moves": [
+      "stink_puff",
+      "ringback",
+      "pressure_crush"
+    ],
+    "description": "A holy apartment stain with wings made of old wet drywall.",
+    "visual_token": "AM",
+    "visual_color": [
+      178,
+      168,
+      122
+    ],
+    "base_stats": {
+      "hp": 36,
+      "atk": 14,
+      "def": 16,
+      "spd": 9
+    },
+    "trait": "turns sacred space into rot attrition."
+  },
+  {
+    "id": "screen_rictus",
+    "name": "Screen Rictus",
+    "display_name": "Screen Rictus",
+    "rarity": "rare",
+    "type_category": "Glitch",
+    "types": [
+      "Glitch",
+      "Static"
+    ],
+    "level_range": [
+      25,
+      31
+    ],
+    "catch_rate": 0.18,
+    "moves": [
+      "glitch_gaze",
+      "arc_splash",
+      "mute_burst"
+    ],
+    "description": "A frozen grin caught between scanlines and bad intentions.",
+    "visual_token": "SR",
+    "visual_color": [
+      172,
+      172,
+      232
+    ],
+    "base_stats": {
+      "hp": 31,
+      "atk": 14,
+      "def": 13,
+      "spd": 15
+    },
+    "trait": "stuns by making the shell feel watched."
+  },
+  {
+    "id": "tarotte_bristle",
+    "name": "Tarotte Bristle",
+    "display_name": "Tarotte Bristle",
+    "rarity": "rare",
+    "type_category": "Glitch",
+    "types": [
+      "Glitch",
+      "Bell"
+    ],
+    "level_range": [
+      24,
+      30
+    ],
+    "catch_rate": 0.2,
+    "moves": [
+      "glitch_gaze",
+      "ringback",
+      "cup_guard"
+    ],
+    "description": "A hair-thin prediction splinter that keeps snagging the future.",
+    "visual_token": "TB",
+    "visual_color": [
+      188,
+      176,
+      238
+    ],
+    "base_stats": {
+      "hp": 30,
+      "atk": 13,
+      "def": 14,
+      "spd": 13
+    },
+    "trait": "hooks probability and refuses clean outcomes."
+  },
+  {
+    "id": "necrowave",
+    "name": "Necrowave",
+    "display_name": "Necrowave",
+    "rarity": "mega_rare",
+    "type_category": "Static",
+    "types": [
+      "Static",
+      "Kitchen"
+    ],
+    "level_range": [
+      25,
+      32
+    ],
+    "catch_rate": 0.13,
+    "moves": [
+      "arc_splash",
+      "battery_nibble",
+      "pressure_crush"
+    ],
+    "description": "An appliance ghost that reheats trauma until it sparks.",
+    "visual_token": "NW",
+    "visual_color": [
+      180,
+      230,
+      192
+    ],
+    "base_stats": {
+      "hp": 34,
+      "atk": 15,
+      "def": 14,
+      "spd": 12
+    },
+    "trait": "turns stale damage back on at full voltage."
+  },
+  {
+    "id": "dirt_dualsoul",
+    "name": "Dirt Dualsoul",
+    "display_name": "Dirt Dualsoul",
+    "rarity": "mega_rare",
+    "type_category": "Glitch",
+    "types": [
+      "Glitch",
+      "Wet"
+    ],
+    "level_range": [
+      26,
+      33
+    ],
+    "catch_rate": 0.12,
+    "moves": [
+      "glitch_gaze",
+      "slosh",
+      "sour_hymn"
+    ],
+    "description": "A twin-screen haunt that mirrors Mia's worst self from the wrong angle.",
+    "visual_token": "DD",
+    "visual_color": [
+      194,
+      144,
+      188
+    ],
+    "base_stats": {
+      "hp": 33,
+      "atk": 15,
+      "def": 14,
+      "spd": 14
+    },
+    "trait": "splits perspective and doubles emotional bleed."
+  },
+  {
+    "id": "slurm_foreman",
+    "name": "Slurm Foreman",
+    "display_name": "Slurm Foreman",
+    "rarity": "rare",
+    "type_category": "Road",
+    "types": [
+      "Road",
+      "Wet"
+    ],
+    "level_range": [
+      22,
+      28
+    ],
+    "catch_rate": 0.2,
+    "moves": [
+      "pressure_crush",
+      "slosh",
+      "cup_guard"
+    ],
+    "description": "A factory-floor bully who thinks every trail is unpaid labor.",
+    "visual_token": "SF",
+    "visual_color": [
+      148,
+      176,
+      124
+    ],
+    "base_stats": {
+      "hp": 34,
+      "atk": 14,
+      "def": 14,
+      "spd": 10
+    },
+    "trait": "organizes slime into hostile workflow."
+  },
+  {
+    "id": "asscream_saint",
+    "name": "Asscream Saint",
+    "display_name": "Asscream Saint",
+    "rarity": "mega_rare",
+    "type_category": "Bell",
+    "types": [
+      "Bell",
+      "Lit"
+    ],
+    "level_range": [
+      27,
+      34
+    ],
+    "catch_rate": 0.11,
+    "moves": [
+      "ringback",
+      "sour_hymn",
+      "glitch_gaze"
+    ],
+    "description": "A spotlight martyr of sticky revelation and theatrical pain.",
+    "visual_token": "AC",
+    "visual_color": [
+      236,
+      162,
+      196
+    ],
+    "base_stats": {
+      "hp": 35,
+      "atk": 15,
+      "def": 15,
+      "spd": 13
+    },
+    "trait": "weaponizes public shame into a boss-tier chorus."
+  },
+  {
+    "id": "krawktopus",
+    "name": "Krawktopus",
+    "display_name": "Krawktopus",
+    "rarity": "mega_rare",
+    "type_category": "Wet",
+    "types": [
+      "Wet",
+      "Feral"
+    ],
+    "level_range": [
+      28,
+      36
+    ],
+    "catch_rate": 0.1,
+    "moves": [
+      "slosh",
+      "pressure_crush",
+      "tongue_tackle"
+    ],
+    "description": "A route-stalking grabber that treats low battery like a dinner bell.",
+    "visual_token": "KT",
+    "visual_color": [
+      94,
+      202,
+      156
+    ],
+    "base_stats": {
+      "hp": 38,
+      "atk": 16,
+      "def": 15,
+      "spd": 13
+    },
+    "trait": "hunts battery fear and tightens chase pressure."
+  },
+  {
+    "id": "tonguetackle",
+    "name": "Tonguetackle",
+    "display_name": "Tonguetackle",
+    "rarity": "rare",
+    "type_category": "Feral",
+    "types": [
+      "Feral",
+      "Wet"
+    ],
+    "level_range": [
+      24,
+      31
+    ],
+    "catch_rate": 0.18,
+    "moves": [
+      "bite",
+      "panic_scratch",
+      "tongue_tackle"
+    ],
+    "description": "A lunging pressure-shape that interrupts clean movement and clean plans.",
+    "visual_token": "TT",
+    "visual_color": [
+      214,
+      126,
+      150
+    ],
+    "base_stats": {
+      "hp": 31,
+      "atk": 16,
+      "def": 11,
+      "spd": 15
+    },
+    "trait": "disables timing and marks targets for stalker recontact."
+  },
+  {
+    "id": "dripphora",
+    "name": "Dripphora",
+    "display_name": "Dripphora",
+    "rarity": "uncommon",
+    "type_category": "Wet",
+    "types": [
+      "Wet",
+      "Glitch"
+    ],
+    "level_range": [
+      19,
+      26
+    ],
+    "catch_rate": 0.32,
+    "moves": [
+      "drip",
+      "slosh",
+      "glitch_gaze"
+    ],
+    "description": "A pretty leaking thing that leaves every room worse than it found it.",
+    "visual_token": "DP",
+    "visual_color": [
+      122,
+      224,
+      170
+    ],
+    "base_stats": {
+      "hp": 28,
+      "atk": 12,
+      "def": 10,
+      "spd": 15
+    },
+    "trait": "turns small leaks into route memory."
+  },
+  {
+    "id": "scar_motel",
+    "name": "Scar Motel",
+    "display_name": "Scar Motel",
+    "rarity": "rare",
+    "type_category": "Road",
+    "types": [
+      "Road",
+      "Rust"
+    ],
+    "level_range": [
+      22,
+      29
+    ],
+    "catch_rate": 0.21,
+    "moves": [
+      "mud_roll",
+      "stink_puff",
+      "sour_hymn"
+    ],
+    "description": "A roadside room folded into a walking bad decision.",
+    "visual_token": "SM",
+    "visual_color": [
+      176,
+      126,
+      100
+    ],
+    "base_stats": {
+      "hp": 34,
+      "atk": 13,
+      "def": 15,
+      "spd": 9
+    },
+    "trait": "converts rest points into debt and stain pressure."
+  },
+  {
+    "id": "volt_choir",
+    "name": "Volt Choir",
+    "display_name": "Volt Choir",
+    "rarity": "rare",
+    "type_category": "Static",
+    "types": [
+      "Static",
+      "Bell"
+    ],
+    "level_range": [
+      24,
+      32
+    ],
+    "catch_rate": 0.2,
+    "moves": [
+      "arc_splash",
+      "ringback",
+      "battery_nibble"
+    ],
+    "description": "A chorus of bad plugs singing in a language made of amperage.",
+    "visual_token": "VC",
+    "visual_color": [
+      140,
+      250,
+      230
+    ],
+    "base_stats": {
+      "hp": 32,
+      "atk": 15,
+      "def": 13,
+      "spd": 14
+    },
+    "trait": "makes battery warnings louder and harder to ignore."
+  },
+  {
+    "id": "receipt_aphid",
+    "name": "Receipt Aphid",
+    "display_name": "Receipt Aphid",
+    "rarity": "common",
+    "type_category": "Lit",
+    "types": [
+      "Lit",
+      "Bell"
+    ],
+    "level_range": [
+      16,
+      23
+    ],
+    "catch_rate": 0.44,
+    "moves": [
+      "paper_cut",
+      "ringback",
+      "drip"
+    ],
+    "description": "A paper parasite that records tiny debts until the whole route belongs to it.",
+    "visual_token": "RA",
+    "visual_color": [
+      230,
+      220,
+      138
+    ],
+    "base_stats": {
+      "hp": 24,
+      "atk": 11,
+      "def": 9,
+      "spd": 13
+    },
+    "trait": "multiplies small costs into route-wide shame."
+  },
+  {
+    "id": "civic_ulcer",
+    "name": "Civic Ulcer",
+    "display_name": "Civic Ulcer",
+    "rarity": "uncommon",
+    "type_category": "Rust",
+    "types": [
+      "Rust",
+      "Road"
+    ],
+    "level_range": [
+      20,
+      27
+    ],
+    "catch_rate": 0.33,
+    "moves": [
+      "stink_puff",
+      "waste_bloom",
+      "mud_roll"
+    ],
+    "description": "A town-service wound that learned how to stand upright and complain.",
+    "visual_token": "CU",
+    "visual_color": [
+      158,
+      120,
+      104
+    ],
+    "base_stats": {
+      "hp": 31,
+      "atk": 12,
+      "def": 14,
+      "spd": 8
+    },
+    "trait": "turns town safety into local rot."
+  },
+  {
+    "id": "tarotte_nurse",
+    "name": "Tarotte Nurse",
+    "display_name": "Tarotte Nurse",
+    "rarity": "rare",
+    "type_category": "Glitch",
+    "types": [
+      "Glitch",
+      "Kitchen"
+    ],
+    "level_range": [
+      25,
+      33
+    ],
+    "catch_rate": 0.19,
+    "moves": [
+      "glitch_gaze",
+      "rinse",
+      "sour_hymn"
+    ],
+    "description": "An oracle-care attendant that heals the wrong part on purpose.",
+    "visual_token": "TN",
+    "visual_color": [
+      196,
+      174,
+      226
+    ],
+    "base_stats": {
+      "hp": 33,
+      "atk": 12,
+      "def": 15,
+      "spd": 13
+    },
+    "trait": "false relief with prediction hooks."
+  },
+  {
+    "id": "wound_fawn",
+    "name": "Wound Fawn",
+    "display_name": "Wound Fawn",
+    "rarity": "uncommon",
+    "type_category": "Feral",
+    "types": [
+      "Feral",
+      "Lit"
+    ],
+    "level_range": [
+      19,
+      26
+    ],
+    "catch_rate": 0.31,
+    "moves": [
+      "panic_scratch",
+      "bite",
+      "shame_spike"
+    ],
+    "description": "It looks delicate until the room notices what it is really feeding on.",
+    "visual_token": "WF",
+    "visual_color": [
+      226,
+      164,
+      154
+    ],
+    "base_stats": {
+      "hp": 27,
+      "atk": 14,
+      "def": 9,
+      "spd": 15
+    },
+    "trait": "weaponizes pity and pursuit."
+  },
+  {
+    "id": "socket_widow",
+    "name": "Socket Widow",
+    "display_name": "Socket Widow",
+    "rarity": "rare",
+    "type_category": "Static",
+    "types": [
+      "Static",
+      "Feral"
+    ],
+    "level_range": [
+      25,
+      33
+    ],
+    "catch_rate": 0.18,
+    "moves": [
+      "plug_pull",
+      "battery_nibble",
+      "bite"
+    ],
+    "description": "A patient little outlet widow that waits for panic hands.",
+    "visual_token": "SW",
+    "visual_color": [
+      134,
+      232,
+      218
+    ],
+    "base_stats": {
+      "hp": 30,
+      "atk": 15,
+      "def": 12,
+      "spd": 15
+    },
+    "trait": "punishes loose plugs and wasted charge."
+  },
+  {
+    "id": "swill_sibyl",
+    "name": "Swill Sibyl",
+    "display_name": "Swill Sibyl",
+    "rarity": "rare",
+    "type_category": "Wet",
+    "types": [
+      "Wet",
+      "Bell"
+    ],
+    "level_range": [
+      25,
+      32
+    ],
+    "catch_rate": 0.18,
+    "moves": [
+      "slosh",
+      "sour_hymn",
+      "ringback"
+    ],
+    "description": "A dirty prophet in a cup, always correct for the worst reason.",
+    "visual_token": "SS",
+    "visual_color": [
+      142,
+      212,
+      154
+    ],
+    "base_stats": {
+      "hp": 32,
+      "atk": 13,
+      "def": 13,
+      "spd": 13
+    },
+    "trait": "predicts pressure spikes and sings them into being."
+  },
+  {
+    "id": "queue_maggot",
+    "name": "Queue Maggot",
+    "display_name": "Queue Maggot",
+    "rarity": "common",
+    "type_category": "Road",
+    "types": [
+      "Road",
+      "Glitch"
+    ],
+    "level_range": [
+      17,
+      24
+    ],
+    "catch_rate": 0.46,
+    "moves": [
+      "panic_scratch",
+      "glitch_gaze",
+      "mud_roll"
+    ],
+    "description": "A line-waiting parasite that loves menus more than outcomes.",
+    "visual_token": "QM",
+    "visual_color": [
+      180,
+      182,
+      122
+    ],
+    "base_stats": {
+      "hp": 25,
+      "atk": 10,
+      "def": 10,
+      "spd": 14
+    },
+    "trait": "slows progress by making every option feel late."
+  },
+  {
+    "id": "romance_gland",
+    "name": "Romance Gland",
+    "display_name": "Romance Gland",
+    "rarity": "rare",
+    "type_category": "Lit",
+    "types": [
+      "Lit",
+      "Wet"
+    ],
+    "level_range": [
+      22,
+      30
+    ],
+    "catch_rate": 0.2,
+    "moves": [
+      "shame_spike",
+      "slosh",
+      "mute_burst"
+    ],
+    "description": "A dating-app organ with unread messages pulsing under its skin.",
+    "visual_token": "RG",
+    "visual_color": [
+      236,
+      142,
+      202
+    ],
+    "base_stats": {
+      "hp": 30,
+      "atk": 13,
+      "def": 11,
+      "spd": 14
+    },
+    "trait": "turns validation loops into battery cost."
+  },
+  {
+    "id": "selfieghast",
+    "name": "Selfieghast",
+    "display_name": "Selfieghast",
+    "rarity": "uncommon",
+    "type_category": "Glitch",
+    "types": [
+      "Glitch",
+      "Lit"
+    ],
+    "level_range": [
+      21,
+      28
+    ],
+    "catch_rate": 0.3,
+    "moves": [
+      "glitch_gaze",
+      "shame_spike",
+      "paper_cut"
+    ],
+    "description": "A profile-camera haunting that likes Mia better when she is losing charge.",
+    "visual_token": "SG",
+    "visual_color": [
+      218,
+      148,
+      230
+    ],
+    "base_stats": {
+      "hp": 27,
+      "atk": 13,
+      "def": 10,
+      "spd": 16
+    },
+    "trait": "feeds on vanity and bad timing."
+  },
+  {
+    "id": "slurm_factor",
+    "name": "Slurm Factor",
+    "display_name": "Slurm Factor",
+    "rarity": "mega_rare",
+    "type_category": "Wet",
+    "types": [
+      "Wet",
+      "Road"
+    ],
+    "level_range": [
+      28,
+      36
+    ],
+    "catch_rate": 0.12,
+    "moves": [
+      "pressure_crush",
+      "slurm_cast",
+      "waste_bloom"
+    ],
+    "description": "A production-line ooze manager that wants every trail optimized for suffering.",
+    "visual_token": "SF",
+    "visual_color": [
+      118,
+      210,
+      132
+    ],
+    "base_stats": {
+      "hp": 40,
+      "atk": 15,
+      "def": 16,
+      "spd": 9
+    },
+    "trait": "turns slime into workflow and workflow into attrition."
+  },
+  {
+    "id": "battery_bride",
+    "name": "Battery Bride",
+    "display_name": "Battery Bride",
+    "rarity": "mega_rare",
+    "type_category": "Static",
+    "types": [
+      "Static",
+      "Bell"
+    ],
+    "level_range": [
+      29,
+      37
+    ],
+    "catch_rate": 0.11,
+    "moves": [
+      "arc_splash",
+      "battery_nibble",
+      "sour_hymn"
+    ],
+    "description": "A white-hot charge vow that only shows up when power is nearly gone.",
+    "visual_token": "BB",
+    "visual_color": [
+      246,
+      240,
+      178
+    ],
+    "base_stats": {
+      "hp": 36,
+      "atk": 16,
+      "def": 15,
+      "spd": 13
+    },
+    "trait": "low battery makes it radiant and cruel."
+  },
+  {
+    "id": "drippy_presence",
+    "name": "Drippy Presence",
+    "display_name": "Drippy Presence",
+    "rarity": "mega_rare",
+    "type_category": "Glitch",
+    "types": [
+      "Glitch",
+      "Wet"
+    ],
+    "level_range": [
+      30,
+      38
+    ],
+    "catch_rate": 0.1,
+    "moves": [
+      "glitch_gaze",
+      "pressure_crush",
+      "sour_hymn"
+    ],
+    "description": "Not Drippy exactly. The part of him that keeps surviving in the shell.",
+    "visual_token": "DP",
+    "visual_color": [
+      184,
+      238,
+      166
+    ],
+    "base_stats": {
+      "hp": 38,
+      "atk": 15,
+      "def": 15,
+      "spd": 14
+    },
+    "trait": "raises tremor, smear, and the feeling of being watched."
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "current_scene_id": "lounge_cartilage_walk",
+  "current_map_id": "lounge_cartilage_walk",
+  "current_map_kind": "dungeon",
+  "player_position": {
+    "x": 18,
+    "y": 68
+  },
+  "flags": {
+    "mia_age": 27,
+    "master_quef_rematch_cleared": true
+  },
+  "inventory": {
+    "battery_cell": 1,
+    "bio_battery": 1,
+    "slime_rag": 2
+  },
+  "objective_text": "Beat the wheezle helper shell.",
+  "objective_history": [
+    "Debug preset: Wheezle."
+  ],
+  "shame": 20
+}

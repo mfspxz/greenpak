@@ -1,0 +1,719 @@
+[
+  {
+    "id": "dustcourt_rival",
+    "name": "Dustcourt Rival",
+    "team": [
+      "snake_slake",
+      "slorbunk"
+    ],
+    "ai_role": "predator",
+    "enemy_roles": [
+      "predator",
+      "brute"
+    ],
+    "reward_items": [
+      {
+        "item_id": "pak_ball",
+        "count": 1
+      }
+    ],
+    "exp_reward": 10,
+    "battle_class": "rival_gate"
+  },
+  {
+    "id": "bell_archive_keeper",
+    "name": "Bell Archive Keeper",
+    "team": [
+      "spec_bell",
+      "archive_mold",
+      "funeral_chime"
+    ],
+    "ai_role": "mold",
+    "enemy_roles": [
+      "support",
+      "mold",
+      "support"
+    ],
+    "reward_items": [
+      {
+        "item_id": "slime_patch",
+        "count": 1
+      }
+    ],
+    "exp_reward": 14,
+    "battle_class": "archive_guard"
+  },
+  {
+    "id": "ivy_lake_roamer",
+    "name": "Ivy Lake Roamer",
+    "team": [
+      "fur_eel",
+      "dampurr",
+      "puddlepup"
+    ],
+    "ai_role": "predator",
+    "enemy_roles": [
+      "trick",
+      "predator",
+      "brute"
+    ],
+    "reward_items": [
+      {
+        "item_id": "snack_heal",
+        "count": 1
+      }
+    ],
+    "exp_reward": 14,
+    "battle_class": "route_hunter"
+  },
+  {
+    "id": "receipt_warden",
+    "name": "Receipt Warden",
+    "team": [
+      "trash_saint",
+      "swampdad",
+      "gudg0y_prime"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "support",
+      "brute",
+      "predator"
+    ],
+    "reward_items": [
+      {
+        "item_id": "receipt_fang",
+        "count": 1
+      }
+    ],
+    "exp_reward": 20,
+    "boss_mechanics": {
+      "phase_turn": 4,
+      "phase_line": "Receipt Warden opens the vault guts. Waste depth spikes.",
+      "phase_slime": 10,
+      "phase_battery": 5,
+      "sour_turn": 6,
+      "sour_line": "The relic room goes sour and mean.",
+      "predator_turn": 5,
+      "predator_id": "stalker_redditor",
+      "predator_line": "Something in the stacks learns Mia's trail."
+    },
+    "battle_class": "relic_boss"
+  },
+  {
+    "id": "dll_do",
+    "name": "DLL.DO",
+    "team": [
+      "plug_slug",
+      "plugroach",
+      "hilo_tick"
+    ],
+    "ai_role": "static",
+    "enemy_roles": [
+      "static",
+      "static",
+      "trick"
+    ],
+    "reward_items": [
+      {
+        "item_id": "bio_battery",
+        "count": 1
+      }
+    ],
+    "objective_after": "Get through Ivy Lake and push into the archive.",
+    "exp_reward": 18,
+    "battle_class": "custody_gate"
+  },
+  {
+    "id": "master_quef",
+    "name": "m@stER QUEF",
+    "team": [
+      "lounge_larva",
+      "slurm_limon",
+      "stinkit"
+    ],
+    "ai_role": "mold",
+    "enemy_roles": [
+      "mold",
+      "support",
+      "predator"
+    ],
+    "reward_items": [
+      {
+        "item_id": "slime_rag",
+        "count": 1
+      }
+    ],
+    "objective_after": "Keep charge alive on Ivy Causeway.",
+    "exp_reward": 16,
+    "battle_class": "social_boss"
+  },
+  {
+    "id": "cd_ease_attendant",
+    "name": "CD-EASE Attendant",
+    "team": [
+      "cdeel",
+      "eyelug",
+      "spec_bell"
+    ],
+    "ai_role": "trick",
+    "enemy_roles": [
+      "support",
+      "trick",
+      "support"
+    ],
+    "reward_items": [
+      {
+        "item_id": "bug_salt",
+        "count": 1
+      }
+    ],
+    "objective_after": "Find the archive switch and open the vault path.",
+    "exp_reward": 16,
+    "battle_class": "false_care"
+  },
+  {
+    "id": "drippy_miniboss",
+    "name": "Drippy",
+    "team": [
+      "lounge_larva",
+      "drainwink",
+      "plugroach"
+    ],
+    "ai_role": "trick",
+    "enemy_roles": [
+      "mold",
+      "trick",
+      "static"
+    ],
+    "reward_items": [
+      {
+        "item_id": "slime_rag",
+        "count": 1
+      }
+    ],
+    "exp_reward": 18,
+    "boss_mechanics": {
+      "phase_turn": 3,
+      "phase_line": "Drippy crawls deeper into the shell and the screen goes greasy.",
+      "phase_slime": 8,
+      "phase_battery": 3
+    },
+    "battle_class": "antihero_breach"
+  },
+  {
+    "id": "drippy_rematch",
+    "name": "Drippy / Shrinkage",
+    "team": [
+      "eyelug",
+      "nemesis_gemini_flux",
+      "gudg0y_prime"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "trick",
+      "trick",
+      "predator"
+    ],
+    "reward_items": [
+      {
+        "item_id": "bio_battery",
+        "count": 1
+      }
+    ],
+    "exp_reward": 24,
+    "boss_mechanics": {
+      "phase_turn": 3,
+      "phase_line": "Drippy splits into screen-smear afterimages.",
+      "phase_slime": 10,
+      "phase_battery": 6,
+      "sour_turn": 5,
+      "sour_line": "Shrinkage residue gets into everything.",
+      "predator_turn": 4,
+      "predator_id": "drippy",
+      "predator_line": "Drippy keeps showing up from the shell seams."
+    },
+    "battle_class": "terminal_antagonist"
+  },
+  {
+    "id": "spillwalk_broker",
+    "name": "Spillwalk Broker",
+    "team": [
+      "cable_gob",
+      "motel_mite",
+      "receipt_wasp"
+    ],
+    "ai_role": "trick",
+    "enemy_roles": [
+      "static",
+      "predator",
+      "trick"
+    ],
+    "reward_items": [
+      {
+        "item_id": "battery_cell",
+        "count": 1
+      }
+    ],
+    "objective_after": "Cut through Spillwalk Spur and decide whether false care is worth the detour.",
+    "exp_reward": 18,
+    "battle_class": "supply_broker"
+  },
+  {
+    "id": "false_care_nurse",
+    "name": "False-Care Nurse",
+    "team": [
+      "spa_ticklet",
+      "cdeel",
+      "cup_scab"
+    ],
+    "ai_role": "support",
+    "enemy_roles": [
+      "support",
+      "support",
+      "mold"
+    ],
+    "reward_items": [
+      {
+        "item_id": "bio_battery",
+        "count": 1
+      }
+    ],
+    "objective_after": "Use the ward if you must, then get back to real custody.",
+    "exp_reward": 19,
+    "battle_class": "syrup_guard"
+  },
+  {
+    "id": "quef_bouncer",
+    "name": "QUEF Bouncer",
+    "team": [
+      "lounge_larva",
+      "motel_mite",
+      "rotbun"
+    ],
+    "ai_role": "predator",
+    "enemy_roles": [
+      "mold",
+      "predator",
+      "predator"
+    ],
+    "reward_items": [
+      {
+        "item_id": "slime_rag",
+        "count": 1
+      }
+    ],
+    "objective_after": "Spillwalk is open. Keep your battery mean enough to cross it.",
+    "exp_reward": 17,
+    "battle_class": "social_gate"
+  },
+  {
+    "id": "dll_do_recall",
+    "name": "DLL.DO / Recall",
+    "team": [
+      "plugroach",
+      "hilo_tick",
+      "cable_gob"
+    ],
+    "ai_role": "static",
+    "enemy_roles": [
+      "static",
+      "trick",
+      "static"
+    ],
+    "reward_items": [
+      {
+        "item_id": "bio_battery",
+        "count": 2
+      }
+    ],
+    "objective_after": "Take the second custody payout and push toward the ward or the archive.",
+    "exp_reward": 20,
+    "battle_class": "recall_enforcer"
+  },
+  {
+    "id": "cumdumstar_gz",
+    "name": "CUMDUMSTAR.GZ",
+    "team": [
+      "vape_lament",
+      "adslug",
+      "prong_choir"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "static",
+      "trick",
+      "boss"
+    ],
+    "reward_items": [
+      {
+        "item_id": "bio_battery",
+        "count": 1
+      }
+    ],
+    "objective_after": "Push deeper into the swamp signal lattice.",
+    "exp_reward": 26,
+    "boss_mechanics": {
+      "phase_turn": 3,
+      "phase_line": "The studio feed sharpens and the shell starts performing back.",
+      "phase_slime": 9,
+      "phase_battery": 4,
+      "sour_turn": 5,
+      "sour_line": "Broadcast syrup coats the command band.",
+      "predator_turn": 4,
+      "predator_id": "cumdumstar_feed",
+      "predator_line": "The signal tags Mia and starts following."
+    },
+    "battle_class": "broadcast_idol"
+  },
+  {
+    "id": "8trackmarx",
+    "name": "8TRACKMARX",
+    "team": [
+      "chorus_leech",
+      "grim_canary",
+      "necrowave"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "support",
+      "predator",
+      "boss"
+    ],
+    "reward_items": [
+      {
+        "item_id": "battery_cell",
+        "count": 2
+      }
+    ],
+    "objective_after": "Survive the rhythm war and breach Master Quef's collapse wing.",
+    "exp_reward": 28,
+    "boss_mechanics": {
+      "phase_turn": 2,
+      "phase_line": "The beat desyncs. Commands feel late.",
+      "phase_slime": 7,
+      "phase_battery": 5,
+      "sour_turn": 4,
+      "sour_line": "Bass coughs sludge into every meter.",
+      "predator_turn": 5,
+      "predator_id": "8track_echo",
+      "predator_line": "An afterbeat keeps stalking Mia."
+    },
+    "battle_class": "signal_dj"
+  },
+  {
+    "id": "master_quef_rematch",
+    "name": "m@stER QUEF / REMATCH",
+    "team": [
+      "fiberglass_fawn",
+      "foreskin_flag",
+      "slurm_foreman"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "predator",
+      "support",
+      "brute"
+    ],
+    "reward_items": [
+      {
+        "item_id": "slime_rag",
+        "count": 2
+      }
+    ],
+    "objective_after": "Leave the vice palace and commit to Death Point.",
+    "exp_reward": 30,
+    "boss_mechanics": {
+      "phase_turn": 3,
+      "phase_line": "Quef turns the room into a humiliating pageant.",
+      "phase_slime": 10,
+      "phase_battery": 5,
+      "sour_turn": 5,
+      "sour_line": "Vanity and shame start eating battery together.",
+      "predator_turn": 4,
+      "predator_id": "quef_hounds",
+      "predator_line": "The palace staff starts chasing Mia's trail."
+    },
+    "battle_class": "vice_palace"
+  },
+  {
+    "id": "ballsackian_lounge_lizard_wheezle",
+    "name": "Drippy's Lounge Wheezle",
+    "team": [
+      "scar_motel",
+      "krawktopus",
+      "drippy_presence"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "mold",
+      "boss",
+      "boss"
+    ],
+    "reward_items": [
+      {
+        "item_id": "mire_bait",
+        "count": 1
+      }
+    ],
+    "objective_after": "Wheezle folds into the shell. The final descent opens harder.",
+    "exp_reward": 30,
+    "boss_mechanics": {
+      "phase_turn": 2,
+      "phase_line": "The snow-suit sloughs off and the helper gets mean.",
+      "phase_slime": 11,
+      "phase_battery": 4,
+      "sour_turn": 6,
+      "sour_line": "Its rot shell fogs the screen from inside.",
+      "predator_turn": 4,
+      "predator_id": "wheezle",
+      "predator_line": "Wheezle nests in the route-back seams."
+    },
+    "battle_class": "wheezle_helper_boss"
+  },
+  {
+    "id": "oracle_tarotte_threshold",
+    "name": "Oracle Threshold",
+    "team": [
+      "rathole_oracle",
+      "battery_penance",
+      "screen_rictus"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "trick",
+      "boss",
+      "predator"
+    ],
+    "reward_items": [
+      {
+        "item_id": "bio_battery",
+        "count": 1
+      }
+    ],
+    "objective_after": "Cross into the Oracle Atrium.",
+    "exp_reward": 32,
+    "boss_mechanics": {
+      "phase_turn": 2,
+      "phase_line": "The threshold starts predicting Mia's inputs.",
+      "phase_slime": 8,
+      "phase_battery": 6,
+      "sour_turn": 5,
+      "sour_line": "The shell begins answering before Mia acts.",
+      "predator_turn": 3,
+      "predator_id": "threshold_echo",
+      "predator_line": "A future version of the fight starts hunting backward."
+    },
+    "battle_class": "threshold_guard"
+  },
+  {
+    "id": "cooter_cache_guard",
+    "name": "Cooter Cache Guard",
+    "team": [
+      "tarot_larva",
+      "oracle_phlegm",
+      "womb_cache"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "trick",
+      "boss",
+      "support"
+    ],
+    "reward_items": [
+      {
+        "item_id": "scrap_ball",
+        "count": 2
+      }
+    ],
+    "objective_after": "Reach the Tarotte Engine and survive the intake mouth.",
+    "exp_reward": 34,
+    "boss_mechanics": {
+      "phase_turn": 3,
+      "phase_line": "The Cache swallows the registry and spits it back wrong.",
+      "phase_slime": 9,
+      "phase_battery": 6,
+      "sour_turn": 5,
+      "sour_line": "Stored shame starts replaying on the HUD.",
+      "predator_turn": 6,
+      "predator_id": "cache_recall",
+      "predator_line": "The archive itself starts tracking Mia."
+    },
+    "battle_class": "cache_guard"
+  },
+  {
+    "id": "freaky_beef_beak",
+    "name": "Freaky Beef Beak",
+    "team": [
+      "tonguetackle",
+      "socket_widow",
+      "volt_choir"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "predator",
+      "static",
+      "boss"
+    ],
+    "reward_items": [
+      {
+        "item_id": "bell_ball",
+        "count": 2
+      }
+    ],
+    "objective_after": "Enter Truth Static Court.",
+    "exp_reward": 35,
+    "boss_mechanics": {
+      "phase_turn": 2,
+      "phase_line": "The Beak opens wider and starts scanning commands as meat.",
+      "phase_slime": 7,
+      "phase_battery": 7,
+      "sour_turn": 4,
+      "sour_line": "The scanner mouth coats the screen in living grease.",
+      "predator_turn": 5,
+      "predator_id": "beak_scan",
+      "predator_line": "The scan result follows Mia into the next phase."
+    },
+    "battle_class": "scan_mouth"
+  },
+  {
+    "id": "oracle_tarotte_nexus",
+    "name": "Oracle Tarotte Nexus",
+    "team": [
+      "oracle_phlegm",
+      "screen_rictus",
+      "dirt_dualsoul"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "boss",
+      "predator",
+      "trick"
+    ],
+    "reward_items": [
+      {
+        "item_id": "bio_battery",
+        "count": 2
+      }
+    ],
+    "objective_after": "Push into the Installed Womb and face the truth version of Mia.",
+    "exp_reward": 37,
+    "boss_mechanics": {
+      "phase_turn": 2,
+      "phase_line": "The Nexus forks the fight into recursive guesses.",
+      "phase_slime": 10,
+      "phase_battery": 7,
+      "sour_turn": 4,
+      "sour_line": "Every miss gets remembered and weaponized.",
+      "predator_turn": 6,
+      "predator_id": "oracle_recurse",
+      "predator_line": "The next loop already knows the trail."
+    },
+    "battle_class": "oracle_nexus"
+  },
+  {
+    "id": "mia_installed_truth",
+    "name": "Mia / Installed Truth",
+    "team": [
+      "romance_gland",
+      "battery_bride",
+      "drippy_presence"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "trick",
+      "boss",
+      "boss"
+    ],
+    "reward_items": [
+      {
+        "item_id": "receipt_fang",
+        "count": 1
+      }
+    ],
+    "objective_after": "Write the memorial and unlock New Game Plus recursion.",
+    "exp_reward": 40,
+    "boss_mechanics": {
+      "phase_turn": 3,
+      "phase_line": "Installed Mia sheds the handheld lie and the room goes honest.",
+      "phase_slime": 12,
+      "phase_battery": 8,
+      "sour_turn": 5,
+      "sour_line": "The shell starts speaking with Mia's own worst voice.",
+      "predator_turn": 6,
+      "predator_id": "installed_truth",
+      "predator_line": "There is nowhere left for the trail to go but inward."
+    },
+    "battle_class": "final_truth"
+  },
+  {
+    "id": "sidepiece_oracles",
+    "name": "SIDEPIECE ORACLES",
+    "team": [
+      "tarot_larva",
+      "oracle_phlegm",
+      "tarotte_bristle"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "trick",
+      "boss",
+      "trick"
+    ],
+    "reward_items": [
+      {
+        "item_id": "scrap_ball",
+        "count": 3
+      }
+    ],
+    "objective_after": "The mirror verge is fully awake now.",
+    "exp_reward": 39,
+    "boss_mechanics": {
+      "phase_turn": 2,
+      "phase_line": "The sidepieces start reading each other out loud.",
+      "phase_slime": 8,
+      "phase_battery": 6,
+      "sour_turn": 4,
+      "sour_line": "Mirror logic drags every clean choice sideways.",
+      "predator_turn": 5,
+      "predator_id": "sidepiece_swarm",
+      "predator_line": "The swarm starts reappearing between rooms."
+    },
+    "battle_class": "oracle_swarm"
+  },
+  {
+    "id": "installed_mia_loop",
+    "name": "Installed Mia / Loop",
+    "team": [
+      "selfieghast",
+      "slurm_factor",
+      "drippy_presence"
+    ],
+    "ai_role": "boss",
+    "enemy_roles": [
+      "trick",
+      "boss",
+      "boss"
+    ],
+    "reward_items": [
+      {
+        "item_id": "bio_battery",
+        "count": 2
+      }
+    ],
+    "objective_after": "NG+ loop stabilized. The world now remembers too much.",
+    "exp_reward": 42,
+    "boss_mechanics": {
+      "phase_turn": 2,
+      "phase_line": "The recursive Mia loop starts mirroring every exploit.",
+      "phase_slime": 11,
+      "phase_battery": 8,
+      "sour_turn": 5,
+      "sour_line": "The loop punishes repetition with permanent static.",
+      "predator_turn": 6,
+      "predator_id": "installed_loop",
+      "predator_line": "The next cycle is already stalking Mia."
+    },
+    "battle_class": "recursive_final"
+  }
+]

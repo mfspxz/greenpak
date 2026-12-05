@@ -1,0 +1,2658 @@
+[
+  {
+    "id": "dustcourt",
+    "kind": "town",
+    "display_name": "Dustcourt",
+    "spawn": [
+      20,
+      72
+    ],
+    "bounds": [
+      12,
+      18,
+      136,
+      98
+    ],
+    "bg_color": [
+      24,
+      39,
+      33
+    ],
+    "accent_color": [
+      70,
+      99,
+      80
+    ],
+    "encounter_table": "",
+    "battle_bg": "foodcourt",
+    "exits": [
+      {
+        "id": "to_verge",
+        "rect": [
+          132,
+          42,
+          12,
+          28
+        ],
+        "target": "dustcourt_verge",
+        "spawn": [
+          20,
+          70
+        ],
+        "label": "DUSTCOURT VERGE"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "dustcourt_sign",
+        "pos": [
+          40,
+          30
+        ],
+        "color": [
+          120,
+          220,
+          140
+        ],
+        "dialogue_id": "dustcourt_sign"
+      },
+      {
+        "id": "dustcourt_scav",
+        "pos": [
+          64,
+          80
+        ],
+        "color": [
+          255,
+          170,
+          130
+        ],
+        "dialogue_id": "dustcourt_scav"
+      },
+      {
+        "id": "dll_do_terminal",
+        "pos": [
+          108,
+          52
+        ],
+        "color": [
+          150,
+          240,
+          255
+        ],
+        "dialogue_id": "dll_do_intro",
+        "event_id": "dll_do_battery_gate",
+        "once_flag": "dll_do_cleared"
+      }
+    ],
+    "items": [
+      {
+        "id": "dustcourt_battery_pickup",
+        "pos": [
+          86,
+          28
+        ],
+        "color": [
+          225,
+          255,
+          120
+        ],
+        "item_id": "battery_cell",
+        "count": 1,
+        "dialogue_id": "dustcourt_battery_pickup"
+      }
+    ],
+    "heals": [
+      {
+        "id": "dustcourt_rest",
+        "pos": [
+          22,
+          32
+        ],
+        "dialogue_id": "dustcourt_rest",
+        "full_heal": false,
+        "battery_gain": 10
+      }
+    ]
+  },
+  {
+    "id": "dustcourt_verge",
+    "kind": "route",
+    "display_name": "Dustcourt Verge",
+    "spawn": [
+      20,
+      70
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      26,
+      46,
+      38
+    ],
+    "accent_color": [
+      90,
+      145,
+      108
+    ],
+    "encounter_table": "dustcourt_verge",
+    "battle_bg": "verge",
+    "encounter_zones": [
+      {
+        "rect": [
+          38,
+          30,
+          52,
+          54
+        ]
+      },
+      {
+        "rect": [
+          92,
+          28,
+          32,
+          62
+        ]
+      }
+    ],
+    "exits": [
+      {
+        "id": "to_dustcourt",
+        "rect": [
+          6,
+          42,
+          10,
+          26
+        ],
+        "target": "dustcourt",
+        "spawn": [
+          122,
+          70
+        ],
+        "label": "TO DUSTCOURT"
+      },
+      {
+        "id": "to_ivy_lake",
+        "rect": [
+          142,
+          30,
+          10,
+          46
+        ],
+        "target": "ivy_lake",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "TO IVY LAKE"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "verge_tutor",
+        "pos": [
+          70,
+          22
+        ],
+        "color": [
+          255,
+          236,
+          115
+        ],
+        "dialogue_id": "verge_tutor"
+      }
+    ],
+    "items": [
+      {
+        "id": "verge_scrap_ball",
+        "pos": [
+          110,
+          86
+        ],
+        "color": [
+          255,
+          210,
+          100
+        ],
+        "item_id": "scrap_ball",
+        "count": 2,
+        "dialogue_id": "verge_scrap_ball"
+      }
+    ]
+  },
+  {
+    "id": "ivy_lake",
+    "kind": "town",
+    "display_name": "Ivy Lake",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      12,
+      18,
+      136,
+      98
+    ],
+    "bg_color": [
+      17,
+      48,
+      36
+    ],
+    "accent_color": [
+      77,
+      130,
+      112
+    ],
+    "encounter_table": "",
+    "battle_bg": "lake",
+    "enter_event_id": "ivy_lake_checkpoint",
+    "enter_once_flag": "ivy_lake_checkpoint_seen",
+    "exits": [
+      {
+        "id": "to_verge",
+        "rect": [
+          6,
+          42,
+          10,
+          26
+        ],
+        "target": "dustcourt_verge",
+        "spawn": [
+          132,
+          66
+        ],
+        "label": "TO VERGE"
+      },
+      {
+        "id": "to_causeway",
+        "rect": [
+          138,
+          36,
+          12,
+          34
+        ],
+        "target": "ivy_causeway",
+        "spawn": [
+          20,
+          68
+        ],
+        "label": "TO CAUSEWAY"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "ivy_lake_healer",
+        "pos": [
+          40,
+          40
+        ],
+        "color": [
+          135,
+          244,
+          199
+        ],
+        "dialogue_id": "ivy_lake_healer"
+      },
+      {
+        "id": "cd_ease_counter",
+        "pos": [
+          84,
+          72
+        ],
+        "color": [
+          120,
+          255,
+          232
+        ],
+        "dialogue_id": "cd_ease_counter",
+        "event_id": "cd_ease_consult",
+        "once_flag": "cd_ease_used"
+      },
+      {
+        "id": "ivy_warning",
+        "pos": [
+          108,
+          28
+        ],
+        "color": [
+          255,
+          178,
+          132
+        ],
+        "dialogue_id": "ivy_warning"
+      }
+    ],
+    "heals": [
+      {
+        "id": "ivy_lake_heal",
+        "pos": [
+          24,
+          30
+        ],
+        "dialogue_id": "ivy_lake_heal",
+        "full_heal": true,
+        "battery_gain": 16
+      }
+    ],
+    "items": [
+      {
+        "id": "ivy_battery",
+        "pos": [
+          116,
+          82
+        ],
+        "color": [
+          225,
+          255,
+          120
+        ],
+        "item_id": "bio_battery",
+        "count": 1,
+        "dialogue_id": "ivy_battery"
+      }
+    ]
+  },
+  {
+    "id": "ivy_causeway",
+    "kind": "route",
+    "display_name": "Ivy Causeway",
+    "spawn": [
+      20,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      20,
+      55,
+      42
+    ],
+    "accent_color": [
+      92,
+      150,
+      125
+    ],
+    "encounter_table": "ivy_causeway",
+    "battle_bg": "causeway",
+    "encounter_zones": [
+      {
+        "rect": [
+          38,
+          28,
+          40,
+          62
+        ]
+      },
+      {
+        "rect": [
+          92,
+          24,
+          34,
+          70
+        ]
+      }
+    ],
+    "exits": [
+      {
+        "id": "to_ivy_lake",
+        "rect": [
+          6,
+          38,
+          10,
+          28
+        ],
+        "target": "ivy_lake",
+        "spawn": [
+          128,
+          64
+        ],
+        "label": "TO IVY LAKE"
+      },
+      {
+        "id": "to_archive",
+        "rect": [
+          138,
+          30,
+          12,
+          40
+        ],
+        "target": "bell_spec_archive_entry",
+        "spawn": [
+          18,
+          72
+        ],
+        "label": "TO ARCHIVE"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "master_quef_invite",
+        "pos": [
+          78,
+          82
+        ],
+        "color": [
+          255,
+          138,
+          204
+        ],
+        "dialogue_id": "master_quef_invite",
+        "event_id": "master_quef_invite",
+        "once_flag": "master_quef_seen"
+      },
+      {
+        "id": "causeway_roamer",
+        "pos": [
+          58,
+          34
+        ],
+        "color": [
+          140,
+          220,
+          255
+        ],
+        "dialogue_id": "causeway_roamer_intro",
+        "event_id": "ivy_lake_roamer_battle",
+        "once_flag": "ivy_roamer_cleared"
+      }
+    ],
+    "forced_warning": "plug",
+    "objective_after_warning": "Keep charge alive on Ivy Causeway and reach Bell Spec Archive.",
+    "forced_warning_dialogue_id": "causeway_forced_warning",
+    "items": [
+      {
+        "id": "causeway_slime_rag",
+        "pos": [
+          104,
+          22
+        ],
+        "color": [
+          180,
+          255,
+          180
+        ],
+        "item_id": "slime_rag",
+        "count": 1,
+        "dialogue_id": "causeway_slime_rag"
+      }
+    ]
+  },
+  {
+    "id": "spillwalk_spur",
+    "kind": "route",
+    "display_name": "Spillwalk Spur",
+    "spawn": [
+      20,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      36,
+      32,
+      28
+    ],
+    "accent_color": [
+      122,
+      94,
+      76
+    ],
+    "encounter_table": "spillwalk_spur",
+    "battle_bg": "spillwalk",
+    "encounter_zones": [
+      {
+        "rect": [
+          24,
+          24,
+          34,
+          58
+        ]
+      },
+      {
+        "rect": [
+          74,
+          18,
+          46,
+          66
+        ]
+      }
+    ],
+    "exits": [
+      {
+        "id": "to_causeway",
+        "rect": [
+          6,
+          38,
+          10,
+          30
+        ],
+        "target": "ivy_causeway",
+        "spawn": [
+          126,
+          62
+        ],
+        "label": "TO CAUSEWAY",
+        "spawn_id": "from_spur"
+      },
+      {
+        "id": "to_archive_entry",
+        "rect": [
+          138,
+          24,
+          12,
+          30
+        ],
+        "target": "bell_spec_archive_entry",
+        "spawn": [
+          24,
+          72
+        ],
+        "label": "TO ARCHIVE",
+        "spawn_id": "from_spillwalk"
+      },
+      {
+        "id": "to_false_care",
+        "rect": [
+          138,
+          68,
+          12,
+          24
+        ],
+        "target": "false_care_ward",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "TO WARD",
+        "spawn_id": "from_spur"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "spillwalk_sign",
+        "pos": [
+          40,
+          20
+        ],
+        "color": [
+          255,
+          228,
+          140
+        ],
+        "dialogue_id": "spillwalk_spur_sign"
+      },
+      {
+        "id": "spillwalk_broker",
+        "pos": [
+          92,
+          74
+        ],
+        "color": [
+          160,
+          255,
+          170
+        ],
+        "dialogue_id": "spillwalk_broker_intro",
+        "event_id": "spillwalk_broker_event",
+        "once_flag": "spillwalk_broker_cleared"
+      }
+    ],
+    "items": [
+      {
+        "id": "spillwalk_scrap_cache",
+        "pos": [
+          118,
+          26
+        ],
+        "color": [
+          225,
+          255,
+          120
+        ],
+        "item_id": "battery_cell",
+        "count": 2,
+        "dialogue_id": "spillwalk_scrap_cache"
+      }
+    ],
+    "forced_warning": "bugs",
+    "objective_after_warning": "Cross Spillwalk Spur without letting the shell get claimed.",
+    "forced_warning_dialogue_id": "spillwalk_spur_sign"
+  },
+  {
+    "id": "bell_spec_archive_entry",
+    "kind": "dungeon",
+    "display_name": "Bell Spec Archive / Entry",
+    "spawn": [
+      18,
+      72
+    ],
+    "bounds": [
+      8,
+      14,
+      144,
+      106
+    ],
+    "bg_color": [
+      18,
+      28,
+      34
+    ],
+    "accent_color": [
+      76,
+      96,
+      122
+    ],
+    "encounter_table": "spillwalk",
+    "battle_bg": "archive",
+    "forced_warning": "battery",
+    "objective_after_warning": "Find the archive switch and open the relic wing.",
+    "forced_warning_dialogue_id": "archive_entry_warning",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          24,
+          40,
+          64
+        ]
+      },
+      {
+        "rect": [
+          92,
+          18,
+          22,
+          72
+        ]
+      }
+    ],
+    "exits": [
+      {
+        "id": "to_ivy_causeway",
+        "rect": [
+          4,
+          42,
+          8,
+          24
+        ],
+        "target": "ivy_causeway",
+        "spawn": [
+          130,
+          68
+        ],
+        "label": "TO CAUSEWAY"
+      },
+      {
+        "id": "to_archive_stacks",
+        "rect": [
+          136,
+          30,
+          12,
+          40
+        ],
+        "target": "bell_spec_archive_stacks",
+        "spawn": [
+          18,
+          64
+        ],
+        "label": "TO STACKS"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "archive_keeper",
+        "pos": [
+          96,
+          78
+        ],
+        "color": [
+          255,
+          228,
+          140
+        ],
+        "dialogue_id": "archive_keeper_intro",
+        "event_id": "bell_archive_keeper_battle",
+        "once_flag": "archive_keeper_cleared"
+      }
+    ],
+    "items": [
+      {
+        "id": "archive_plug_fix",
+        "pos": [
+          72,
+          84
+        ],
+        "color": [
+          240,
+          220,
+          122
+        ],
+        "item_id": "loose_cable",
+        "count": 1,
+        "dialogue_id": "archive_plug_fix",
+        "flag_id": "archive_plug_fix_done"
+      }
+    ],
+    "gates": []
+  },
+  {
+    "id": "bell_spec_archive_stacks",
+    "kind": "dungeon",
+    "display_name": "Bell Spec Archive / Stacks",
+    "spawn": [
+      18,
+      64
+    ],
+    "bounds": [
+      8,
+      14,
+      144,
+      106
+    ],
+    "bg_color": [
+      16,
+      24,
+      30
+    ],
+    "accent_color": [
+      68,
+      86,
+      115
+    ],
+    "encounter_table": "spillwalk",
+    "battle_bg": "archive",
+    "encounter_zones": [
+      {
+        "rect": [
+          34,
+          18,
+          32,
+          76
+        ]
+      },
+      {
+        "rect": [
+          96,
+          22,
+          24,
+          70
+        ]
+      }
+    ],
+    "exits": [
+      {
+        "id": "to_archive_entry",
+        "rect": [
+          4,
+          38,
+          8,
+          26
+        ],
+        "target": "bell_spec_archive_entry",
+        "spawn": [
+          128,
+          62
+        ],
+        "label": "TO ENTRY"
+      },
+      {
+        "id": "to_archive_relic",
+        "rect": [
+          136,
+          34,
+          12,
+          34
+        ],
+        "target": "bell_spec_archive_relic",
+        "spawn": [
+          18,
+          60
+        ],
+        "label": "TO RELIC"
+      }
+    ],
+    "npcs": [],
+    "items": [
+      {
+        "id": "archive_switch",
+        "pos": [
+          54,
+          34
+        ],
+        "color": [
+          140,
+          220,
+          255
+        ],
+        "flag_id": "archive_switch_on",
+        "dialogue_id": "archive_switch",
+        "objective_after": "The vault path is live. Push into the relic room."
+      }
+    ],
+    "gates": [
+      {
+        "id": "archive_gate",
+        "rect": [
+          82,
+          12,
+          8,
+          92
+        ],
+        "required_flag": "archive_switch_on",
+        "dialogue_id": "archive_gate_locked"
+      },
+      {
+        "id": "archive_boss_bar",
+        "rect": [
+          126,
+          12,
+          8,
+          92
+        ],
+        "required_flag": "archive_switch_on",
+        "dialogue_id": "archive_gate_locked"
+      }
+    ]
+  },
+  {
+    "id": "bell_spec_archive_relic",
+    "kind": "dungeon",
+    "display_name": "Bell Spec Archive / Relic Vault",
+    "spawn": [
+      18,
+      60
+    ],
+    "bounds": [
+      8,
+      14,
+      144,
+      106
+    ],
+    "bg_color": [
+      20,
+      24,
+      28
+    ],
+    "accent_color": [
+      92,
+      102,
+      120
+    ],
+    "encounter_table": "spillwalk",
+    "battle_bg": "archive",
+    "forced_warning": "overflow",
+    "objective_after_warning": "Fight through the vault and take Receipt Fang.",
+    "forced_warning_dialogue_id": "archive_relic_warning",
+    "encounter_zones": [
+      {
+        "rect": [
+          42,
+          22,
+          24,
+          62
+        ]
+      }
+    ],
+    "exits": [
+      {
+        "id": "to_archive_stacks",
+        "rect": [
+          4,
+          38,
+          8,
+          26
+        ],
+        "target": "bell_spec_archive_stacks",
+        "spawn": [
+          126,
+          60
+        ],
+        "label": "TO STACKS"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "gates": [],
+    "boss_trigger": {
+      "rect": [
+        126,
+        40,
+        16,
+        30
+      ],
+      "trainer_id": "receipt_warden",
+      "relic_id": "receipt_fang",
+      "dialogue_id": "receipt_warden_intro"
+    }
+  },
+  {
+    "id": "false_care_ward",
+    "kind": "dungeon",
+    "display_name": "False Care Ward",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      8,
+      14,
+      144,
+      106
+    ],
+    "bg_color": [
+      20,
+      38,
+      34
+    ],
+    "accent_color": [
+      98,
+      132,
+      126
+    ],
+    "encounter_table": "false_care_ward",
+    "battle_bg": "ward",
+    "forced_warning": "attention",
+    "objective_after_warning": "Take what relief you can without letting the ward rewrite your needs.",
+    "forced_warning_dialogue_id": "false_care_warning",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          18,
+          32,
+          70
+        ]
+      },
+      {
+        "rect": [
+          86,
+          22,
+          32,
+          62
+        ]
+      }
+    ],
+    "exits": [
+      {
+        "id": "to_ivy_lake",
+        "rect": [
+          4,
+          40,
+          8,
+          24
+        ],
+        "target": "ivy_lake",
+        "spawn": [
+          112,
+          64
+        ],
+        "label": "TO IVY",
+        "spawn_id": "from_ward"
+      },
+      {
+        "id": "to_spillwalk_spur",
+        "rect": [
+          136,
+          38,
+          12,
+          26
+        ],
+        "target": "spillwalk_spur",
+        "spawn": [
+          122,
+          74
+        ],
+        "label": "TO SPUR",
+        "spawn_id": "from_ward"
+      },
+      {
+        "id": "to_signal_swamp",
+        "rect": [
+          136,
+          70,
+          12,
+          20
+        ],
+        "target": "signal_swamp_boardwalk",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "TO SIGNAL",
+        "spawn_id": "from_false_care"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "false_care_counter",
+        "pos": [
+          46,
+          24
+        ],
+        "color": [
+          120,
+          255,
+          232
+        ],
+        "dialogue_id": "false_care_counter",
+        "event_id": "false_care_nurse_event",
+        "once_flag": "false_care_nurse_cleared"
+      },
+      {
+        "id": "quef_bouncer",
+        "pos": [
+          102,
+          72
+        ],
+        "color": [
+          255,
+          138,
+          204
+        ],
+        "dialogue_id": "quef_bouncer_intro",
+        "event_id": "quef_bouncer_event",
+        "once_flag": "quef_bouncer_cleared"
+      }
+    ],
+    "items": [
+      {
+        "id": "false_care_patch",
+        "pos": [
+          80,
+          34
+        ],
+        "color": [
+          200,
+          255,
+          170
+        ],
+        "item_id": "slime_patch",
+        "count": 1,
+        "dialogue_id": "false_care_patch"
+      },
+      {
+        "id": "false_care_terminal_unlock",
+        "pos": [
+          120,
+          28
+        ],
+        "color": [
+          160,
+          240,
+          255
+        ],
+        "flag_id": "dream_terminal_anchor",
+        "dialogue_id": "decomposition_terminal",
+        "objective_after": "The Dream Window has another mouth now."
+      }
+    ],
+    "heals": [
+      {
+        "id": "false_care_rest",
+        "pos": [
+          22,
+          76
+        ],
+        "dialogue_id": "false_care_rest",
+        "full_heal": false,
+        "battery_gain": 14
+      }
+    ]
+  },
+  {
+    "id": "decomposition_town",
+    "kind": "town",
+    "display_name": "Decomposition Town",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      28,
+      24,
+      28
+    ],
+    "accent_color": [
+      86,
+      78,
+      93
+    ],
+    "battle_bg": "decomp",
+    "exits": [
+      {
+        "id": "to_final_descent",
+        "rect": [
+          138,
+          34,
+          12,
+          34
+        ],
+        "target": "final_descent_world",
+        "spawn": [
+          18,
+          64
+        ],
+        "label": "TO DESCENT"
+      },
+      {
+        "id": "to_leisure_collapse",
+        "rect": [
+          132,
+          12,
+          14,
+          18
+        ],
+        "target": "pen15_klubs_lobby",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "TO LOUNGE",
+        "spawn_id": "from_decomp"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "death_point_gate",
+        "pos": [
+          76,
+          28
+        ],
+        "color": [
+          255,
+          180,
+          150
+        ],
+        "dialogue_id": "death_point_gate",
+        "scene_id": "death_point"
+      },
+      {
+        "id": "drippy_miniboss",
+        "pos": [
+          96,
+          76
+        ],
+        "color": [
+          180,
+          255,
+          180
+        ],
+        "dialogue_id": "drippy_miniboss_intro",
+        "trainer_id": "drippy_miniboss",
+        "once_flag": "drippy_miniboss_cleared"
+      },
+      {
+        "id": "decomposition_mourner",
+        "pos": [
+          40,
+          54
+        ],
+        "color": [
+          160,
+          160,
+          190
+        ],
+        "dialogue_id": "decomposition_mourner"
+      },
+      {
+        "id": "decomposition_terminal",
+        "pos": [
+          118,
+          28
+        ],
+        "color": [
+          140,
+          240,
+          255
+        ],
+        "dialogue_id": "decomposition_terminal",
+        "scene_id": "dream_terminal"
+      }
+    ],
+    "heals": [
+      {
+        "id": "decomposition_rest",
+        "pos": [
+          22,
+          34
+        ],
+        "dialogue_id": "decomposition_town_rest",
+        "full_heal": false,
+        "battery_gain": 10
+      }
+    ],
+    "items": [
+      {
+        "id": "decomp_patch",
+        "pos": [
+          116,
+          54
+        ],
+        "color": [
+          200,
+          255,
+          170
+        ],
+        "item_id": "slime_patch",
+        "count": 1,
+        "dialogue_id": "causeway_slime_rag"
+      },
+      {
+        "id": "decomp_battery",
+        "pos": [
+          58,
+          78
+        ],
+        "color": [
+          225,
+          255,
+          120
+        ],
+        "item_id": "bio_battery",
+        "count": 1,
+        "dialogue_id": "decomposition_battery"
+      }
+    ]
+  },
+  {
+    "id": "final_descent_world",
+    "kind": "dungeon",
+    "display_name": "Final Descent / Mouth",
+    "spawn": [
+      18,
+      64
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      18,
+      14,
+      18
+    ],
+    "accent_color": [
+      84,
+      72,
+      86
+    ],
+    "encounter_table": "spillwalk",
+    "battle_bg": "descent",
+    "final_loop": true,
+    "enter_event_id": "death_point_crossing",
+    "enter_once_flag": "death_point_crossing_seen",
+    "encounter_zones": [
+      {
+        "rect": [
+          34,
+          24,
+          38,
+          62
+        ]
+      },
+      {
+        "rect": [
+          90,
+          20,
+          30,
+          68
+        ]
+      }
+    ],
+    "exits": [
+      {
+        "id": "to_decomp",
+        "rect": [
+          4,
+          40,
+          8,
+          24
+        ],
+        "target": "decomposition_town",
+        "spawn": [
+          128,
+          68
+        ],
+        "label": "BACK"
+      },
+      {
+        "id": "to_loop_a",
+        "rect": [
+          136,
+          34,
+          12,
+          34
+        ],
+        "target": "final_descent_loop_a",
+        "spawn": [
+          18,
+          60
+        ],
+        "label": "DEEPER"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [
+      {
+        "id": "descent_safe_node",
+        "pos": [
+          74,
+          44
+        ],
+        "dialogue_id": "final_descent_safe_node",
+        "full_heal": false,
+        "battery_gain": 6
+      }
+    ]
+  },
+  {
+    "id": "final_descent_loop_a",
+    "kind": "dungeon",
+    "display_name": "Final Descent / Loop A",
+    "spawn": [
+      18,
+      60
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      17,
+      12,
+      17
+    ],
+    "accent_color": [
+      74,
+      62,
+      83
+    ],
+    "encounter_table": "spillwalk",
+    "battle_bg": "descent",
+    "final_loop": true,
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          20,
+          46,
+          68
+        ]
+      }
+    ],
+    "exits": [
+      {
+        "id": "to_world",
+        "rect": [
+          4,
+          40,
+          8,
+          24
+        ],
+        "target": "final_descent_world",
+        "spawn": [
+          126,
+          64
+        ],
+        "label": "BACK",
+        "false_exit": true,
+        "false_target": "final_descent_loop_b"
+      },
+      {
+        "id": "to_loop_b",
+        "rect": [
+          136,
+          30,
+          12,
+          38
+        ],
+        "target": "final_descent_loop_b",
+        "spawn": [
+          18,
+          60
+        ],
+        "label": "DEEPER"
+      }
+    ],
+    "npcs": [],
+    "items": [
+      {
+        "id": "loop_a_bio",
+        "pos": [
+          112,
+          78
+        ],
+        "color": [
+          225,
+          255,
+          120
+        ],
+        "item_id": "bio_battery",
+        "count": 1,
+        "dialogue_id": "ivy_battery"
+      }
+    ],
+    "heals": []
+  },
+  {
+    "id": "final_descent_loop_b",
+    "kind": "dungeon",
+    "display_name": "Final Descent / Loop B",
+    "spawn": [
+      18,
+      60
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      15,
+      11,
+      15
+    ],
+    "accent_color": [
+      68,
+      58,
+      76
+    ],
+    "encounter_table": "spillwalk",
+    "battle_bg": "descent",
+    "final_loop": true,
+    "encounter_zones": [
+      {
+        "rect": [
+          42,
+          22,
+          44,
+          60
+        ]
+      }
+    ],
+    "exits": [
+      {
+        "id": "to_loop_a",
+        "rect": [
+          4,
+          40,
+          8,
+          24
+        ],
+        "target": "final_descent_loop_a",
+        "spawn": [
+          124,
+          60
+        ],
+        "label": "BACK",
+        "false_exit": true,
+        "false_target": "final_descent_world"
+      },
+      {
+        "id": "to_drippy_rematch",
+        "rect": [
+          136,
+          34,
+          12,
+          34
+        ],
+        "target": "final_descent_loop_b",
+        "spawn": [
+          18,
+          60
+        ],
+        "label": "DEEPER"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "drippy_rematch",
+        "pos": [
+          94,
+          42
+        ],
+        "color": [
+          180,
+          255,
+          180
+        ],
+        "dialogue_id": "drippy_rematch_intro",
+        "trainer_id": "drippy_rematch",
+        "once_flag": "drippy_rematch_cleared"
+      }
+    ],
+    "items": [],
+    "heals": []
+  },
+  {
+    "id": "signal_swamp_boardwalk",
+    "kind": "route",
+    "display_name": "Signal Swamp Boardwalk",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      18,
+      40,
+      38
+    ],
+    "accent_color": [
+      88,
+      140,
+      136
+    ],
+    "battle_bg": "signal_swamp",
+    "exits": [
+      {
+        "id": "to_adstatic_marsh",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "adstatic_marsh",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "SWAMP_ROUTE",
+        "spawn_id": "auto_adstatic_marsh"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "signal_swamp",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adstatic_marsh",
+    "kind": "route",
+    "display_name": "Adstatic Marsh",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      18,
+      40,
+      38
+    ],
+    "accent_color": [
+      88,
+      140,
+      136
+    ],
+    "battle_bg": "signal_swamp",
+    "exits": [
+      {
+        "id": "to_cumdumstar_gz_studio",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "cumdumstar_gz_studio",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "BROADCAST_GATE",
+        "spawn_id": "auto_cumdumstar_gz_studio"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "signal_swamp",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cumdumstar_gz_studio",
+    "kind": "dungeon",
+    "display_name": "Cumdumstar Gz Studio",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      18,
+      40,
+      38
+    ],
+    "accent_color": [
+      88,
+      140,
+      136
+    ],
+    "battle_bg": "signal_swamp",
+    "exits": [
+      {
+        "id": "to_8trackmarx_stage",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "8trackmarx_stage",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "BOSS_GATE",
+        "spawn_id": "auto_8trackmarx_stage"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "signal_swamp",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ],
+    "boss_trigger": {
+      "rect": [
+        122,
+        34,
+        20,
+        32
+      ],
+      "trainer_id": "cumdumstar_gz",
+      "dialogue_id": "placeholder_world_anchor",
+      "once_flag": "cumdumstar_gz_boss_cleared"
+    }
+  },
+  {
+    "id": "8trackmarx_stage",
+    "kind": "dungeon",
+    "display_name": "8Trackmarx Stage",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      18,
+      40,
+      38
+    ],
+    "accent_color": [
+      88,
+      140,
+      136
+    ],
+    "battle_bg": "signal_swamp",
+    "exits": [
+      {
+        "id": "to_pen15_klubs_lobby",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "pen15_klubs_lobby",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "COLLAPSE_ROUTE",
+        "spawn_id": "auto_pen15_klubs_lobby"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "signal_swamp",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ],
+    "boss_trigger": {
+      "rect": [
+        122,
+        34,
+        20,
+        32
+      ],
+      "trainer_id": "8trackmarx",
+      "dialogue_id": "placeholder_world_anchor",
+      "once_flag": "8trackmarx_boss_cleared"
+    }
+  },
+  {
+    "id": "pen15_klubs_lobby",
+    "kind": "town",
+    "display_name": "Pen15 Klubs Lobby",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      36,
+      32,
+      28
+    ],
+    "accent_color": [
+      122,
+      94,
+      76
+    ],
+    "battle_bg": "leisure_rot_corridor",
+    "exits": [
+      {
+        "id": "to_master_quef_floor",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "master_quef_floor",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "CLUB_ROUTE",
+        "spawn_id": "auto_master_quef_floor"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": ""
+  },
+  {
+    "id": "master_quef_floor",
+    "kind": "dungeon",
+    "display_name": "Master Quef Floor",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      36,
+      32,
+      28
+    ],
+    "accent_color": [
+      122,
+      94,
+      76
+    ],
+    "battle_bg": "leisure_rot_corridor",
+    "exits": [
+      {
+        "id": "to_motel_runnel",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "motel_runnel",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "COLLAPSE_ROUTE",
+        "spawn_id": "auto_motel_runnel"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "leisure_rot",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ],
+    "boss_trigger": {
+      "rect": [
+        122,
+        34,
+        20,
+        32
+      ],
+      "trainer_id": "master_quef_rematch",
+      "dialogue_id": "placeholder_world_anchor",
+      "once_flag": "master_quef_rematch_boss_cleared"
+    }
+  },
+  {
+    "id": "motel_runnel",
+    "kind": "route",
+    "display_name": "Motel Runnel",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      36,
+      32,
+      28
+    ],
+    "accent_color": [
+      122,
+      94,
+      76
+    ],
+    "battle_bg": "leisure_rot_corridor",
+    "exits": [
+      {
+        "id": "to_lounge_cartilage_walk",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "lounge_cartilage_walk",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "BOSS_GATE",
+        "spawn_id": "auto_lounge_cartilage_walk"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "leisure_rot",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lounge_cartilage_walk",
+    "kind": "dungeon",
+    "display_name": "Lounge Cartilage Walk",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      36,
+      32,
+      28
+    ],
+    "accent_color": [
+      122,
+      94,
+      76
+    ],
+    "battle_bg": "leisure_rot_corridor",
+    "exits": [
+      {
+        "id": "to_death_point_gate",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "death_point_gate",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "COMMIT_GATE",
+        "spawn_id": "auto_death_point_gate"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "leisure_rot",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ],
+    "boss_trigger": {
+      "rect": [
+        122,
+        34,
+        20,
+        32
+      ],
+      "trainer_id": "ballsackian_lounge_lizard_wheezle",
+      "dialogue_id": "placeholder_world_anchor",
+      "once_flag": "ballsackian_lounge_lizard_wheezle_boss_cleared"
+    }
+  },
+  {
+    "id": "death_point_gate",
+    "kind": "dungeon",
+    "display_name": "Death Point Gate",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      18,
+      14,
+      18
+    ],
+    "accent_color": [
+      84,
+      72,
+      86
+    ],
+    "battle_bg": "final_descent_world",
+    "exits": [
+      {
+        "id": "to_final_descent_world",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "final_descent_world",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "POINT_OF_NO_RETURN",
+        "spawn_id": "auto_final_descent_world"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "final_descent",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oracle_threshold",
+    "kind": "dungeon",
+    "display_name": "Oracle Threshold",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      22,
+      20,
+      28
+    ],
+    "accent_color": [
+      118,
+      108,
+      146
+    ],
+    "battle_bg": "oracle_tarotte",
+    "exits": [
+      {
+        "id": "to_oracle_atrium",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "oracle_atrium",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "TRUTH_GATE",
+        "spawn_id": "auto_oracle_atrium"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "oracle_tarotte",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ],
+    "boss_trigger": {
+      "rect": [
+        122,
+        34,
+        20,
+        32
+      ],
+      "trainer_id": "oracle_tarotte_threshold",
+      "dialogue_id": "placeholder_world_anchor",
+      "once_flag": "oracle_tarotte_threshold_boss_cleared"
+    }
+  },
+  {
+    "id": "oracle_atrium",
+    "kind": "dungeon",
+    "display_name": "Oracle Atrium",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      22,
+      20,
+      28
+    ],
+    "accent_color": [
+      118,
+      108,
+      146
+    ],
+    "battle_bg": "oracle_tarotte",
+    "exits": [
+      {
+        "id": "to_tarotte_engine",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "tarotte_engine",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "BOSS_GATE",
+        "spawn_id": "auto_tarotte_engine"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "oracle_tarotte",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ],
+    "boss_trigger": {
+      "rect": [
+        122,
+        34,
+        20,
+        32
+      ],
+      "trainer_id": "cooter_cache_guard",
+      "dialogue_id": "placeholder_world_anchor",
+      "once_flag": "cooter_cache_guard_boss_cleared"
+    }
+  },
+  {
+    "id": "tarotte_engine",
+    "kind": "dungeon",
+    "display_name": "Tarotte Engine",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      22,
+      20,
+      28
+    ],
+    "accent_color": [
+      118,
+      108,
+      146
+    ],
+    "battle_bg": "oracle_tarotte",
+    "exits": [
+      {
+        "id": "to_installed_womb",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "installed_womb",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "COLLAPSE",
+        "spawn_id": "auto_installed_womb"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "oracle_tarotte",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ],
+    "boss_trigger": {
+      "rect": [
+        122,
+        34,
+        20,
+        32
+      ],
+      "trainer_id": "freaky_beef_beak",
+      "dialogue_id": "placeholder_world_anchor",
+      "once_flag": "freaky_beef_beak_boss_cleared"
+    }
+  },
+  {
+    "id": "installed_womb",
+    "kind": "dungeon",
+    "display_name": "Installed Womb",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      22,
+      20,
+      28
+    ],
+    "accent_color": [
+      118,
+      108,
+      146
+    ],
+    "battle_bg": "oracle_tarotte",
+    "exits": [
+      {
+        "id": "to_truth_static_court",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "truth_static_court",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "TRUTH_GATE",
+        "spawn_id": "auto_truth_static_court"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "oracle_tarotte",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ],
+    "boss_trigger": {
+      "rect": [
+        122,
+        34,
+        20,
+        32
+      ],
+      "trainer_id": "mia_installed_truth",
+      "dialogue_id": "placeholder_world_anchor",
+      "once_flag": "mia_installed_truth_boss_cleared"
+    }
+  },
+  {
+    "id": "truth_static_court",
+    "kind": "dungeon",
+    "display_name": "Truth Static Court",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      22,
+      20,
+      28
+    ],
+    "accent_color": [
+      118,
+      108,
+      146
+    ],
+    "battle_bg": "oracle_tarotte",
+    "exits": [
+      {
+        "id": "to_ng_plus_foyer",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "ng_plus_foyer",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "LOOP_UNLOCK",
+        "spawn_id": "auto_ng_plus_foyer"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "oracle_tarotte",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ],
+    "boss_trigger": {
+      "rect": [
+        122,
+        34,
+        20,
+        32
+      ],
+      "trainer_id": "oracle_tarotte_nexus",
+      "dialogue_id": "placeholder_world_anchor",
+      "once_flag": "oracle_tarotte_nexus_boss_cleared"
+    }
+  },
+  {
+    "id": "ng_plus_foyer",
+    "kind": "town",
+    "display_name": "Ng Plus Foyer",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      22,
+      20,
+      28
+    ],
+    "accent_color": [
+      118,
+      108,
+      146
+    ],
+    "battle_bg": "oracle_tarotte",
+    "exits": [
+      {
+        "id": "to_oracle_mirror_verge",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "oracle_mirror_verge",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "MIRROR_ROUTE",
+        "spawn_id": "auto_oracle_mirror_verge"
+      },
+      {
+        "id": "to_installed_dustcourt",
+        "rect": [
+          136,
+          46,
+          12,
+          24
+        ],
+        "target": "installed_dustcourt",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "MIRROR_HUB",
+        "spawn_id": "auto_installed_dustcourt"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "ng_plus_anchor",
+        "pos": [
+          74,
+          48
+        ],
+        "color": [
+          200,
+          240,
+          190
+        ],
+        "dialogue_id": "placeholder_world_anchor"
+      }
+    ],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": ""
+  },
+  {
+    "id": "oracle_mirror_verge",
+    "kind": "route",
+    "display_name": "Oracle Mirror Verge",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      24,
+      39,
+      33
+    ],
+    "accent_color": [
+      70,
+      99,
+      80
+    ],
+    "battle_bg": "dust_belt",
+    "exits": [
+      {
+        "id": "to_installed_dustcourt",
+        "rect": [
+          136,
+          24,
+          12,
+          24
+        ],
+        "target": "installed_dustcourt",
+        "spawn": [
+          18,
+          68
+        ],
+        "label": "MIRROR_ROUTE",
+        "spawn_id": "auto_installed_dustcourt"
+      }
+    ],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "dustcourt_verge",
+    "encounter_zones": [
+      {
+        "rect": [
+          28,
+          22,
+          84,
+          56
+        ]
+      }
+    ],
+    "boss_trigger": {
+      "rect": [
+        122,
+        34,
+        20,
+        32
+      ],
+      "trainer_id": "sidepiece_oracles",
+      "dialogue_id": "placeholder_world_anchor",
+      "once_flag": "sidepiece_oracles_boss_cleared"
+    }
+  },
+  {
+    "id": "installed_dustcourt",
+    "kind": "town",
+    "display_name": "Installed Dustcourt",
+    "spawn": [
+      18,
+      68
+    ],
+    "bounds": [
+      10,
+      16,
+      140,
+      104
+    ],
+    "bg_color": [
+      24,
+      39,
+      33
+    ],
+    "accent_color": [
+      70,
+      99,
+      80
+    ],
+    "battle_bg": "dust_belt",
+    "exits": [],
+    "npcs": [],
+    "items": [],
+    "heals": [],
+    "gates": [],
+    "encounter_table": "",
+    "boss_trigger": {
+      "rect": [
+        122,
+        34,
+        20,
+        32
+      ],
+      "trainer_id": "installed_mia_loop",
+      "dialogue_id": "placeholder_world_anchor",
+      "once_flag": "installed_mia_loop_boss_cleared"
+    }
+  }
+]

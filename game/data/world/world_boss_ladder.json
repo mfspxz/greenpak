@@ -1,0 +1,329 @@
+[
+  {
+    "id": "dustcourt_rival",
+    "act_id": "act_0_green_boot",
+    "map_id": "dustcourt_verge",
+    "status": "live",
+    "trainer_id": "dustcourt_rival",
+    "battle_class": "rival_gate",
+    "music_cue": "cue_rival_gate",
+    "animation_profile": "battle_rival_basic",
+    "reward_flags": [
+      "dustcourt_verge_clear"
+    ]
+  },
+  {
+    "id": "dll_do",
+    "act_id": "act_0_green_boot",
+    "map_id": "dustcourt",
+    "status": "live",
+    "trainer_id": "dll_do",
+    "battle_class": "custody_gate",
+    "music_cue": "cue_dll_do_boss",
+    "animation_profile": "battle_dll_do_gate",
+    "reward_flags": [
+      "dll_do_cleared"
+    ]
+  },
+  {
+    "id": "ivy_lake_roamer",
+    "act_id": "act_1_battery_lie",
+    "map_id": "ivy_causeway",
+    "status": "live",
+    "trainer_id": "ivy_lake_roamer",
+    "battle_class": "route_hunter",
+    "music_cue": "cue_route_hunter",
+    "animation_profile": "battle_route_hunter",
+    "reward_flags": [
+      "ivy_roamer_cleared"
+    ]
+  },
+  {
+    "id": "master_quef",
+    "act_id": "act_1_battery_lie",
+    "map_id": "ivy_causeway",
+    "status": "live",
+    "trainer_id": "master_quef",
+    "battle_class": "social_boss",
+    "music_cue": "cue_master_quef_boss",
+    "animation_profile": "battle_quef_social",
+    "reward_flags": [
+      "master_quef_seen"
+    ]
+  },
+  {
+    "id": "spillwalk_broker",
+    "act_id": "act_1_battery_lie",
+    "map_id": "spillwalk_spur",
+    "status": "live",
+    "trainer_id": "spillwalk_broker",
+    "battle_class": "supply_broker",
+    "music_cue": "cue_spillwalk_broker",
+    "animation_profile": "battle_broker",
+    "reward_flags": [
+      "spillwalk_broker_cleared"
+    ]
+  },
+  {
+    "id": "cd_ease_attendant",
+    "act_id": "act_2_false_care",
+    "map_id": "false_care_ward",
+    "status": "live",
+    "trainer_id": "cd_ease_attendant",
+    "battle_class": "false_care",
+    "music_cue": "cue_cd_ease_boss",
+    "animation_profile": "battle_false_care",
+    "reward_flags": [
+      "cd_ease_used",
+      "crystal_method_unlocked"
+    ]
+  },
+  {
+    "id": "false_care_nurse",
+    "act_id": "act_2_false_care",
+    "map_id": "false_care_ward",
+    "status": "live",
+    "trainer_id": "false_care_nurse",
+    "battle_class": "syrup_guard",
+    "music_cue": "cue_false_care_nurse",
+    "animation_profile": "battle_false_care",
+    "reward_flags": [
+      "false_care_nurse_cleared"
+    ]
+  },
+  {
+    "id": "quef_bouncer",
+    "act_id": "act_2_false_care",
+    "map_id": "false_care_ward",
+    "status": "live",
+    "trainer_id": "quef_bouncer",
+    "battle_class": "social_gate",
+    "music_cue": "cue_quef_bouncer",
+    "animation_profile": "battle_quef_social",
+    "reward_flags": [
+      "quef_bouncer_cleared"
+    ]
+  },
+  {
+    "id": "bell_archive_keeper",
+    "act_id": "act_3_archive_custody",
+    "map_id": "bell_spec_archive_entry",
+    "status": "live",
+    "trainer_id": "bell_archive_keeper",
+    "battle_class": "archive_guard",
+    "music_cue": "cue_archive_keeper",
+    "animation_profile": "battle_archive_guard",
+    "reward_flags": [
+      "archive_keeper_cleared"
+    ]
+  },
+  {
+    "id": "receipt_warden",
+    "act_id": "act_3_archive_custody",
+    "map_id": "bell_spec_archive_relic",
+    "status": "live",
+    "trainer_id": "receipt_warden",
+    "battle_class": "relic_boss",
+    "music_cue": "cue_receipt_warden_boss",
+    "animation_profile": "battle_relic_boss",
+    "reward_flags": [
+      "receipt_fang_acquired"
+    ]
+  },
+  {
+    "id": "drippy_miniboss",
+    "act_id": "act_4_decomposition_town",
+    "map_id": "decomposition_town",
+    "status": "live",
+    "trainer_id": "drippy_miniboss",
+    "battle_class": "antihero_breach",
+    "music_cue": "cue_drippy_miniboss",
+    "animation_profile": "battle_drippy_breach",
+    "reward_flags": [
+      "drippy_miniboss_cleared"
+    ]
+  },
+  {
+    "id": "dll_do_recall",
+    "act_id": "act_4_decomposition_town",
+    "map_id": "decomposition_town",
+    "status": "live",
+    "trainer_id": "dll_do_recall",
+    "battle_class": "recall_enforcer",
+    "music_cue": "cue_dll_do_recall",
+    "animation_profile": "battle_dll_do_gate",
+    "reward_flags": [
+      "dll_do_recall_cleared"
+    ]
+  },
+  {
+    "id": "cumdumstar_gz",
+    "act_id": "act_5_signal_swamp",
+    "map_id": "cumdumstar_gz_studio",
+    "status": "shell_live",
+    "trainer_id": "cumdumstar_gz",
+    "battle_class": "broadcast_idol",
+    "music_cue": "cue_cumdumstar_boss",
+    "animation_profile": "battle_signal_idol",
+    "reward_flags": [
+      "cumdumstar_gz_cleared"
+    ]
+  },
+  {
+    "id": "8trackmarx",
+    "act_id": "act_5_signal_swamp",
+    "map_id": "8trackmarx_stage",
+    "status": "shell_live",
+    "trainer_id": "8trackmarx",
+    "battle_class": "signal_dj",
+    "music_cue": "cue_8trackmarx_boss",
+    "animation_profile": "battle_signal_dj",
+    "reward_flags": [
+      "signal_swamp_cleared"
+    ]
+  },
+  {
+    "id": "master_quef_rematch",
+    "act_id": "act_6_leisure_collapse",
+    "map_id": "master_quef_floor",
+    "status": "shell_live",
+    "trainer_id": "master_quef_rematch",
+    "battle_class": "vice_palace",
+    "music_cue": "cue_master_quef_rematch",
+    "animation_profile": "battle_quef_palace",
+    "reward_flags": [
+      "master_quef_rematch_cleared"
+    ]
+  },
+  {
+    "id": "ballsackian_lounge_lizard_wheezle",
+    "act_id": "act_6_leisure_collapse",
+    "map_id": "lounge_cartilage_walk",
+    "status": "shell_live",
+    "trainer_id": "ballsackian_lounge_lizard_wheezle",
+    "battle_class": "wheezle_helper_boss",
+    "music_cue": "cue_wheezle_boss",
+    "animation_profile": "battle_wheezle",
+    "reward_flags": [
+      "wheezle_cleared"
+    ]
+  },
+  {
+    "id": "drippy_rematch",
+    "act_id": "act_7_death_point",
+    "map_id": "final_descent_loop_b",
+    "status": "live",
+    "trainer_id": "drippy_rematch",
+    "battle_class": "terminal_antagonist",
+    "music_cue": "cue_drippy_rematch",
+    "animation_profile": "battle_drippy_terminal",
+    "reward_flags": [
+      "drippy_rematch_cleared"
+    ]
+  },
+  {
+    "id": "oracle_tarotte_threshold",
+    "act_id": "act_7_death_point",
+    "map_id": "oracle_threshold",
+    "status": "shell_live",
+    "trainer_id": "oracle_tarotte_threshold",
+    "battle_class": "threshold_guard",
+    "music_cue": "cue_oracle_threshold",
+    "animation_profile": "battle_oracle_threshold",
+    "reward_flags": [
+      "oracle_threshold_breached"
+    ]
+  },
+  {
+    "id": "cooter_cache_guard",
+    "act_id": "act_8_oracle_tarotte",
+    "map_id": "oracle_atrium",
+    "status": "shell_live",
+    "trainer_id": "cooter_cache_guard",
+    "battle_class": "cache_guard",
+    "music_cue": "cue_cooter_cache_guard",
+    "animation_profile": "battle_cache_guard",
+    "reward_flags": [
+      "cache_guard_cleared"
+    ]
+  },
+  {
+    "id": "freaky_beef_beak",
+    "act_id": "act_8_oracle_tarotte",
+    "map_id": "tarotte_engine",
+    "status": "shell_live",
+    "trainer_id": "freaky_beef_beak",
+    "battle_class": "scan_mouth",
+    "music_cue": "cue_freaky_beef_beak",
+    "animation_profile": "battle_beef_beak",
+    "reward_flags": [
+      "beef_beak_cleared"
+    ]
+  },
+  {
+    "id": "oracle_tarotte_nexus",
+    "act_id": "act_8_oracle_tarotte",
+    "map_id": "truth_static_court",
+    "status": "shell_live",
+    "trainer_id": "oracle_tarotte_nexus",
+    "battle_class": "oracle_nexus",
+    "music_cue": "cue_oracle_tarotte_nexus",
+    "animation_profile": "battle_oracle_nexus",
+    "reward_flags": [
+      "oracle_nexus_cleared"
+    ]
+  },
+  {
+    "id": "mia_installed_truth",
+    "act_id": "act_8_oracle_tarotte",
+    "map_id": "installed_womb",
+    "status": "shell_live",
+    "trainer_id": "mia_installed_truth",
+    "battle_class": "final_truth",
+    "music_cue": "cue_mia_installed_truth",
+    "animation_profile": "battle_final_truth",
+    "reward_flags": [
+      "mia_installed_truth_cleared",
+      "memorial_written"
+    ]
+  },
+  {
+    "id": "pissinghoe_glitch",
+    "act_id": "act_9_new_game_plus",
+    "map_id": "ng_plus_foyer",
+    "status": "planned",
+    "trainer_id": "",
+    "battle_class": "glitch_easter_egg",
+    "music_cue": "cue_pissinghoe_glitch",
+    "animation_profile": "battle_glitch_cutin",
+    "reward_flags": [
+      "pissinghoe_seen"
+    ]
+  },
+  {
+    "id": "sidepiece_oracles",
+    "act_id": "act_9_new_game_plus",
+    "map_id": "oracle_mirror_verge",
+    "status": "shell_live",
+    "trainer_id": "sidepiece_oracles",
+    "battle_class": "oracle_swarm",
+    "music_cue": "cue_sidepiece_oracles",
+    "animation_profile": "battle_oracle_swarm",
+    "reward_flags": [
+      "sidepiece_oracles_cleared"
+    ]
+  },
+  {
+    "id": "installed_mia_loop",
+    "act_id": "act_9_new_game_plus",
+    "map_id": "installed_dustcourt",
+    "status": "shell_live",
+    "trainer_id": "installed_mia_loop",
+    "battle_class": "recursive_final",
+    "music_cue": "cue_installed_mia_loop",
+    "animation_profile": "battle_recursive_final",
+    "reward_flags": [
+      "new_game_plus_started"
+    ]
+  }
+]

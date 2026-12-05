@@ -1,0 +1,30 @@
+[
+  {
+    "id": "dustcourt_verge",
+    "name": "Dustcourt Verge",
+    "connects": ["dustcourt", "spillwalk"],
+    "hazard": "",
+    "wild_table": ["snake_slake", "gudg0y", "plug_slug", "bugcell", "slorbunk", "cupslug", "stinkit", "puddlepup", "drainwink", "moldmutt"]
+  },
+  {
+    "id": "ivy_causeway",
+    "name": "Ivy Causeway",
+    "connects": ["spillwalk", "ivy_lake"],
+    "hazard": "slick_floor",
+    "wild_table": ["snake_slake", "fur_eel", "slurm_limon", "cdeel", "dampurr", "plugroach", "cansprout", "rotbun", "eyelug", "moldmutt", "drainwink", "puddlepup"]
+  },
+  {
+    "id": "spillwalk",
+    "name": "Spillwalk",
+    "connects": ["dustcourt_verge", "ivy_causeway", "bell_spec_archive", "spillwalk_spur", "false_care_ward"],
+    "hazard": "spill_steam",
+    "wild_table": ["spec_bell", "garbage_truk", "hilo_tick", "lounge_larva", "grubsack", "lintimp", "boggob", "archive_mold", "swampdad", "nemesis_gemini_flux", "funeral_chime", "copyleft_drake"]
+  },
+  {
+    "id": "spillwalk_spur",
+    "name": "Spillwalk Spur",
+    "connects": ["ivy_causeway", "bell_spec_archive", "false_care_ward"],
+    "hazard": "grease_bath",
+    "wild_table": ["lounge_larva", "motel_mite", "cable_gob", "vendo_leech", "receipt_wasp", "boggob", "lintimp", "cup_scab"]
+  }
+]

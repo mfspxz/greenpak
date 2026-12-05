@@ -1,0 +1,488 @@
+[
+  {
+    "id": "boot_intro",
+    "map_id": "dustcourt",
+    "trigger_type": "new_game_start",
+    "event_id": "intro_cutscene",
+    "required_flags": [],
+    "sets_flags": [
+      "intro_seen"
+    ],
+    "story_beat": "Mia, age 27, boots into the Green Pak under resource shame."
+  },
+  {
+    "id": "dll_do_gate",
+    "map_id": "dustcourt",
+    "trigger_type": "npc_interact",
+    "event_id": "dll_do_battery_gate",
+    "required_flags": [],
+    "sets_flags": [
+      "dll_do_cleared"
+    ],
+    "story_beat": "DLL.DO frames battery access as custody."
+  },
+  {
+    "id": "verge_catch_tutorial",
+    "map_id": "dustcourt_verge",
+    "trigger_type": "first_encounter",
+    "event_id": "",
+    "required_flags": [
+      "intro_seen"
+    ],
+    "sets_flags": [
+      "first_encounter_seen"
+    ],
+    "story_beat": "The handheld lie teaches capture by making Mia dirtier."
+  },
+  {
+    "id": "ivy_checkpoint",
+    "map_id": "ivy_lake",
+    "trigger_type": "map_entry",
+    "event_id": "ivy_lake_checkpoint",
+    "required_flags": [
+      "dustcourt_verge_clear"
+    ],
+    "sets_flags": [
+      "ivy_lake_checkpoint_seen"
+    ],
+    "story_beat": "Ivy Lake pretends to be relief."
+  },
+  {
+    "id": "cd_ease_consult",
+    "map_id": "ivy_lake",
+    "trigger_type": "npc_interact",
+    "event_id": "cd_ease_consult",
+    "required_flags": [
+      "ivy_lake_checkpoint_seen"
+    ],
+    "sets_flags": [
+      "cd_ease_used",
+      "crystal_method_unlocked"
+    ],
+    "story_beat": "False care grants Crystal Method and deepens dependency."
+  },
+  {
+    "id": "master_quef_invite",
+    "map_id": "ivy_causeway",
+    "trigger_type": "npc_interact",
+    "event_id": "master_quef_invite",
+    "required_flags": [
+      "ivy_lake_checkpoint_seen"
+    ],
+    "sets_flags": [
+      "master_quef_seen"
+    ],
+    "story_beat": "Master Quef offers access as predation."
+  },
+  {
+    "id": "causeway_roamer",
+    "map_id": "ivy_causeway",
+    "trigger_type": "npc_interact",
+    "event_id": "ivy_lake_roamer_battle",
+    "required_flags": [
+      "ivy_lake_checkpoint_seen"
+    ],
+    "sets_flags": [
+      "ivy_roamer_cleared"
+    ],
+    "story_beat": "The route starts chasing back."
+  },
+  {
+    "id": "spillwalk_broker_gate",
+    "map_id": "spillwalk_spur",
+    "trigger_type": "npc_interact",
+    "event_id": "spillwalk_broker_event",
+    "required_flags": [
+      "master_quef_seen"
+    ],
+    "sets_flags": [
+      "spillwalk_broker_cleared"
+    ],
+    "story_beat": "Supply and vice become one lane."
+  },
+  {
+    "id": "false_care_nurse_gate",
+    "map_id": "false_care_ward",
+    "trigger_type": "npc_interact",
+    "event_id": "false_care_nurse_event",
+    "required_flags": [
+      "cd_ease_used"
+    ],
+    "sets_flags": [
+      "false_care_nurse_cleared"
+    ],
+    "story_beat": "Treatment becomes coercive."
+  },
+  {
+    "id": "quef_bouncer_gate",
+    "map_id": "false_care_ward",
+    "trigger_type": "npc_interact",
+    "event_id": "quef_bouncer_event",
+    "required_flags": [
+      "master_quef_seen"
+    ],
+    "sets_flags": [
+      "quef_bouncer_cleared"
+    ],
+    "story_beat": "The vice circuit stops pretending to be optional."
+  },
+  {
+    "id": "dream_terminal_unlock",
+    "map_id": "false_care_ward",
+    "trigger_type": "item_collect",
+    "event_id": "dream_terminal_unlock",
+    "required_flags": [
+      "false_care_nurse_cleared"
+    ],
+    "sets_flags": [
+      "dream_terminal_anchor"
+    ],
+    "story_beat": "The dream window gets another mouth."
+  },
+  {
+    "id": "archive_keeper_gate",
+    "map_id": "bell_spec_archive_entry",
+    "trigger_type": "npc_interact",
+    "event_id": "bell_archive_keeper_battle",
+    "required_flags": [
+      "ivy_lake_checkpoint_seen"
+    ],
+    "sets_flags": [
+      "archive_keeper_cleared"
+    ],
+    "story_beat": "The archive insists on catalog order."
+  },
+  {
+    "id": "archive_switch",
+    "map_id": "bell_spec_archive_stacks",
+    "trigger_type": "item_collect",
+    "event_id": "",
+    "required_flags": [
+      "archive_keeper_cleared"
+    ],
+    "sets_flags": [
+      "archive_switch_on"
+    ],
+    "story_beat": "The vault path is live."
+  },
+  {
+    "id": "receipt_warden_intro",
+    "map_id": "bell_spec_archive_relic",
+    "trigger_type": "boss_enter",
+    "event_id": "receipt_warden_intro",
+    "required_flags": [
+      "archive_switch_on"
+    ],
+    "sets_flags": [
+      "receipt_warden_seen"
+    ],
+    "story_beat": "The relic room shows custody as record-keeping."
+  },
+  {
+    "id": "receipt_fang_take",
+    "map_id": "bell_spec_archive_relic",
+    "trigger_type": "boss_clear",
+    "event_id": "",
+    "required_flags": [
+      "receipt_warden_seen"
+    ],
+    "sets_flags": [
+      "receipt_fang_acquired"
+    ],
+    "story_beat": "Receipt Fang proves the game can own a person through paperwork."
+  },
+  {
+    "id": "decomposition_arrival",
+    "map_id": "decomposition_town",
+    "trigger_type": "map_entry",
+    "event_id": "",
+    "required_flags": [
+      "receipt_fang_acquired"
+    ],
+    "sets_flags": [
+      "decomposition_seen"
+    ],
+    "story_beat": "The false midpoint town is already dead."
+  },
+  {
+    "id": "drippy_miniboss_gate",
+    "map_id": "decomposition_town",
+    "trigger_type": "npc_interact",
+    "event_id": "drippy_miniboss_event",
+    "required_flags": [
+      "decomposition_seen"
+    ],
+    "sets_flags": [
+      "drippy_miniboss_cleared"
+    ],
+    "story_beat": "Drippy becomes structural."
+  },
+  {
+    "id": "dll_do_recall_gate",
+    "map_id": "decomposition_town",
+    "trigger_type": "npc_interact",
+    "event_id": "dll_do_recall_event",
+    "required_flags": [
+      "drippy_miniboss_cleared"
+    ],
+    "sets_flags": [
+      "dll_do_recall_cleared"
+    ],
+    "story_beat": "Old supply chains try to repossess Mia."
+  },
+  {
+    "id": "death_point_crossing",
+    "map_id": "final_descent_world",
+    "trigger_type": "map_entry",
+    "event_id": "death_point_crossing",
+    "required_flags": [
+      "drippy_miniboss_cleared"
+    ],
+    "sets_flags": [
+      "death_point_crossed",
+      "final_descent_active"
+    ],
+    "story_beat": "No-return state begins."
+  },
+  {
+    "id": "drippy_rematch_gate",
+    "map_id": "final_descent_loop_b",
+    "trigger_type": "npc_interact",
+    "event_id": "drippy_rematch_event",
+    "required_flags": [
+      "death_point_crossed"
+    ],
+    "sets_flags": [
+      "drippy_rematch_cleared"
+    ],
+    "story_beat": "Drippy stops being beatable in the old way."
+  },
+  {
+    "id": "oracle_threshold_gate",
+    "map_id": "oracle_threshold",
+    "trigger_type": "boss_enter",
+    "event_id": "",
+    "required_flags": [
+      "drippy_rematch_cleared"
+    ],
+    "sets_flags": [
+      "oracle_threshold_breached"
+    ],
+    "story_beat": "The cartridge\u2019s prediction lattice opens."
+  },
+  {
+    "id": "signal_swamp_unlock",
+    "map_id": "signal_swamp_boardwalk",
+    "trigger_type": "map_entry",
+    "event_id": "",
+    "required_flags": [
+      "decomposition_terminal_seen"
+    ],
+    "sets_flags": [
+      "signal_swamp_seen"
+    ],
+    "story_beat": "Broadcast-space starts speaking over the world."
+  },
+  {
+    "id": "cumdumstar_gate",
+    "map_id": "cumdumstar_gz_studio",
+    "trigger_type": "boss_enter",
+    "event_id": "",
+    "required_flags": [
+      "signal_swamp_seen"
+    ],
+    "sets_flags": [
+      "cumdumstar_gz_cleared"
+    ],
+    "story_beat": "A polished broadcast idol breaches the shell."
+  },
+  {
+    "id": "8trackmarx_gate",
+    "map_id": "8trackmarx_stage",
+    "trigger_type": "boss_enter",
+    "event_id": "",
+    "required_flags": [
+      "cumdumstar_gz_cleared"
+    ],
+    "sets_flags": [
+      "signal_swamp_cleared"
+    ],
+    "story_beat": "Signal becomes a warfare rhythm."
+  },
+  {
+    "id": "master_quef_rematch_gate",
+    "map_id": "master_quef_floor",
+    "trigger_type": "boss_enter",
+    "event_id": "",
+    "required_flags": [
+      "signal_swamp_cleared"
+    ],
+    "sets_flags": [
+      "master_quef_rematch_cleared"
+    ],
+    "story_beat": "Vice-space becomes terminal."
+  },
+  {
+    "id": "oracle_atrium_gate",
+    "map_id": "oracle_atrium",
+    "trigger_type": "map_entry",
+    "event_id": "",
+    "required_flags": [
+      "oracle_threshold_breached"
+    ],
+    "sets_flags": [
+      "oracle_atrium_seen"
+    ],
+    "story_beat": "The TWASN'T Organic Oracle Tarotte starts naming its shapes."
+  },
+  {
+    "id": "cache_guard_gate",
+    "map_id": "oracle_atrium",
+    "trigger_type": "boss_enter",
+    "event_id": "",
+    "required_flags": [
+      "oracle_atrium_seen"
+    ],
+    "sets_flags": [
+      "cache_guard_cleared"
+    ],
+    "story_beat": "Cooter Cache claims discovery itself."
+  },
+  {
+    "id": "beef_beak_gate",
+    "map_id": "tarotte_engine",
+    "trigger_type": "boss_enter",
+    "event_id": "",
+    "required_flags": [
+      "cache_guard_cleared"
+    ],
+    "sets_flags": [
+      "beef_beak_cleared"
+    ],
+    "story_beat": "Freaky Beef Beak turns scanning into ingestion."
+  },
+  {
+    "id": "oracle_nexus_gate",
+    "map_id": "truth_static_court",
+    "trigger_type": "boss_enter",
+    "event_id": "",
+    "required_flags": [
+      "beef_beak_cleared"
+    ],
+    "sets_flags": [
+      "oracle_nexus_cleared"
+    ],
+    "story_beat": "The prediction lattice declares its custody logic."
+  },
+  {
+    "id": "mia_installed_truth_gate",
+    "map_id": "installed_womb",
+    "trigger_type": "boss_enter",
+    "event_id": "",
+    "required_flags": [
+      "oracle_nexus_cleared"
+    ],
+    "sets_flags": [
+      "mia_installed_truth_cleared",
+      "memorial_written"
+    ],
+    "story_beat": "Victory installs Mia into the game."
+  },
+  {
+    "id": "new_game_plus_unlock",
+    "map_id": "ng_plus_foyer",
+    "trigger_type": "save_load_after_clear",
+    "event_id": "",
+    "required_flags": [
+      "mia_installed_truth_cleared",
+      "memorial_written"
+    ],
+    "sets_flags": [
+      "new_game_plus_started"
+    ],
+    "story_beat": "The completed world restarts as recursion, not celebration."
+  },
+  {
+    "id": "spillwalk_warning_threshold",
+    "map_id": "spillwalk_spur",
+    "trigger_type": "warning_threshold",
+    "warning_filter": "bugs",
+    "event_id": "",
+    "required_flags": [
+      "spillwalk_broker_cleared"
+    ],
+    "sets_flags": [
+      "spillwalk_warning_seen"
+    ],
+    "story_beat": "Spillwalk filth goes from gross to actively territorial."
+  },
+  {
+    "id": "ward_warning_threshold",
+    "map_id": "false_care_ward",
+    "trigger_type": "warning_threshold",
+    "warning_filter": "attention",
+    "event_id": "",
+    "required_flags": [
+      "false_care_nurse_cleared"
+    ],
+    "sets_flags": [
+      "ward_warning_seen"
+    ],
+    "story_beat": "False care starts sounding more necessary the worse Mia feels."
+  },
+  {
+    "id": "descent_warning_threshold",
+    "map_id": "final_descent_world",
+    "trigger_type": "warning_threshold",
+    "warning_filter": "battery",
+    "event_id": "",
+    "required_flags": [
+      "death_point_crossed"
+    ],
+    "sets_flags": [
+      "descent_warning_seen"
+    ],
+    "story_beat": "Past Death Point, low battery stops feeling temporary."
+  },
+  {
+    "id": "signal_swamp_arrival",
+    "map_id": "signal_swamp_boardwalk",
+    "trigger_type": "map_entry",
+    "event_id": "",
+    "required_flags": [
+      "false_care_nurse_cleared"
+    ],
+    "sets_flags": [
+      "signal_swamp_seen"
+    ],
+    "story_beat": "Broadcast rot starts speaking over the world instead of beside it."
+  },
+  {
+    "id": "death_point_commit",
+    "map_id": "final_descent_world",
+    "trigger_type": "death_point_commit",
+    "event_id": "",
+    "required_flags": [
+      "drippy_miniboss_cleared"
+    ],
+    "sets_flags": [
+      "death_point_crossed",
+      "final_descent_active"
+    ],
+    "story_beat": "Mia commits to the no-return lane and the shell stops pretending otherwise."
+  },
+  {
+    "id": "post_clear_ng_unlock",
+    "map_id": "ng_plus_foyer",
+    "trigger_type": "save_load_after_clear",
+    "event_id": "",
+    "required_flags": [
+      "mia_installed_truth_cleared",
+      "memorial_written"
+    ],
+    "sets_flags": [
+      "story_trigger_new_game_plus_unlock"
+    ],
+    "story_beat": "The save itself now behaves like a recursion gate, not a celebration."
+  }
+]

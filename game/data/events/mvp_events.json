@@ -1,0 +1,135 @@
+[
+  {
+    "id": "intro_cutscene",
+    "steps": [
+      {"type": "say", "speaker": "Mia", "text": "Fine. If the cup works, the cup works."},
+      {"type": "give_item", "item_id": "pak_ball", "count": 3}
+    ]
+  },
+  {
+    "id": "receipt_warden_intro",
+    "steps": [
+      {"type": "say", "speaker": "Receipt Warden", "text": "No clean exit. Not from here."},
+      {"type": "start_battle", "trainer_id": "receipt_warden"}
+    ]
+  },
+  {
+    "id": "dll_do_battery_gate",
+    "steps": [
+      {"type": "say", "speaker": "DLL.DO", "text": "Power is custody. Ask clean or crawl dim."},
+      {"type": "start_battle", "trainer_id": "dll_do"},
+      {"type": "give_item", "item_id": "bio_battery", "count": 2}
+    ]
+  },
+  {
+    "id": "cd_ease_consult",
+    "steps": [
+      {"type": "say", "speaker": "CD-EASE Attendant", "text": "We can calm the cup. Side effects mean the service worked."},
+      {"type": "give_item", "item_id": "slime_patch", "count": 1},
+      {"type": "give_item", "item_id": "bug_salt", "count": 1},
+      {"type": "give_item", "item_id": "crystal_method", "count": 1},
+      {"type": "set_objective", "text": "Find the archive switch and open the vault path."}
+    ]
+  },
+  {
+    "id": "master_quef_invite",
+    "steps": [
+      {"type": "say", "speaker": "m@stER QUEF", "text": "Velvet rope's sticky tonight. Bring charge or bring shame."},
+      {"type": "give_item", "item_id": "loose_cable", "count": 1},
+      {"type": "set_objective", "text": "Keep charge alive on Ivy Causeway."}
+    ]
+  },
+  {
+    "id": "ivy_lake_checkpoint",
+    "steps": [
+      {"type": "say", "speaker": "Mia", "text": "Ivy Lake still stinks less than the verge. Restock and keep moving."},
+      {"type": "set_objective", "text": "Restock in Ivy Lake, then push along Ivy Causeway."}
+    ]
+  },
+  {
+    "id": "ivy_lake_roamer_battle",
+    "steps": [
+      {"type": "say", "speaker": "Lake Roamer", "text": "Charge checks out? Good. Then bleed some of it here."},
+      {"type": "start_battle", "trainer_id": "ivy_lake_roamer"}
+    ]
+  },
+  {
+    "id": "bell_archive_keeper_battle",
+    "steps": [
+      {"type": "say", "speaker": "Bell Archive Keeper", "text": "Catalog says you're trash. I tend to trust the catalog."},
+      {"type": "start_battle", "trainer_id": "bell_archive_keeper"}
+    ]
+  },
+  {
+    "id": "death_point_crossing",
+    "steps": [
+      {"type": "say", "speaker": "Drippy", "text": "Here to help... he he. Past this seam, the save belongs to the hole."},
+      {"type": "say", "speaker": "Mia", "text": "If I cross this thing, I stay crossed."}
+    ]
+  },
+  {
+    "id": "drippy_miniboss_event",
+    "steps": [
+      {"type": "say", "speaker": "Drippy", "text": "He noticed you got all vulnerable and made it this far. Cute."},
+      {"type": "start_battle", "trainer_id": "drippy_miniboss"},
+      {"type": "set_flag", "flag_id": "drippy_miniboss_cleared"}
+    ]
+  },
+  {
+    "id": "drippy_rematch_event",
+    "steps": [
+      {"type": "say", "speaker": "Drippy", "text": "Need a little shake, huh? He he. He lives in the shell now."},
+      {"type": "start_battle", "trainer_id": "drippy_rematch"},
+      {"type": "set_flag", "flag_id": "drippy_rematch_cleared"},
+      {"type": "set_flag", "flag_id": "zero_battery_override_available"}
+    ]
+  },
+  {
+    "id": "spillwalk_broker_event",
+    "steps": [
+      {"type": "say", "speaker": "Spillwalk Broker", "text": "Cross the spur with weak charge and it keeps a cut."},
+      {"type": "start_battle", "trainer_id": "spillwalk_broker"},
+      {"type": "set_flag", "flag_id": "spillwalk_broker_cleared"},
+      {"type": "give_item", "item_id": "battery_cell", "count": 1},
+      {"type": "set_objective", "text": "Spillwalk is live. Decide whether to detour into false care or cut straight to the archive."}
+    ]
+  },
+  {
+    "id": "false_care_nurse_event",
+    "steps": [
+      {"type": "say", "speaker": "False-Care Nurse", "text": "We don't heal. We smooth. That's almost the same if you pay enough."},
+      {"type": "start_battle", "trainer_id": "false_care_nurse"},
+      {"type": "set_flag", "flag_id": "false_care_nurse_cleared"},
+      {"type": "give_item", "item_id": "bio_battery", "count": 1},
+      {"type": "set_objective", "text": "False care bought a little room. Spend it somewhere useful."}
+    ]
+  },
+  {
+    "id": "quef_bouncer_event",
+    "steps": [
+      {"type": "say", "speaker": "QUEF Bouncer", "text": "QUEF says if you want Spillwalk, prove you can survive a sticky room first."},
+      {"type": "start_battle", "trainer_id": "quef_bouncer"},
+      {"type": "set_flag", "flag_id": "quef_bouncer_cleared"},
+      {"type": "give_item", "item_id": "slime_rag", "count": 1},
+      {"type": "set_objective", "text": "The bouncer stopped blocking the Spur. Move."}
+    ]
+  },
+  {
+    "id": "dll_do_recall_event",
+    "steps": [
+      {"type": "say", "speaker": "DLL.DO", "text": "Second charge costs more. You look like you'll pay."},
+      {"type": "start_battle", "trainer_id": "dll_do_recall"},
+      {"type": "set_flag", "flag_id": "dll_do_recall_cleared"},
+      {"type": "give_item", "item_id": "bio_battery", "count": 2},
+      {"type": "set_objective", "text": "The second custody payout hit. Don't waste it."}
+    ]
+  },
+  {
+    "id": "dream_terminal_unlock",
+    "steps": [
+      {"type": "say", "speaker": "Dream Window", "text": "BAD PARSER OPEN. THE ROOM BEHIND THE ROOM WANTS A WORD."},
+      {"type": "set_flag", "flag_id": "dream_terminal_unlocked"},
+      {"type": "set_objective", "text": "The Dream Window is listening. Use it when the route starts lying."}
+    ]
+  }
+]

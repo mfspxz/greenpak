@@ -1,0 +1,15 @@
+[
+  {"id": "battery_cell", "name": "Battery Cell", "kind": "battery", "effect": "restore_charge_small"},
+  {"id": "snack_heal", "name": "Snack Heal", "kind": "heal", "effect": "heal_small"},
+  {"id": "slime_rag", "name": "Slime Rag", "kind": "utility", "effect": "lower_slime_pressure"},
+  {"id": "pak_ball", "name": "Pak Ball", "kind": "catch", "catch_modifier": 1.0},
+  {"id": "scrap_ball", "name": "Scrap Ball", "kind": "catch", "catch_modifier": 1.2},
+  {"id": "bell_ball", "name": "Bell Ball", "kind": "catch", "catch_modifier": 1.3},
+  {"id": "mire_bait", "name": "Mire Bait", "kind": "battle", "effect": "raise_catch_rate"},
+  {"id": "crystal_method", "name": "Crystal Method", "kind": "battle", "effect": "catch_sidepiece"},
+  {"id": "slime_patch", "name": "Slime Patch", "kind": "heal", "effect": "heal_small"},
+  {"id": "receipt_fang", "name": "Receipt Fang", "kind": "relic", "effect": "unlock_spillwalk"},
+  {"id": "bio_battery", "name": "Bio Battery", "kind": "battery", "effect": "restore_charge_medium"},
+  {"id": "loose_cable", "name": "Loose Cable", "kind": "utility", "effect": "stabilize_plug_once"},
+  {"id": "bug_salt", "name": "Bug Salt", "kind": "utility", "effect": "lower_bug_pressure"}
+]

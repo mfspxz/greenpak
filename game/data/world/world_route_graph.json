@@ -1,0 +1,222 @@
+{
+  "regions": [
+    {
+      "id": "dust_belt",
+      "connects_to": [
+        "ivy_basin",
+        "bell_archive_district"
+      ],
+      "gate_rule": "starter slice"
+    },
+    {
+      "id": "ivy_basin",
+      "connects_to": [
+        "dust_belt",
+        "bell_archive_district",
+        "false_care_chain",
+        "leisure_rot_corridor"
+      ],
+      "gate_rule": "post-dustcourt battery survival"
+    },
+    {
+      "id": "bell_archive_district",
+      "connects_to": [
+        "dust_belt",
+        "ivy_basin",
+        "decomposition_town"
+      ],
+      "gate_rule": "receipt and archive custody path"
+    },
+    {
+      "id": "decomposition_town",
+      "connects_to": [
+        "bell_archive_district",
+        "leisure_rot_corridor",
+        "final_descent_world"
+      ],
+      "gate_rule": "mid-to-late collapse route"
+    },
+    {
+      "id": "leisure_rot_corridor",
+      "connects_to": [
+        "ivy_basin",
+        "decomposition_town",
+        "signal_swamp"
+      ],
+      "gate_rule": "relationship-pressure / vice-space branch"
+    },
+    {
+      "id": "false_care_chain",
+      "connects_to": [
+        "ivy_basin",
+        "signal_swamp"
+      ],
+      "gate_rule": "false relief branch"
+    },
+    {
+      "id": "signal_swamp",
+      "connects_to": [
+        "false_care_chain",
+        "leisure_rot_corridor",
+        "final_descent_world"
+      ],
+      "gate_rule": "media infection / broadcast rot path"
+    },
+    {
+      "id": "oracle_tarotte",
+      "connects_to": [
+        "final_descent_world"
+      ],
+      "gate_rule": "truth breach / oracle recursion / NG+ seed"
+    },
+    {
+      "id": "final_descent_world",
+      "connects_to": [
+        "oracle_tarotte"
+      ],
+      "gate_rule": "Death Point only"
+    }
+  ],
+  "map_edges": [
+    {
+      "from": "dustcourt",
+      "to": "dustcourt_verge",
+      "kind": "foot"
+    },
+    {
+      "from": "dustcourt_verge",
+      "to": "ivy_lake",
+      "kind": "foot"
+    },
+    {
+      "from": "ivy_lake",
+      "to": "ivy_causeway",
+      "kind": "foot"
+    },
+    {
+      "from": "ivy_causeway",
+      "to": "spillwalk_spur",
+      "kind": "foot"
+    },
+    {
+      "from": "spillwalk_spur",
+      "to": "bell_spec_archive_entry",
+      "kind": "foot"
+    },
+    {
+      "from": "ivy_lake",
+      "to": "false_care_ward",
+      "kind": "service"
+    },
+    {
+      "from": "false_care_ward",
+      "to": "spillwalk_spur",
+      "kind": "service"
+    },
+    {
+      "from": "bell_spec_archive_relic",
+      "to": "decomposition_town",
+      "kind": "collapse"
+    },
+    {
+      "from": "decomposition_town",
+      "to": "final_descent_world",
+      "kind": "point_of_no_return"
+    },
+    {
+      "from": "final_descent_loop_b",
+      "to": "oracle_threshold",
+      "kind": "breach"
+    },
+    {
+      "from": "oracle_threshold",
+      "to": "oracle_atrium",
+      "kind": "truth_gate"
+    },
+    {
+      "from": "oracle_atrium",
+      "to": "tarotte_engine",
+      "kind": "boss_gate"
+    },
+    {
+      "from": "tarotte_engine",
+      "to": "installed_womb",
+      "kind": "collapse"
+    },
+    {
+      "from": "installed_womb",
+      "to": "truth_static_court",
+      "kind": "truth_gate"
+    },
+    {
+      "from": "truth_static_court",
+      "to": "ng_plus_foyer",
+      "kind": "loop_unlock"
+    },
+    {
+      "from": "ng_plus_foyer",
+      "to": "oracle_mirror_verge",
+      "kind": "mirror_route"
+    },
+    {
+      "from": "oracle_mirror_verge",
+      "to": "installed_dustcourt",
+      "kind": "mirror_route"
+    },
+    {
+      "from": "false_care_ward",
+      "to": "signal_swamp_boardwalk",
+      "kind": "service_breach"
+    },
+    {
+      "from": "signal_swamp_boardwalk",
+      "to": "adstatic_marsh",
+      "kind": "swamp_route"
+    },
+    {
+      "from": "adstatic_marsh",
+      "to": "cumdumstar_gz_studio",
+      "kind": "broadcast_gate"
+    },
+    {
+      "from": "cumdumstar_gz_studio",
+      "to": "8trackmarx_stage",
+      "kind": "boss_gate"
+    },
+    {
+      "from": "8trackmarx_stage",
+      "to": "pen15_klubs_lobby",
+      "kind": "collapse_route"
+    },
+    {
+      "from": "pen15_klubs_lobby",
+      "to": "master_quef_floor",
+      "kind": "club_route"
+    },
+    {
+      "from": "master_quef_floor",
+      "to": "motel_runnel",
+      "kind": "collapse_route"
+    },
+    {
+      "from": "motel_runnel",
+      "to": "lounge_cartilage_walk",
+      "kind": "boss_gate"
+    },
+    {
+      "from": "lounge_cartilage_walk",
+      "to": "death_point_gate",
+      "kind": "commit_gate"
+    },
+    {
+      "from": "death_point_gate",
+      "to": "final_descent_world",
+      "kind": "point_of_no_return"
+    },
+    {
+      "from": "ng_plus_foyer",
+      "to": "installed_dustcourt",
+      "kind": "mirror_hub"
+    }
+  ]
+}

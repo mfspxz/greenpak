@@ -1,0 +1,118 @@
+{
+  "target_species_total": 169,
+  "live_species_count": 169,
+  "planned_species_remaining": 0,
+  "special_set_name": "TWASN'T Organic Oracle Tarotte",
+  "region_counts": [
+    {
+      "region": "dust_belt",
+      "planned_count": 20
+    },
+    {
+      "region": "ivy_basin",
+      "planned_count": 18
+    },
+    {
+      "region": "bell_archive_district",
+      "planned_count": 19
+    },
+    {
+      "region": "leisure_rot_corridor",
+      "planned_count": 22
+    },
+    {
+      "region": "false_care_chain",
+      "planned_count": 18
+    },
+    {
+      "region": "signal_swamp",
+      "planned_count": 21
+    },
+    {
+      "region": "decomposition_town",
+      "planned_count": 17
+    },
+    {
+      "region": "final_descent_world",
+      "planned_count": 12
+    },
+    {
+      "region": "oracle_tarotte",
+      "planned_count": 22
+    }
+  ],
+  "rarity_counts": [
+    {
+      "rarity": "common",
+      "planned_count": 62
+    },
+    {
+      "rarity": "uncommon",
+      "planned_count": 46
+    },
+    {
+      "rarity": "rare",
+      "planned_count": 32
+    },
+    {
+      "rarity": "mega_rare",
+      "planned_count": 15
+    },
+    {
+      "rarity": "glitch",
+      "planned_count": 14
+    }
+  ],
+  "family_tracks": [
+    {
+      "family_id": "battery_pests",
+      "planned_count": 12,
+      "theme": "charge theft / plug gnawers / brownout feeders"
+    },
+    {
+      "family_id": "slime_dependents",
+      "planned_count": 18,
+      "theme": "wet custody / cup filth / overflow appetites"
+    },
+    {
+      "family_id": "hospitality_failures",
+      "planned_count": 16,
+      "theme": "motels / lounges / spas / club rot"
+    },
+    {
+      "family_id": "archive_creatures",
+      "planned_count": 14,
+      "theme": "receipts / labels / stamps / cabinets"
+    },
+    {
+      "family_id": "signal_haunts",
+      "planned_count": 18,
+      "theme": "broadcast ghosts / ad static / music infection"
+    },
+    {
+      "family_id": "decomposition_residents",
+      "planned_count": 16,
+      "theme": "town corpse / relapse loops / civic ruins"
+    },
+    {
+      "family_id": "predator_mumons",
+      "planned_count": 11,
+      "theme": "stalker ecologies / chase backs / return pressure"
+    },
+    {
+      "family_id": "oracle_tarotte",
+      "planned_count": 22,
+      "theme": "major-arcana glitch custody set"
+    },
+    {
+      "family_id": "glitch_residents",
+      "planned_count": 10,
+      "theme": "wrong-category / half-loaded / forbidden residents"
+    },
+    {
+      "family_id": "bossline_uniques",
+      "planned_count": 32,
+      "theme": "boss-class / elite rematch / installed-world one-offs"
+    }
+  ]
+}

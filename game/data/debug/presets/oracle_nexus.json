@@ -1,0 +1,24 @@
+{
+  "current_scene_id": "truth_static_court",
+  "current_map_id": "truth_static_court",
+  "current_map_kind": "dungeon",
+  "player_position": {
+    "x": 18,
+    "y": 68
+  },
+  "flags": {
+    "mia_age": 27,
+    "cache_guard_cleared": true,
+    "beef_beak_cleared": true,
+    "death_point_crossed": true
+  },
+  "inventory": {
+    "battery_cell": 1,
+    "bio_battery": 2
+  },
+  "objective_text": "Break the Oracle Tarotte Nexus.",
+  "objective_history": [
+    "Debug preset: Oracle Nexus."
+  ],
+  "shame": 24
+}

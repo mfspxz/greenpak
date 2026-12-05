@@ -1,0 +1,66 @@
+[
+  {
+    "id": "receiptfang",
+    "display_name": "ReceiptFang",
+    "status": "icebox_candidate",
+    "reason": "Too close to the live relic item `receipt_fang`; keep separated until relic/species naming split is intentional.",
+    "suggested_types": ["Lit", "Wet"],
+    "suggested_role": "late archive predator"
+  },
+  {
+    "id": "drain_mink",
+    "display_name": "Drain Mink",
+    "status": "icebox_candidate",
+    "reason": "RFC-0064 Tier B candidate not yet needed in live encounter ecology.",
+    "suggested_types": ["Wet", "Feral"],
+    "suggested_role": "fast nuisance"
+  },
+  {
+    "id": "receipt_wasp",
+    "display_name": "Receipt Wasp",
+    "status": "icebox_candidate",
+    "reason": "Strong archive theme but overlaps current receipt/relic lane.",
+    "suggested_types": ["Lit", "Bell"],
+    "suggested_role": "paper-cut harasser"
+  },
+  {
+    "id": "motel_mite",
+    "display_name": "Motel Mite",
+    "status": "icebox_candidate",
+    "reason": "Needs a stronger venue scene than the first-hour slice currently exposes.",
+    "suggested_types": ["Kitchen", "Feral"],
+    "suggested_role": "bedroom / leisure pest"
+  },
+  {
+    "id": "cable_gob",
+    "display_name": "Cable Gob",
+    "status": "icebox_candidate",
+    "reason": "Good static goblin but redundant with live plug line until a deeper cable subsystem exists.",
+    "suggested_types": ["Static", "Glitch"],
+    "suggested_role": "plug sabotage"
+  },
+  {
+    "id": "vendo_leech",
+    "display_name": "Vendo Leech",
+    "status": "icebox_candidate",
+    "reason": "Best saved for a vending / resort interior pass.",
+    "suggested_types": ["Road", "Wet"],
+    "suggested_role": "battery thief"
+  },
+  {
+    "id": "spa_ticklet",
+    "display_name": "Spa Ticklet",
+    "status": "icebox_candidate",
+    "reason": "Better introduced alongside a stronger CD-EASE false-care venue buildout.",
+    "suggested_types": ["Kitchen", "Wet"],
+    "suggested_role": "false-care parasite"
+  },
+  {
+    "id": "cup_scab",
+    "display_name": "Cup Scab",
+    "status": "icebox_candidate",
+    "reason": "Needs deeper slime/cup custody mechanics first.",
+    "suggested_types": ["Rust", "Wet"],
+    "suggested_role": "overflow punish creature"
+  }
+]

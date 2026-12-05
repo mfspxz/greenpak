@@ -1,0 +1,74 @@
+{
+  "test_groups": [
+    {
+      "id": "core_turn_low_battery",
+      "category": "turn_loop",
+      "states": ["battery_low", "brownout"],
+      "assertions": [
+        "fight_menu_opens",
+        "move_executes_or_fizzles_cleanly",
+        "battle_does_not_softlock"
+      ]
+    },
+    {
+      "id": "catch_under_smear_field",
+      "category": "catch_loop",
+      "states": ["smear_field", "stalked"],
+      "assertions": [
+        "catch_ui_still_readable",
+        "failure_path_returns_control",
+        "pursuit_pressure_advances_once"
+      ]
+    },
+    {
+      "id": "run_under_predator_lock",
+      "category": "escape",
+      "states": ["predator_lock", "trail_up"],
+      "assertions": [
+        "run_result_logs",
+        "enemy_action_resolves",
+        "no_duplicate_turn"
+      ]
+    },
+    {
+      "id": "reward_shaving_after_losses",
+      "category": "economy",
+      "states": ["death_count_high", "mercy_stack_active"],
+      "assertions": [
+        "battle_rewards_reduce",
+        "log_discloses_reduction",
+        "save_payload_persists_state"
+      ]
+    },
+    {
+      "id": "drippy_shrinkage_contamination",
+      "category": "special_state",
+      "states": ["drippy_shrinkage", "contamination_overlay"],
+      "assertions": [
+        "overlay_applies",
+        "shake_clear_counter_works",
+        "battle_debuff_applies_once"
+      ]
+    },
+    {
+      "id": "zero_battery_override_spent",
+      "category": "late_game",
+      "states": ["death_point_crossed", "zero_battery_override_spent"],
+      "assertions": [
+        "override_cannot_repeat",
+        "memorial_path_still_reachable",
+        "continue_flow_respects_terminal_state"
+      ]
+    },
+    {
+      "id": "ng_plus_recursive_final",
+      "category": "new_game_plus",
+      "states": ["new_game_plus_started"],
+      "assertions": [
+        "ng_plus_maps_route",
+        "installed_mia_loop_boss_contract_exists",
+        "title_exposes_ng_plus_only_after_unlock"
+      ]
+    }
+  ]
+}

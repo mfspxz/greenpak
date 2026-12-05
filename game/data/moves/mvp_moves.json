@@ -1,0 +1,2327 @@
+[
+  {
+    "id": "slap",
+    "name": "Slap",
+    "type": "Feral",
+    "power": 30,
+    "accuracy": 100,
+    "priority": 0,
+    "description": "A crude hit."
+  },
+  {
+    "id": "slosh",
+    "name": "Slosh",
+    "type": "Wet",
+    "power": 35,
+    "accuracy": 100,
+    "priority": 0,
+    "description": "A wet splash of slurm."
+  },
+  {
+    "id": "drip",
+    "name": "Drip",
+    "type": "Wet",
+    "power": 20,
+    "accuracy": 100,
+    "priority": 1,
+    "description": "A fast leaking hit."
+  },
+  {
+    "id": "splat",
+    "name": "Splat",
+    "type": "Kitchen",
+    "power": 45,
+    "accuracy": 95,
+    "priority": 0,
+    "description": "A rude messy impact."
+  },
+  {
+    "id": "bite",
+    "name": "Bite",
+    "type": "Feral",
+    "power": 40,
+    "accuracy": 95,
+    "priority": 0,
+    "description": "Simple chomp damage."
+  },
+  {
+    "id": "gunk_toss",
+    "name": "Gunk Toss",
+    "type": "Glitch",
+    "power": 50,
+    "accuracy": 90,
+    "priority": 0,
+    "description": "Tosses sticky broken garbage."
+  },
+  {
+    "id": "cup_guard",
+    "name": "Cup Guard",
+    "type": "Bell",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "Shield",
+    "description": "Brace the cup and guard up."
+  },
+  {
+    "id": "rinse",
+    "name": "Rinse",
+    "type": "Kitchen",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "PressureDown",
+    "description": "Relieves pressure and grime."
+  },
+  {
+    "id": "panic_scratch",
+    "name": "Panic Scratch",
+    "type": "Feral",
+    "power": 35,
+    "accuracy": 100,
+    "priority": 0,
+    "description": "Fast panicked scratching."
+  },
+  {
+    "id": "battery_nibble",
+    "name": "Battery Nibble",
+    "type": "Static",
+    "power": 25,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "BatteryDrain",
+    "description": "Chews charge off the enemy."
+  },
+  {
+    "id": "stink_puff",
+    "name": "Stink Puff",
+    "type": "Rust",
+    "power": 25,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "PressureUp",
+    "description": "Gross cloud raises pressure."
+  },
+  {
+    "id": "arc_splash",
+    "name": "Arc Splash",
+    "type": "Static",
+    "power": 55,
+    "accuracy": 90,
+    "priority": 0,
+    "description": "A bright wet voltage slap."
+  },
+  {
+    "id": "lick",
+    "name": "Lick",
+    "type": "Wet",
+    "power": 30,
+    "accuracy": 100,
+    "priority": 0
+  },
+  {
+    "id": "hiss",
+    "name": "Hiss",
+    "type": "Feral",
+    "power": 20,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "Mute"
+  },
+  {
+    "id": "reed_snap",
+    "name": "Reed Snap",
+    "type": "Wet",
+    "power": 45,
+    "accuracy": 95,
+    "priority": 0
+  },
+  {
+    "id": "ringback",
+    "name": "Ringback",
+    "type": "Bell",
+    "power": 35,
+    "accuracy": 100,
+    "priority": 1
+  },
+  {
+    "id": "soup_steam",
+    "name": "Soup Steam",
+    "type": "Kitchen",
+    "power": 40,
+    "accuracy": 95,
+    "priority": 0
+  },
+  {
+    "id": "grease_shed",
+    "name": "Grease Shed",
+    "type": "Road",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "Slick"
+  },
+  {
+    "id": "paper_cut",
+    "name": "Paper Cut",
+    "type": "Lit",
+    "power": 50,
+    "accuracy": 100,
+    "priority": 0
+  },
+  {
+    "id": "glitch_spit",
+    "name": "Glitch Spit",
+    "type": "Glitch",
+    "power": 55,
+    "accuracy": 90,
+    "priority": 0,
+    "status_effect": "Glitched"
+  },
+  {
+    "id": "backup_alarm",
+    "name": "Backup Alarm",
+    "type": "Rust",
+    "power": 35,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "Stunned"
+  },
+  {
+    "id": "mud_roll",
+    "name": "Mud Roll",
+    "type": "Road",
+    "power": 45,
+    "accuracy": 95,
+    "priority": 0
+  },
+  {
+    "id": "mire_bite",
+    "name": "Mire Bite",
+    "type": "Wet",
+    "power": 50,
+    "accuracy": 95,
+    "priority": 0
+  },
+  {
+    "id": "bell_fade",
+    "name": "Bell Fade",
+    "type": "Bell",
+    "power": 60,
+    "accuracy": 90,
+    "priority": 0
+  },
+  {
+    "id": "heap_bless",
+    "name": "Heap Bless",
+    "type": "Rust",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "Shield"
+  },
+  {
+    "id": "mold_slap",
+    "name": "Mold Slap",
+    "type": "Kitchen",
+    "power": 35,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "Mold"
+  },
+  {
+    "id": "forked_wing",
+    "name": "Forked Wing",
+    "type": "Lit",
+    "power": 55,
+    "accuracy": 95,
+    "priority": 0
+  },
+  {
+    "id": "slurm_cast",
+    "name": "Slurm Cast",
+    "type": "Wet",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "CupPrimed"
+  },
+  {
+    "id": "plug_pull",
+    "name": "Plug Pull",
+    "type": "Static",
+    "power": 40,
+    "accuracy": 95,
+    "priority": 1,
+    "status_effect": "Loose"
+  },
+  {
+    "id": "brownout",
+    "name": "Brownout",
+    "type": "Static",
+    "power": 50,
+    "accuracy": 90,
+    "priority": 0,
+    "status_effect": "Dimmed"
+  },
+  {
+    "id": "lime_burn",
+    "name": "Lime Burn",
+    "type": "Kitchen",
+    "power": 45,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "Sour"
+  },
+  {
+    "id": "velvet_rot",
+    "name": "Velvet Rot",
+    "type": "Feral",
+    "power": 35,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "Mold"
+  },
+  {
+    "id": "soft_reset",
+    "name": "Soft Reset",
+    "type": "Glitch",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "Rebooted"
+  },
+  {
+    "id": "shame_spike",
+    "name": "Shame Spike",
+    "type": "Glitch",
+    "power": 20,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "Glitched",
+    "description": "A cheap little spike of social ruin."
+  },
+  {
+    "id": "waste_bloom",
+    "name": "Waste Bloom",
+    "type": "Rust",
+    "power": 30,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "PressureUp",
+    "description": "The fight gets filthier the longer it lasts."
+  },
+  {
+    "id": "sour_hymn",
+    "name": "Sour Hymn",
+    "type": "Bell",
+    "power": 40,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "Sour",
+    "description": "A bitter little chorus that leaves the room stinging."
+  },
+  {
+    "id": "pressure_crush",
+    "name": "Pressure Crush",
+    "type": "Wet",
+    "power": 60,
+    "accuracy": 90,
+    "priority": 0,
+    "status_effect": "PressureUp",
+    "description": "Turns built-up pressure into a filthy body-check."
+  },
+  {
+    "id": "glitch_gaze",
+    "name": "Glitch Gaze",
+    "type": "Glitch",
+    "power": 35,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "Glitched",
+    "description": "A look that makes the shell briefly lie about reality."
+  },
+  {
+    "id": "mute_burst",
+    "name": "Mute Burst",
+    "type": "Static",
+    "power": 30,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "Mute",
+    "description": "A dirty pop of feedback that steals timing and clarity."
+  },
+  {
+    "id": "tongue_tackle",
+    "name": "Tongue Tackle",
+    "type": "Feral",
+    "power": 55,
+    "accuracy": 90,
+    "priority": 0,
+    "status_effect": "Stunned",
+    "description": "A lashing disable hit that ruins clean timing."
+  },
+  {
+    "id": "static_bite",
+    "name": "Static Bite",
+    "type": "Static",
+    "power": 42,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "BatteryDrain",
+    "tags": [
+      "battery",
+      "damage"
+    ],
+    "description": "A charge-chewing bite that makes the shell feel thinner."
+  },
+  {
+    "id": "ground_wire",
+    "name": "Ground Wire",
+    "type": "Static",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "Grounded",
+    "tags": [
+      "battery",
+      "defense"
+    ],
+    "description": "Clips the loose signal down and steadies the device."
+  },
+  {
+    "id": "screen_smear",
+    "name": "Screen Smear",
+    "type": "Glitch",
+    "power": 28,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "Smear",
+    "tags": [
+      "pursuit",
+      "aim"
+    ],
+    "description": "Leaves a dirty trail across the fight layer."
+  },
+  {
+    "id": "panic_loop",
+    "name": "Panic Loop",
+    "type": "Feral",
+    "power": 38,
+    "accuracy": 95,
+    "priority": 1,
+    "status_effect": "TremorUp",
+    "tags": [
+      "tremor",
+      "pressure"
+    ],
+    "description": "Fast damage that worsens the hands."
+  },
+  {
+    "id": "steady_grip",
+    "name": "Steady Grip",
+    "type": "Bell",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 2,
+    "status_effect": "TremorDown",
+    "tags": [
+      "tremor",
+      "support"
+    ],
+    "description": "A brief controlled breath around the cartridge shell."
+  },
+  {
+    "id": "bug_bloom",
+    "name": "Bug Bloom",
+    "type": "Kitchen",
+    "power": 30,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "BugsUp",
+    "tags": [
+      "bugs",
+      "pressure"
+    ],
+    "description": "The room learns to crawl."
+  },
+  {
+    "id": "filth_prayer",
+    "name": "Filth Prayer",
+    "type": "Rust",
+    "power": 36,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "FilthUp",
+    "tags": [
+      "filth",
+      "pressure"
+    ],
+    "description": "A floor-level hit that makes every later turn worse."
+  },
+  {
+    "id": "attention_hook",
+    "name": "Attention Hook",
+    "type": "Lit",
+    "power": 32,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "AttentionUp",
+    "tags": [
+      "attention",
+      "pressure"
+    ],
+    "description": "Yanks the fight into a watched, noisy corner."
+  },
+  {
+    "id": "vanity_glass",
+    "name": "Vanity Glass",
+    "type": "Glitch",
+    "power": 24,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "VanityUp",
+    "tags": [
+      "vanity",
+      "pressure"
+    ],
+    "description": "A reflective little lie that costs focus."
+  },
+  {
+    "id": "shame_siren",
+    "name": "Shame Siren",
+    "type": "Bell",
+    "power": 20,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "ShameUp",
+    "tags": [
+      "shame",
+      "control"
+    ],
+    "description": "A public alarm for private failure."
+  },
+  {
+    "id": "snack_reflex",
+    "name": "Snack Reflex",
+    "type": "Kitchen",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "HealSmall",
+    "tags": [
+      "heal",
+      "support"
+    ],
+    "description": "A tiny recovery twitch before panic wins."
+  },
+  {
+    "id": "deep_rinse",
+    "name": "Deep Rinse",
+    "type": "Wet",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "Cleanse",
+    "tags": [
+      "cleanse",
+      "support"
+    ],
+    "description": "Washes active debuffs off the front slot."
+  },
+  {
+    "id": "guard_crack",
+    "name": "Guard Crack",
+    "type": "Road",
+    "power": 44,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "GuardBreak",
+    "tags": [
+      "guard",
+      "damage"
+    ],
+    "description": "Punishes anything hiding behind a brace."
+  },
+  {
+    "id": "snare_thread",
+    "name": "Snare Thread",
+    "type": "Feral",
+    "power": 26,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "Snare",
+    "tags": [
+      "pursuit",
+      "speed"
+    ],
+    "description": "Tangles escape angles and slows the target."
+  },
+  {
+    "id": "loose_wire_jam",
+    "name": "Loose Wire Jam",
+    "type": "Static",
+    "power": 34,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "Jammed",
+    "tags": [
+      "battery",
+      "control"
+    ],
+    "description": "A broken contact that makes clean commands unreliable."
+  },
+  {
+    "id": "leech_sip",
+    "name": "Leech Sip",
+    "type": "Wet",
+    "power": 32,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "Leech",
+    "tags": [
+      "heal",
+      "damage"
+    ],
+    "description": "Takes a little back after the hit lands."
+  },
+  {
+    "id": "rattle_can",
+    "name": "Rattle Can",
+    "type": "Rust",
+    "power": 30,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "Rattle",
+    "tags": [
+      "aim",
+      "control"
+    ],
+    "description": "Shakes confidence loose and ruins aim."
+  },
+  {
+    "id": "corrode",
+    "name": "Corrode",
+    "type": "Rust",
+    "power": 35,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "Corrode",
+    "tags": [
+      "defense",
+      "damage"
+    ],
+    "description": "Softens defenses with patient rot."
+  },
+  {
+    "id": "sharpened_receipt",
+    "name": "Sharpened Receipt",
+    "type": "Lit",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "AttackUp",
+    "tags": [
+      "buff",
+      "support"
+    ],
+    "description": "Turns a paper edge into a temporary plan."
+  },
+  {
+    "id": "soft_spot",
+    "name": "Soft Spot",
+    "type": "Bell",
+    "power": 22,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "AttackDown",
+    "tags": [
+      "debuff",
+      "control"
+    ],
+    "description": "Finds the weak angle and makes hits less brave."
+  },
+  {
+    "id": "leak_cut",
+    "name": "Leak Cut",
+    "type": "Feral",
+    "power": 40,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "Leaking",
+    "tags": [
+      "damage_over_time",
+      "damage"
+    ],
+    "description": "A shallow cut that keeps paying out."
+  },
+  {
+    "id": "overclock",
+    "name": "Overclock",
+    "type": "Static",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 2,
+    "status_effect": "Overclock",
+    "tags": [
+      "speed",
+      "battery",
+      "buff"
+    ],
+    "description": "Burns charge for speed and a hotter next hit."
+  },
+  {
+    "id": "static_charge",
+    "name": "Static Charge",
+    "type": "Static",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "Charged",
+    "tags": [
+      "buff",
+      "battery"
+    ],
+    "description": "Stores one ugly spark for the next attack."
+  },
+  {
+    "id": "power_siphon",
+    "name": "Power Siphon",
+    "type": "Glitch",
+    "power": 38,
+    "accuracy": 90,
+    "priority": 0,
+    "status_effect": "PowerSiphon",
+    "tags": [
+      "battery",
+      "damage"
+    ],
+    "description": "Steals charge through a bad edge in the shell."
+  },
+  {
+    "id": "oracle_mark",
+    "name": "Oracle Mark",
+    "type": "Glitch",
+    "power": 26,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "Marked",
+    "tags": [
+      "pursuit",
+      "control"
+    ],
+    "description": "Marks the target as if the room already remembers it."
+  },
+  {
+    "id": "exit_bite",
+    "name": "Exit Bite",
+    "type": "Road",
+    "power": 46,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "PursuitUp",
+    "tags": [
+      "pursuit",
+      "damage"
+    ],
+    "description": "A hit that follows retreat instead of respecting it."
+  },
+  {
+    "id": "cup_overflow",
+    "name": "Cup Overflow",
+    "type": "Wet",
+    "power": 58,
+    "accuracy": 88,
+    "priority": 0,
+    "status_effect": "CupOverflow",
+    "tags": [
+      "slime",
+      "risk"
+    ],
+    "description": "Big wet damage that pushes the cup toward trouble."
+  },
+  {
+    "id": "battery_shell",
+    "name": "Battery Shell",
+    "type": "Static",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 2,
+    "status_effect": "BatteryShield",
+    "tags": [
+      "battery",
+      "defense"
+    ],
+    "description": "A defensive shell that costs less than getting hit."
+  },
+  {
+    "id": "recoil_slop",
+    "name": "Recoil Slop",
+    "type": "Kitchen",
+    "power": 62,
+    "accuracy": 90,
+    "priority": 0,
+    "status_effect": "Recoil",
+    "tags": [
+      "risk",
+      "damage"
+    ],
+    "description": "High damage with a gross snapback cost."
+  },
+  {
+    "id": "drain_kiss",
+    "name": "Drain Kiss",
+    "type": "Wet",
+    "power": 26,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "Leech",
+    "tags": [
+      "slime",
+      "pressure",
+      "leech"
+    ],
+    "description": "Drain Kiss is a wet move that pushes leech pressure into the fight."
+  },
+  {
+    "id": "mop_surge",
+    "name": "Mop Surge",
+    "type": "Wet",
+    "power": 0,
+    "accuracy": 96,
+    "priority": 1,
+    "status_effect": "PressureDown",
+    "tags": [
+      "slime",
+      "pressure",
+      "pressuredown"
+    ],
+    "description": "Mop Surge is a wet move that pushes pressuredown pressure into the fight."
+  },
+  {
+    "id": "sink_rattle",
+    "name": "Sink Rattle",
+    "type": "Wet",
+    "power": 28,
+    "accuracy": 97,
+    "priority": 0,
+    "status_effect": "Rattle",
+    "tags": [
+      "slime",
+      "pressure",
+      "rattle"
+    ],
+    "description": "Sink Rattle is a wet move that pushes rattle pressure into the fight."
+  },
+  {
+    "id": "cup_undertow",
+    "name": "Cup Undertow",
+    "type": "Wet",
+    "power": 57,
+    "accuracy": 91,
+    "priority": 0,
+    "status_effect": "CupOverflow",
+    "tags": [
+      "slime",
+      "pressure",
+      "cupoverflow"
+    ],
+    "description": "Cup Undertow is a wet move that pushes cupoverflow pressure into the fight."
+  },
+  {
+    "id": "slime_ladder",
+    "name": "Slime Ladder",
+    "type": "Wet",
+    "power": 30,
+    "accuracy": 99,
+    "priority": 1,
+    "status_effect": "Snare",
+    "tags": [
+      "slime",
+      "pressure",
+      "snare"
+    ],
+    "description": "Slime Ladder is a wet move that pushes snare pressure into the fight."
+  },
+  {
+    "id": "green_wake",
+    "name": "Green Wake",
+    "type": "Wet",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "TremorDown",
+    "tags": [
+      "slime",
+      "pressure",
+      "tremordown"
+    ],
+    "description": "Green Wake is a wet move that pushes tremordown pressure into the fight."
+  },
+  {
+    "id": "wet_debt",
+    "name": "Wet Debt",
+    "type": "Wet",
+    "power": 44,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "Leaking",
+    "tags": [
+      "slime",
+      "pressure",
+      "leaking"
+    ],
+    "description": "Wet Debt is a wet move that pushes leaking pressure into the fight."
+  },
+  {
+    "id": "pipe_hymn",
+    "name": "Pipe Hymn",
+    "type": "Wet",
+    "power": 33,
+    "accuracy": 96,
+    "priority": 0,
+    "status_effect": "Sour",
+    "tags": [
+      "slime",
+      "pressure",
+      "sour"
+    ],
+    "description": "Pipe Hymn is a wet move that pushes sour pressure into the fight."
+  },
+  {
+    "id": "brine_flick",
+    "name": "Brine Flick",
+    "type": "Wet",
+    "power": 34,
+    "accuracy": 97,
+    "priority": 0,
+    "status_effect": "AttackDown",
+    "tags": [
+      "slime",
+      "pressure",
+      "attackdown"
+    ],
+    "description": "Brine Flick is a wet move that pushes attackdown pressure into the fight."
+  },
+  {
+    "id": "overflow_wink",
+    "name": "Overflow Wink",
+    "type": "Wet",
+    "power": 54,
+    "accuracy": 92,
+    "priority": 0,
+    "status_effect": "CupOverflow",
+    "tags": [
+      "slime",
+      "pressure",
+      "cupoverflow"
+    ],
+    "description": "Overflow Wink is a wet move that pushes cupoverflow pressure into the fight."
+  },
+  {
+    "id": "slosh_net",
+    "name": "Slosh Net",
+    "type": "Wet",
+    "power": 36,
+    "accuracy": 99,
+    "priority": 1,
+    "status_effect": "Snare",
+    "tags": [
+      "slime",
+      "pressure",
+      "snare"
+    ],
+    "description": "Slosh Net is a wet move that pushes snare pressure into the fight."
+  },
+  {
+    "id": "runnel_crush",
+    "name": "Runnel Crush",
+    "type": "Wet",
+    "power": 37,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "PressureUp",
+    "tags": [
+      "slime",
+      "pressure",
+      "pressureup"
+    ],
+    "description": "Runnel Crush is a wet move that pushes pressureup pressure into the fight."
+  },
+  {
+    "id": "outlet_jaw",
+    "name": "Outlet Jaw",
+    "type": "Static",
+    "power": 38,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "BatteryDrain",
+    "tags": [
+      "battery",
+      "control",
+      "batterydrain"
+    ],
+    "description": "Outlet Jaw is a static move that pushes batterydrain pressure into the fight."
+  },
+  {
+    "id": "fuse_kiss",
+    "name": "Fuse Kiss",
+    "type": "Static",
+    "power": 39,
+    "accuracy": 89,
+    "priority": 0,
+    "status_effect": "PowerSiphon",
+    "tags": [
+      "battery",
+      "control",
+      "powersiphon"
+    ],
+    "description": "Fuse Kiss is a static move that pushes powersiphon pressure into the fight."
+  },
+  {
+    "id": "loose_spark",
+    "name": "Loose Spark",
+    "type": "Static",
+    "power": 28,
+    "accuracy": 97,
+    "priority": 0,
+    "status_effect": "Jammed",
+    "tags": [
+      "battery",
+      "control",
+      "jammed"
+    ],
+    "description": "Loose Spark is a static move that pushes jammed pressure into the fight."
+  },
+  {
+    "id": "black_plug",
+    "name": "Black Plug",
+    "type": "Static",
+    "power": 29,
+    "accuracy": 98,
+    "priority": 0,
+    "status_effect": "Dimmed",
+    "tags": [
+      "battery",
+      "control",
+      "dimmed"
+    ],
+    "description": "Black Plug is a static move that pushes dimmed pressure into the fight."
+  },
+  {
+    "id": "battery_gospel",
+    "name": "Battery Gospel",
+    "type": "Static",
+    "power": 0,
+    "accuracy": 99,
+    "priority": 1,
+    "status_effect": "Charged",
+    "tags": [
+      "battery",
+      "control",
+      "charged"
+    ],
+    "description": "Battery Gospel is a static move that pushes charged pressure into the fight."
+  },
+  {
+    "id": "copper_panic",
+    "name": "Copper Panic",
+    "type": "Static",
+    "power": 31,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "TremorUp",
+    "tags": [
+      "battery",
+      "control",
+      "tremorup"
+    ],
+    "description": "Copper Panic is a static move that pushes tremorup pressure into the fight."
+  },
+  {
+    "id": "wire_warden",
+    "name": "Wire Warden",
+    "type": "Static",
+    "power": 0,
+    "accuracy": 95,
+    "priority": 1,
+    "status_effect": "BatteryShield",
+    "tags": [
+      "battery",
+      "control",
+      "batteryshield"
+    ],
+    "description": "Wire Warden is a static move that pushes batteryshield pressure into the fight."
+  },
+  {
+    "id": "arc_debt",
+    "name": "Arc Debt",
+    "type": "Static",
+    "power": 45,
+    "accuracy": 96,
+    "priority": 0,
+    "status_effect": "BatteryDrain",
+    "tags": [
+      "battery",
+      "control",
+      "batterydrain"
+    ],
+    "description": "Arc Debt is a static move that pushes batterydrain pressure into the fight."
+  },
+  {
+    "id": "signal_bite",
+    "name": "Signal Bite",
+    "type": "Static",
+    "power": 46,
+    "accuracy": 91,
+    "priority": 0,
+    "status_effect": "PowerSiphon",
+    "tags": [
+      "battery",
+      "control",
+      "powersiphon"
+    ],
+    "description": "Signal Bite is a static move that pushes powersiphon pressure into the fight."
+  },
+  {
+    "id": "brown_coil",
+    "name": "Brown Coil",
+    "type": "Static",
+    "power": 35,
+    "accuracy": 98,
+    "priority": 0,
+    "status_effect": "Dimmed",
+    "tags": [
+      "battery",
+      "control",
+      "dimmed"
+    ],
+    "description": "Brown Coil is a static move that pushes dimmed pressure into the fight."
+  },
+  {
+    "id": "ground_snap",
+    "name": "Ground Snap",
+    "type": "Static",
+    "power": 0,
+    "accuracy": 99,
+    "priority": 1,
+    "status_effect": "Grounded",
+    "tags": [
+      "battery",
+      "control",
+      "grounded"
+    ],
+    "description": "Ground Snap is a static move that pushes grounded pressure into the fight."
+  },
+  {
+    "id": "spark_shelter",
+    "name": "Spark Shelter",
+    "type": "Static",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "BatteryShield",
+    "tags": [
+      "battery",
+      "control",
+      "batteryshield"
+    ],
+    "description": "Spark Shelter is a static move that pushes batteryshield pressure into the fight."
+  },
+  {
+    "id": "alley_lunge",
+    "name": "Alley Lunge",
+    "type": "Feral",
+    "power": 26,
+    "accuracy": 95,
+    "priority": 1,
+    "status_effect": "Snare",
+    "tags": [
+      "damage",
+      "pursuit",
+      "snare"
+    ],
+    "description": "Alley Lunge is a feral move that pushes snare pressure into the fight."
+  },
+  {
+    "id": "jaw_check",
+    "name": "Jaw Check",
+    "type": "Feral",
+    "power": 55,
+    "accuracy": 93,
+    "priority": 0,
+    "status_effect": "GuardBreak",
+    "tags": [
+      "damage",
+      "pursuit",
+      "guardbreak"
+    ],
+    "description": "Jaw Check is a feral move that pushes guardbreak pressure into the fight."
+  },
+  {
+    "id": "nerve_claw",
+    "name": "Nerve Claw",
+    "type": "Feral",
+    "power": 28,
+    "accuracy": 97,
+    "priority": 0,
+    "status_effect": "Rattle",
+    "tags": [
+      "damage",
+      "pursuit",
+      "rattle"
+    ],
+    "description": "Nerve Claw is a feral move that pushes rattle pressure into the fight."
+  },
+  {
+    "id": "exit_maul",
+    "name": "Exit Maul",
+    "type": "Feral",
+    "power": 29,
+    "accuracy": 98,
+    "priority": 0,
+    "status_effect": "PursuitUp",
+    "tags": [
+      "damage",
+      "pursuit",
+      "pursuitup"
+    ],
+    "description": "Exit Maul is a feral move that pushes pursuitup pressure into the fight."
+  },
+  {
+    "id": "fear_pounce",
+    "name": "Fear Pounce",
+    "type": "Feral",
+    "power": 30,
+    "accuracy": 99,
+    "priority": 0,
+    "status_effect": "TremorUp",
+    "tags": [
+      "damage",
+      "pursuit",
+      "tremorup"
+    ],
+    "description": "Fear Pounce is a feral move that pushes tremorup pressure into the fight."
+  },
+  {
+    "id": "cheap_tackle",
+    "name": "Cheap Tackle",
+    "type": "Feral",
+    "power": 43,
+    "accuracy": 92,
+    "priority": 0,
+    "status_effect": "Stunned",
+    "tags": [
+      "damage",
+      "pursuit",
+      "stunned"
+    ],
+    "description": "Cheap Tackle is a feral move that pushes stunned pressure into the fight."
+  },
+  {
+    "id": "rib_knock",
+    "name": "Rib Knock",
+    "type": "Feral",
+    "power": 32,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "AttackDown",
+    "tags": [
+      "damage",
+      "pursuit",
+      "attackdown"
+    ],
+    "description": "Rib Knock is a feral move that pushes attackdown pressure into the fight."
+  },
+  {
+    "id": "scrap_rush",
+    "name": "Scrap Rush",
+    "type": "Feral",
+    "power": 0,
+    "accuracy": 96,
+    "priority": 1,
+    "status_effect": "Overclock",
+    "tags": [
+      "damage",
+      "pursuit",
+      "overclock"
+    ],
+    "description": "Scrap Rush is a feral move that pushes overclock pressure into the fight."
+  },
+  {
+    "id": "fang_feint",
+    "name": "Fang Feint",
+    "type": "Feral",
+    "power": 46,
+    "accuracy": 97,
+    "priority": 0,
+    "status_effect": "Leaking",
+    "tags": [
+      "damage",
+      "pursuit",
+      "leaking"
+    ],
+    "description": "Fang Feint is a feral move that pushes leaking pressure into the fight."
+  },
+  {
+    "id": "corner_howl",
+    "name": "Corner Howl",
+    "type": "Feral",
+    "power": 35,
+    "accuracy": 98,
+    "priority": 0,
+    "status_effect": "ShameUp",
+    "tags": [
+      "damage",
+      "pursuit",
+      "shameup"
+    ],
+    "description": "Corner Howl is a feral move that pushes shameup pressure into the fight."
+  },
+  {
+    "id": "hunger_hook",
+    "name": "Hunger Hook",
+    "type": "Feral",
+    "power": 36,
+    "accuracy": 99,
+    "priority": 0,
+    "status_effect": "Leech",
+    "tags": [
+      "damage",
+      "pursuit",
+      "leech"
+    ],
+    "description": "Hunger Hook is a feral move that pushes leech pressure into the fight."
+  },
+  {
+    "id": "bad_dog_roll",
+    "name": "Bad Dog Roll",
+    "type": "Feral",
+    "power": 56,
+    "accuracy": 89,
+    "priority": 0,
+    "status_effect": "Recoil",
+    "tags": [
+      "damage",
+      "pursuit",
+      "recoil"
+    ],
+    "description": "Bad Dog Roll is a feral move that pushes recoil pressure into the fight."
+  },
+  {
+    "id": "quiet_bell",
+    "name": "Quiet Bell",
+    "type": "Bell",
+    "power": 0,
+    "accuracy": 95,
+    "priority": 1,
+    "status_effect": "TremorDown",
+    "tags": [
+      "support",
+      "control",
+      "tremordown"
+    ],
+    "description": "Quiet Bell is a bell move that pushes tremordown pressure into the fight."
+  },
+  {
+    "id": "mercy_chime",
+    "name": "Mercy Chime",
+    "type": "Bell",
+    "power": 0,
+    "accuracy": 96,
+    "priority": 1,
+    "status_effect": "HealSmall",
+    "tags": [
+      "support",
+      "control",
+      "healsmall"
+    ],
+    "description": "Mercy Chime is a bell move that pushes healsmall pressure into the fight."
+  },
+  {
+    "id": "split_ring",
+    "name": "Split Ring",
+    "type": "Bell",
+    "power": 28,
+    "accuracy": 97,
+    "priority": 0,
+    "status_effect": "Mute",
+    "tags": [
+      "support",
+      "control",
+      "mute"
+    ],
+    "description": "Split Ring is a bell move that pushes mute pressure into the fight."
+  },
+  {
+    "id": "dull_hymn",
+    "name": "Dull Hymn",
+    "type": "Bell",
+    "power": 29,
+    "accuracy": 98,
+    "priority": 0,
+    "status_effect": "ShameUp",
+    "tags": [
+      "support",
+      "control",
+      "shameup"
+    ],
+    "description": "Dull Hymn is a bell move that pushes shameup pressure into the fight."
+  },
+  {
+    "id": "archive_knell",
+    "name": "Archive Knell",
+    "type": "Bell",
+    "power": 30,
+    "accuracy": 99,
+    "priority": 1,
+    "status_effect": "Marked",
+    "tags": [
+      "support",
+      "control",
+      "marked"
+    ],
+    "description": "Archive Knell is a bell move that pushes marked pressure into the fight."
+  },
+  {
+    "id": "false_amen",
+    "name": "False Amen",
+    "type": "Bell",
+    "power": 31,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "Glitched",
+    "tags": [
+      "support",
+      "control",
+      "glitched"
+    ],
+    "description": "False Amen is a bell move that pushes glitched pressure into the fight."
+  },
+  {
+    "id": "hold_tone",
+    "name": "Hold Tone",
+    "type": "Bell",
+    "power": 0,
+    "accuracy": 95,
+    "priority": 1,
+    "status_effect": "Shield",
+    "tags": [
+      "support",
+      "control",
+      "shield"
+    ],
+    "description": "Hold Tone is a bell move that pushes shield pressure into the fight."
+  },
+  {
+    "id": "panic_lull",
+    "name": "Panic Lull",
+    "type": "Bell",
+    "power": 0,
+    "accuracy": 96,
+    "priority": 1,
+    "status_effect": "TremorDown",
+    "tags": [
+      "support",
+      "control",
+      "tremordown"
+    ],
+    "description": "Panic Lull is a bell move that pushes tremordown pressure into the fight."
+  },
+  {
+    "id": "glass_prayer",
+    "name": "Glass Prayer",
+    "type": "Bell",
+    "power": 46,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "Corrode",
+    "tags": [
+      "support",
+      "control",
+      "corrode"
+    ],
+    "description": "Glass Prayer is a bell move that pushes corrode pressure into the fight."
+  },
+  {
+    "id": "clean_toll",
+    "name": "Clean Toll",
+    "type": "Bell",
+    "power": 0,
+    "accuracy": 98,
+    "priority": 1,
+    "status_effect": "Cleanse",
+    "tags": [
+      "support",
+      "control",
+      "cleanse"
+    ],
+    "description": "Clean Toll is a bell move that pushes cleanse pressure into the fight."
+  },
+  {
+    "id": "bell_shelter",
+    "name": "Bell Shelter",
+    "type": "Bell",
+    "power": 0,
+    "accuracy": 99,
+    "priority": 1,
+    "status_effect": "BatteryShield",
+    "tags": [
+      "support",
+      "control",
+      "batteryshield"
+    ],
+    "description": "Bell Shelter is a bell move that pushes batteryshield pressure into the fight."
+  },
+  {
+    "id": "receipt_flash",
+    "name": "Receipt Flash",
+    "type": "Lit",
+    "power": 0,
+    "accuracy": 95,
+    "priority": 1,
+    "status_effect": "AttackUp",
+    "tags": [
+      "attention",
+      "glitch",
+      "attackup"
+    ],
+    "description": "Receipt Flash is a lit move that pushes attackup pressure into the fight."
+  },
+  {
+    "id": "pink_static",
+    "name": "Pink Static",
+    "type": "Lit",
+    "power": 27,
+    "accuracy": 96,
+    "priority": 0,
+    "status_effect": "Glitched",
+    "tags": [
+      "attention",
+      "glitch",
+      "glitched"
+    ],
+    "description": "Pink Static is a lit move that pushes glitched pressure into the fight."
+  },
+  {
+    "id": "neon_tell",
+    "name": "Neon Tell",
+    "type": "Lit",
+    "power": 28,
+    "accuracy": 97,
+    "priority": 0,
+    "status_effect": "AttentionUp",
+    "tags": [
+      "attention",
+      "glitch",
+      "attentionup"
+    ],
+    "description": "Neon Tell is a lit move that pushes attentionup pressure into the fight."
+  },
+  {
+    "id": "vanity_cut",
+    "name": "Vanity Cut",
+    "type": "Lit",
+    "power": 29,
+    "accuracy": 98,
+    "priority": 0,
+    "status_effect": "VanityUp",
+    "tags": [
+      "attention",
+      "glitch",
+      "vanityup"
+    ],
+    "description": "Vanity Cut is a lit move that pushes vanityup pressure into the fight."
+  },
+  {
+    "id": "ad_glimmer",
+    "name": "Ad Glimmer",
+    "type": "Lit",
+    "power": 30,
+    "accuracy": 99,
+    "priority": 0,
+    "status_effect": "AttentionUp",
+    "tags": [
+      "attention",
+      "glitch",
+      "attentionup"
+    ],
+    "description": "Ad Glimmer is a lit move that pushes attentionup pressure into the fight."
+  },
+  {
+    "id": "mirror_sting",
+    "name": "Mirror Sting",
+    "type": "Lit",
+    "power": 31,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "ShameUp",
+    "tags": [
+      "attention",
+      "glitch",
+      "shameup"
+    ],
+    "description": "Mirror Sting is a lit move that pushes shameup pressure into the fight."
+  },
+  {
+    "id": "hot_label",
+    "name": "Hot Label",
+    "type": "Lit",
+    "power": 44,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "Leaking",
+    "tags": [
+      "attention",
+      "glitch",
+      "leaking"
+    ],
+    "description": "Hot Label is a lit move that pushes leaking pressure into the fight."
+  },
+  {
+    "id": "fame_rot",
+    "name": "Fame Rot",
+    "type": "Lit",
+    "power": 33,
+    "accuracy": 96,
+    "priority": 0,
+    "status_effect": "VanityUp",
+    "tags": [
+      "attention",
+      "glitch",
+      "vanityup"
+    ],
+    "description": "Fame Rot is a lit move that pushes vanityup pressure into the fight."
+  },
+  {
+    "id": "signal_mascot",
+    "name": "Signal Mascot",
+    "type": "Lit",
+    "power": 34,
+    "accuracy": 97,
+    "priority": 1,
+    "status_effect": "Marked",
+    "tags": [
+      "attention",
+      "glitch",
+      "marked"
+    ],
+    "description": "Signal Mascot is a lit move that pushes marked pressure into the fight."
+  },
+  {
+    "id": "proof_spark",
+    "name": "Proof Spark",
+    "type": "Lit",
+    "power": 47,
+    "accuracy": 96,
+    "priority": 0,
+    "status_effect": "Corrode",
+    "tags": [
+      "attention",
+      "glitch",
+      "corrode"
+    ],
+    "description": "Proof Spark is a lit move that pushes corrode pressure into the fight."
+  },
+  {
+    "id": "bright_lie",
+    "name": "Bright Lie",
+    "type": "Lit",
+    "power": 36,
+    "accuracy": 99,
+    "priority": 0,
+    "status_effect": "Glitched",
+    "tags": [
+      "attention",
+      "glitch",
+      "glitched"
+    ],
+    "description": "Bright Lie is a lit move that pushes glitched pressure into the fight."
+  },
+  {
+    "id": "curb_stomp",
+    "name": "Curb Stomp",
+    "type": "Road",
+    "power": 54,
+    "accuracy": 92,
+    "priority": 0,
+    "status_effect": "GuardBreak",
+    "tags": [
+      "route",
+      "damage",
+      "guardbreak"
+    ],
+    "description": "Curb Stomp is a road move that pushes guardbreak pressure into the fight."
+  },
+  {
+    "id": "toll_snag",
+    "name": "Toll Snag",
+    "type": "Road",
+    "power": 27,
+    "accuracy": 96,
+    "priority": 1,
+    "status_effect": "Snare",
+    "tags": [
+      "route",
+      "damage",
+      "snare"
+    ],
+    "description": "Toll Snag is a road move that pushes snare pressure into the fight."
+  },
+  {
+    "id": "asphalt_snare",
+    "name": "Asphalt Snare",
+    "type": "Road",
+    "power": 28,
+    "accuracy": 97,
+    "priority": 1,
+    "status_effect": "Snare",
+    "tags": [
+      "route",
+      "damage",
+      "snare"
+    ],
+    "description": "Asphalt Snare is a road move that pushes snare pressure into the fight."
+  },
+  {
+    "id": "motel_exit",
+    "name": "Motel Exit",
+    "type": "Road",
+    "power": 29,
+    "accuracy": 98,
+    "priority": 0,
+    "status_effect": "PursuitUp",
+    "tags": [
+      "route",
+      "damage",
+      "pursuitup"
+    ],
+    "description": "Motel Exit is a road move that pushes pursuitup pressure into the fight."
+  },
+  {
+    "id": "pothole_jaw",
+    "name": "Pothole Jaw",
+    "type": "Road",
+    "power": 42,
+    "accuracy": 99,
+    "priority": 0,
+    "status_effect": "Leaking",
+    "tags": [
+      "route",
+      "damage",
+      "leaking"
+    ],
+    "description": "Pothole Jaw is a road move that pushes leaking pressure into the fight."
+  },
+  {
+    "id": "keycard_swipe",
+    "name": "Keycard Swipe",
+    "type": "Road",
+    "power": 31,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "Smear",
+    "tags": [
+      "route",
+      "damage",
+      "smear"
+    ],
+    "description": "Keycard Swipe is a road move that pushes smear pressure into the fight."
+  },
+  {
+    "id": "service_cut",
+    "name": "Service Cut",
+    "type": "Road",
+    "power": 0,
+    "accuracy": 95,
+    "priority": 1,
+    "status_effect": "Grounded",
+    "tags": [
+      "route",
+      "damage",
+      "grounded"
+    ],
+    "description": "Service Cut is a road move that pushes grounded pressure into the fight."
+  },
+  {
+    "id": "backlot_bash",
+    "name": "Backlot Bash",
+    "type": "Road",
+    "power": 45,
+    "accuracy": 94,
+    "priority": 0,
+    "status_effect": "Stunned",
+    "tags": [
+      "route",
+      "damage",
+      "stunned"
+    ],
+    "description": "Backlot Bash is a road move that pushes stunned pressure into the fight."
+  },
+  {
+    "id": "road_rash",
+    "name": "Road Rash",
+    "type": "Road",
+    "power": 46,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "Corrode",
+    "tags": [
+      "route",
+      "damage",
+      "corrode"
+    ],
+    "description": "Road Rash is a road move that pushes corrode pressure into the fight."
+  },
+  {
+    "id": "lot_lurk",
+    "name": "Lot Lurk",
+    "type": "Road",
+    "power": 35,
+    "accuracy": 98,
+    "priority": 1,
+    "status_effect": "Marked",
+    "tags": [
+      "route",
+      "damage",
+      "marked"
+    ],
+    "description": "Lot Lurk is a road move that pushes marked pressure into the fight."
+  },
+  {
+    "id": "concrete_slip",
+    "name": "Concrete Slip",
+    "type": "Road",
+    "power": 36,
+    "accuracy": 99,
+    "priority": 0,
+    "status_effect": "Slick",
+    "tags": [
+      "route",
+      "damage",
+      "slick"
+    ],
+    "description": "Concrete Slip is a road move that pushes slick pressure into the fight."
+  },
+  {
+    "id": "rust_prayer",
+    "name": "Rust Prayer",
+    "type": "Rust",
+    "power": 38,
+    "accuracy": 92,
+    "priority": 0,
+    "status_effect": "Corrode",
+    "tags": [
+      "filth",
+      "debuff",
+      "corrode"
+    ],
+    "description": "Rust Prayer is a rust move that pushes corrode pressure into the fight."
+  },
+  {
+    "id": "mold_verdict",
+    "name": "Mold Verdict",
+    "type": "Rust",
+    "power": 27,
+    "accuracy": 96,
+    "priority": 0,
+    "status_effect": "Mold",
+    "tags": [
+      "filth",
+      "debuff",
+      "mold"
+    ],
+    "description": "Mold Verdict is a rust move that pushes mold pressure into the fight."
+  },
+  {
+    "id": "oxide_bite",
+    "name": "Oxide Bite",
+    "type": "Rust",
+    "power": 40,
+    "accuracy": 97,
+    "priority": 0,
+    "status_effect": "Leaking",
+    "tags": [
+      "filth",
+      "debuff",
+      "leaking"
+    ],
+    "description": "Oxide Bite is a rust move that pushes leaking pressure into the fight."
+  },
+  {
+    "id": "pipe_collapse",
+    "name": "Pipe Collapse",
+    "type": "Rust",
+    "power": 29,
+    "accuracy": 98,
+    "priority": 0,
+    "status_effect": "FilthUp",
+    "tags": [
+      "filth",
+      "debuff",
+      "filthup"
+    ],
+    "description": "Pipe Collapse is a rust move that pushes filthup pressure into the fight."
+  },
+  {
+    "id": "flake_storm",
+    "name": "Flake Storm",
+    "type": "Rust",
+    "power": 30,
+    "accuracy": 99,
+    "priority": 0,
+    "status_effect": "Rattle",
+    "tags": [
+      "filth",
+      "debuff",
+      "rattle"
+    ],
+    "description": "Flake Storm is a rust move that pushes rattle pressure into the fight."
+  },
+  {
+    "id": "scrap_crown",
+    "name": "Scrap Crown",
+    "type": "Rust",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "AttackUp",
+    "tags": [
+      "filth",
+      "debuff",
+      "attackup"
+    ],
+    "description": "Scrap Crown is a rust move that pushes attackup pressure into the fight."
+  },
+  {
+    "id": "brown_bloom",
+    "name": "Brown Bloom",
+    "type": "Rust",
+    "power": 32,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "BugsUp",
+    "tags": [
+      "filth",
+      "debuff",
+      "bugsup"
+    ],
+    "description": "Brown Bloom is a rust move that pushes bugsup pressure into the fight."
+  },
+  {
+    "id": "rot_latch",
+    "name": "Rot Latch",
+    "type": "Rust",
+    "power": 33,
+    "accuracy": 96,
+    "priority": 1,
+    "status_effect": "Snare",
+    "tags": [
+      "filth",
+      "debuff",
+      "snare"
+    ],
+    "description": "Rot Latch is a rust move that pushes snare pressure into the fight."
+  },
+  {
+    "id": "tin_curse",
+    "name": "Tin Curse",
+    "type": "Rust",
+    "power": 34,
+    "accuracy": 97,
+    "priority": 0,
+    "status_effect": "ShameUp",
+    "tags": [
+      "filth",
+      "debuff",
+      "shameup"
+    ],
+    "description": "Tin Curse is a rust move that pushes shameup pressure into the fight."
+  },
+  {
+    "id": "corroded_debt",
+    "name": "Corroded Debt",
+    "type": "Rust",
+    "power": 47,
+    "accuracy": 96,
+    "priority": 0,
+    "status_effect": "Corrode",
+    "tags": [
+      "filth",
+      "debuff",
+      "corrode"
+    ],
+    "description": "Corroded Debt is a rust move that pushes corrode pressure into the fight."
+  },
+  {
+    "id": "waste_hammer",
+    "name": "Waste Hammer",
+    "type": "Rust",
+    "power": 55,
+    "accuracy": 88,
+    "priority": 0,
+    "status_effect": "Recoil",
+    "tags": [
+      "filth",
+      "debuff",
+      "recoil"
+    ],
+    "description": "Waste Hammer is a rust move that pushes recoil pressure into the fight."
+  },
+  {
+    "id": "snack_panic",
+    "name": "Snack Panic",
+    "type": "Kitchen",
+    "power": 0,
+    "accuracy": 95,
+    "priority": 1,
+    "status_effect": "HealSmall",
+    "tags": [
+      "heal",
+      "gross",
+      "healsmall"
+    ],
+    "description": "Snack Panic is a kitchen move that pushes healsmall pressure into the fight."
+  },
+  {
+    "id": "sink_bless",
+    "name": "Sink Bless",
+    "type": "Kitchen",
+    "power": 0,
+    "accuracy": 96,
+    "priority": 1,
+    "status_effect": "Cleanse",
+    "tags": [
+      "heal",
+      "gross",
+      "cleanse"
+    ],
+    "description": "Sink Bless is a kitchen move that pushes cleanse pressure into the fight."
+  },
+  {
+    "id": "grease_bell",
+    "name": "Grease Bell",
+    "type": "Kitchen",
+    "power": 28,
+    "accuracy": 97,
+    "priority": 0,
+    "status_effect": "Slick",
+    "tags": [
+      "heal",
+      "gross",
+      "slick"
+    ],
+    "description": "Grease Bell is a kitchen move that pushes slick pressure into the fight."
+  },
+  {
+    "id": "mold_fridge",
+    "name": "Mold Fridge",
+    "type": "Kitchen",
+    "power": 29,
+    "accuracy": 98,
+    "priority": 0,
+    "status_effect": "Mold",
+    "tags": [
+      "heal",
+      "gross",
+      "mold"
+    ],
+    "description": "Mold Fridge is a kitchen move that pushes mold pressure into the fight."
+  },
+  {
+    "id": "rinse_job",
+    "name": "Rinse Job",
+    "type": "Kitchen",
+    "power": 0,
+    "accuracy": 99,
+    "priority": 1,
+    "status_effect": "PressureDown",
+    "tags": [
+      "heal",
+      "gross",
+      "pressuredown"
+    ],
+    "description": "Rinse Job is a kitchen move that pushes pressuredown pressure into the fight."
+  },
+  {
+    "id": "cup_nap",
+    "name": "Cup Nap",
+    "type": "Kitchen",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "HealMedium",
+    "tags": [
+      "heal",
+      "gross",
+      "healmedium"
+    ],
+    "description": "Cup Nap is a kitchen move that pushes healmedium pressure into the fight."
+  },
+  {
+    "id": "bug_soup",
+    "name": "Bug Soup",
+    "type": "Kitchen",
+    "power": 32,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "BugsUp",
+    "tags": [
+      "heal",
+      "gross",
+      "bugsup"
+    ],
+    "description": "Bug Soup is a kitchen move that pushes bugsup pressure into the fight."
+  },
+  {
+    "id": "lime_flick",
+    "name": "Lime Flick",
+    "type": "Kitchen",
+    "power": 33,
+    "accuracy": 96,
+    "priority": 0,
+    "status_effect": "Sour",
+    "tags": [
+      "heal",
+      "gross",
+      "sour"
+    ],
+    "description": "Lime Flick is a kitchen move that pushes sour pressure into the fight."
+  },
+  {
+    "id": "stale_mercy",
+    "name": "Stale Mercy",
+    "type": "Kitchen",
+    "power": 0,
+    "accuracy": 97,
+    "priority": 1,
+    "status_effect": "TremorDown",
+    "tags": [
+      "heal",
+      "gross",
+      "tremordown"
+    ],
+    "description": "Stale Mercy is a kitchen move that pushes tremordown pressure into the fight."
+  },
+  {
+    "id": "counter_spill",
+    "name": "Counter Spill",
+    "type": "Kitchen",
+    "power": 54,
+    "accuracy": 92,
+    "priority": 0,
+    "status_effect": "CupOverflow",
+    "tags": [
+      "heal",
+      "gross",
+      "cupoverflow"
+    ],
+    "description": "Counter Spill is a kitchen move that pushes cupoverflow pressure into the fight."
+  },
+  {
+    "id": "null_kiss",
+    "name": "Null Kiss",
+    "type": "Glitch",
+    "power": 26,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "Glitched",
+    "tags": [
+      "glitch",
+      "control",
+      "glitched"
+    ],
+    "description": "Null Kiss is a glitch move that pushes glitched pressure into the fight."
+  },
+  {
+    "id": "bad_pointer",
+    "name": "Bad Pointer",
+    "type": "Glitch",
+    "power": 27,
+    "accuracy": 96,
+    "priority": 1,
+    "status_effect": "Marked",
+    "tags": [
+      "glitch",
+      "control",
+      "marked"
+    ],
+    "description": "Bad Pointer is a glitch move that pushes marked pressure into the fight."
+  },
+  {
+    "id": "menu_rot",
+    "name": "Menu Rot",
+    "type": "Glitch",
+    "power": 28,
+    "accuracy": 97,
+    "priority": 1,
+    "status_effect": "Smear",
+    "tags": [
+      "glitch",
+      "control",
+      "smear"
+    ],
+    "description": "Menu Rot is a glitch move that pushes smear pressure into the fight."
+  },
+  {
+    "id": "cache_blink",
+    "name": "Cache Blink",
+    "type": "Glitch",
+    "power": 41,
+    "accuracy": 91,
+    "priority": 0,
+    "status_effect": "PowerSiphon",
+    "tags": [
+      "glitch",
+      "control",
+      "powersiphon"
+    ],
+    "description": "Cache Blink is a glitch move that pushes powersiphon pressure into the fight."
+  },
+  {
+    "id": "oracle_static",
+    "name": "Oracle Static",
+    "type": "Glitch",
+    "power": 30,
+    "accuracy": 99,
+    "priority": 0,
+    "status_effect": "AttentionUp",
+    "tags": [
+      "glitch",
+      "control",
+      "attentionup"
+    ],
+    "description": "Oracle Static is a glitch move that pushes attentionup pressure into the fight."
+  },
+  {
+    "id": "wrong_slot",
+    "name": "Wrong Slot",
+    "type": "Glitch",
+    "power": 31,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "VanityUp",
+    "tags": [
+      "glitch",
+      "control",
+      "vanityup"
+    ],
+    "description": "Wrong Slot is a glitch move that pushes vanityup pressure into the fight."
+  },
+  {
+    "id": "soft_lie",
+    "name": "Soft Lie",
+    "type": "Glitch",
+    "power": 32,
+    "accuracy": 95,
+    "priority": 0,
+    "status_effect": "ShameUp",
+    "tags": [
+      "glitch",
+      "control",
+      "shameup"
+    ],
+    "description": "Soft Lie is a glitch move that pushes shameup pressure into the fight."
+  },
+  {
+    "id": "save_scab",
+    "name": "Save Scab",
+    "type": "Glitch",
+    "power": 33,
+    "accuracy": 96,
+    "priority": 0,
+    "status_effect": "Dimmed",
+    "tags": [
+      "glitch",
+      "control",
+      "dimmed"
+    ],
+    "description": "Save Scab is a glitch move that pushes dimmed pressure into the fight."
+  },
+  {
+    "id": "cursor_bite",
+    "name": "Cursor Bite",
+    "type": "Glitch",
+    "power": 34,
+    "accuracy": 97,
+    "priority": 0,
+    "status_effect": "Jammed",
+    "tags": [
+      "glitch",
+      "control",
+      "jammed"
+    ],
+    "description": "Cursor Bite is a glitch move that pushes jammed pressure into the fight."
+  },
+  {
+    "id": "dream_fault",
+    "name": "Dream Fault",
+    "type": "Glitch",
+    "power": 35,
+    "accuracy": 98,
+    "priority": 0,
+    "status_effect": "TremorUp",
+    "tags": [
+      "glitch",
+      "control",
+      "tremorup"
+    ],
+    "description": "Dream Fault is a glitch move that pushes tremorup pressure into the fight."
+  },
+  {
+    "id": "acid_reflux",
+    "name": "Acid Reflux",
+    "type": "Slime",
+    "power": 45,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "CorrosionUp",
+    "tags": [
+      "acid",
+      "sludge"
+    ],
+    "description": "A burning burp that melts defense stats."
+  },
+  {
+    "id": "wire_whip",
+    "name": "Wire Whip",
+    "type": "Rust",
+    "power": 60,
+    "accuracy": 90,
+    "priority": 0,
+    "status_effect": "Flinch",
+    "tags": [
+      "rust",
+      "physical"
+    ],
+    "description": "Lashes out with exposed, sparking copper."
+  },
+  {
+    "id": "system_leech",
+    "name": "System Leech",
+    "type": "Feral",
+    "power": 20,
+    "accuracy": 100,
+    "priority": 0,
+    "status_effect": "BatteryDown",
+    "tags": [
+      "pressure",
+      "ui_attack"
+    ],
+    "description": "Saps HP and directly drains the Cursed Pakboy battery."
+  },
+  {
+    "id": "void_stare",
+    "name": "Void Stare",
+    "type": "Bell",
+    "power": 0,
+    "accuracy": 100,
+    "priority": 1,
+    "status_effect": "AccuracyDown",
+    "tags": [
+      "psych",
+      "creepy"
+    ],
+    "description": "A dead-eyed look that makes the target second-guess the next command."
+  }
+]

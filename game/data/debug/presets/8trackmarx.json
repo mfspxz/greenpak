@@ -1,0 +1,23 @@
+{
+  "current_scene_id": "8trackmarx_stage",
+  "current_map_id": "8trackmarx_stage",
+  "current_map_kind": "dungeon",
+  "player_position": {
+    "x": 18,
+    "y": 68
+  },
+  "flags": {
+    "mia_age": 27,
+    "cumdumstar_gz_cleared": true
+  },
+  "inventory": {
+    "battery_cell": 2,
+    "bio_battery": 1,
+    "pak_ball": 4
+  },
+  "objective_text": "Break the signal rhythm war.",
+  "objective_history": [
+    "Debug preset: 8TRACKMARX."
+  ],
+  "shame": 14
+}

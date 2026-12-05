@@ -1,0 +1,53 @@
+{
+  "map_cues": {
+    "dustcourt": "cue_dustcourt",
+    "dustcourt_verge": "cue_route_dustcourt_verge",
+    "ivy_lake": "cue_ivy_lake",
+    "ivy_causeway": "cue_route_ivy_causeway",
+    "spillwalk_spur": "cue_spillwalk_spur",
+    "false_care_ward": "cue_false_care_ward",
+    "cd_ease_aftercare": "cue_cd_ease_aftercare",
+    "saline_chapel": "cue_false_care_ward",
+    "bell_spec_archive_entry": "cue_bell_spec_archive",
+    "bell_spec_archive_stacks": "cue_bell_spec_archive",
+    "bell_spec_archive_annex": "cue_bell_spec_archive",
+    "bell_spec_archive_relic": "cue_bell_spec_archive",
+    "decomposition_town": "cue_decomposition_town",
+    "mourner_tramline": "cue_decomposition_town",
+    "relapse_square": "cue_decomposition_town",
+    "signal_swamp_boardwalk": "cue_signal_swamp",
+    "adstatic_marsh": "cue_signal_swamp",
+    "cumdumstar_gz_studio": "cue_cumdumstar_gz",
+    "8trackmarx_stage": "cue_8trackmarx_stage",
+    "pen15_klubs_lobby": "cue_pen15_klubs",
+    "master_quef_floor": "cue_pen15_klubs",
+    "final_descent_world": "cue_final_descent",
+    "final_descent_loop_a": "cue_final_descent",
+    "final_descent_loop_b": "cue_final_descent",
+    "oracle_atrium": "cue_oracle_tarotte",
+    "tarotte_engine": "cue_oracle_tarotte",
+    "installed_womb": "cue_mia_installed_truth",
+    "truth_static_court": "cue_oracle_tarotte",
+    "ng_plus_foyer": "cue_new_game_plus"
+  },
+  "boss_cues": {
+    "dll_do": "cue_dll_do_boss",
+    "master_quef": "cue_master_quef_boss",
+    "cd_ease_attendant": "cue_cd_ease_boss",
+    "receipt_warden": "cue_receipt_warden_boss",
+    "drippy_miniboss": "cue_drippy_miniboss",
+    "drippy_rematch": "cue_drippy_rematch",
+    "cumdumstar_gz": "cue_cumdumstar_boss",
+    "8trackmarx": "cue_8trackmarx_boss",
+    "master_quef_rematch": "cue_master_quef_rematch",
+    "oracle_tarotte_nexus": "cue_oracle_tarotte_nexus",
+    "mia_installed_truth": "cue_mia_installed_truth",
+    "pissinghoe_glitch": "cue_pissinghoe_glitch"
+  },
+  "system_cues": {
+    "battery_low": "cue_low_battery_layer",
+    "dream_terminal": "cue_terminal_ambience",
+    "death_point": "cue_death_point",
+    "new_game_plus_unlock": "cue_new_game_plus"
+  }
+}

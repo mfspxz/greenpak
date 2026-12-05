@@ -1,0 +1,167 @@
+{
+  "dustcourt_sign": [
+    "MIA ZAHOLE // AGE 27.",
+    "GREEN PAK STARTUP BOARD.",
+    "OBJECTIVE: GET TO BELL SPEC ARCHIVE AND STEAL BACK RECEIPT FANG."
+  ],
+  "dustcourt_scav": [
+    "Dustcourt eats batteries like wet candy.",
+    "If you see DLL.DO, ask clean."
+  ],
+  "dll_do_intro": [
+    "DLL.DO runs charge custody out of a dead kiosk.",
+    "Nobody leaves here with clean power."
+  ],
+  "dustcourt_battery_pickup": [
+    "You dig a Battery Cell out of a sticky tray."
+  ],
+  "dustcourt_rest": [
+    "Mia squats by the charger bench.",
+    "Party healed. Battery steadied a little."
+  ],
+  "verge_tutor": [
+    "Wild Mumons crawl the verge grass.",
+    "Weak ones catch easier when their HP is low."
+  ],
+  "verge_scrap_ball": [
+    "You find Scrap Balls under a damp brochure rack."
+  ],
+  "ivy_lake_healer": [
+    "Ivy Lake smells medicinal and wrong.",
+    "Nobody here says \"clinic\" with a straight face."
+  ],
+  "cd_ease_counter": [
+    "CD-EASE glows like a fake spa menu.",
+    "The service is never free, just delayed."
+  ],
+  "ivy_warning": [
+    "Bell Spec Archive is ahead.",
+    "The halls ring when the battery drops."
+  ],
+  "causeway_forced_warning": [
+    "The Causeway jolts the cartridge loose.",
+    "A plug warning crawls up the shell."
+  ],
+  "ivy_lake_heal": [
+    "Mia rinses the cup and catches her breath.",
+    "Party healed."
+  ],
+  "ivy_battery": [
+    "Someone left a Bio Battery in a reed basket."
+  ],
+  "master_quef_invite": [
+    "m@stER QUEF leaves a gross little invite behind.",
+    "Sticky velvet means the route is getting serious."
+  ],
+  "causeway_slime_rag": [
+    "You peel a Slime Rag off a rail post."
+  ],
+  "causeway_roamer_intro": [
+    "A lake roamer steps out of the reeds with wet static in her hands.",
+    "She's not moving unless you prove the cup can hold."
+  ],
+  "archive_switch": [
+    "You slap the archive panel until the gate coughs open.",
+    "Somewhere deeper in the stacks, something wakes up."
+  ],
+  "archive_keeper_intro": [
+    "A Bell Archive Keeper drags a cart across the aisle and blocks the path.",
+    "The stacks don't open for freeloaders."
+  ],
+  "archive_plug_fix": [
+    "You yank a Loose Cable out of a fan nest."
+  ],
+  "archive_entry_warning": [
+    "Archive power draw spikes instantly.",
+    "Mia can feel the battery dropping in her teeth."
+  ],
+  "archive_gate_locked": [
+    "The archive gate hums shut.",
+    "A nearby panel probably controls it."
+  ],
+  "archive_relic_warning": [
+    "The relic vault air is thick and wet.",
+    "Slime pressure starts climbing fast."
+  ],
+  "receipt_warden_intro": [
+    "Receipt Warden: No clean exit. Not from here."
+  ],
+  "death_point_gate": [
+    "The shell seam ahead is wrong.",
+    "Past this point, the cartridge stops pretending it will let you leave."
+  ],
+  "decomposition_town_intro": [
+    "Decomposition Town still remembers being a safe place.",
+    "It does not remember how to do the job."
+  ],
+  "decomposition_town_rest": [
+    "The room tries to soothe the shell.",
+    "The charge comes back sour and incomplete."
+  ],
+  "drippy_miniboss_intro": [
+    "Drippy slops out of a cracked service pod.",
+    "\"Here to help... he he.\""
+  ],
+  "drippy_rematch_intro": [
+    "Drippy is smaller now and somehow takes up more space.",
+    "The shell fogs over before he even speaks."
+  ],
+  "spillwalk_spur_sign": [
+    "SPILLWALK SPUR // GREASE TOLL ACTIVE // BATTERY BLOOD ONLY"
+  ],
+  "spillwalk_broker_intro": [
+    "Spillwalk Broker: You crossing clean? Then you ain't crossing right."
+  ],
+  "spillwalk_scrap_cache": [
+    "The cache coughs up something charged and a little damp."
+  ],
+  "false_care_counter": [
+    "The counter smells sterile in a way that feels expensive."
+  ],
+  "false_care_warning": [
+    "Mia: This place doesn't heal. It just changes the shape of the need."
+  ],
+  "false_care_patch": [
+    "A false-care tray slides out. The patch is warm, wet, and absolutely suspicious."
+  ],
+  "false_care_rest": [
+    "The ward smooths Mia out just enough to stay dangerous."
+  ],
+  "quef_bouncer_intro": [
+    "QUEF Bouncer: Velvet rules. Spillwalk opens only for girls with enough battery to humiliate themselves properly."
+  ],
+  "dll_do_recall_intro": [
+    "DLL.DO: Still crawling back for amperage. Predictable."
+  ],
+  "decomposition_terminal": [
+    "A blistered terminal blinks from underneath the civic rot."
+  ],
+  "decomposition_mourner": [
+    "Mourner: Nobody here got better. They just learned new menu shapes."
+  ],
+  "decomposition_battery": [
+    "The battery is swollen and rude, but it still holds a little fight."
+  ],
+  "final_descent_entry": [
+    "The final descent loops before Mia even takes the first step.",
+    "It already knows her trail."
+  ],
+  "final_descent_false_exit": [
+    "That exit used to mean something.",
+    "Now it only feeds the loop."
+  ],
+  "final_descent_safe_node": [
+    "The node pretends to be safe.",
+    "It still takes something on the way out."
+  ],
+  "memorial_prompt": [
+    "There is no clean continue from here."
+  ],
+  "placeholder_world_anchor": [
+    "This sector is blocked in, routed, and waiting for real content."
+  ],
+  "slice_complete": [
+    "Receipt Fang recovered.",
+    "Slice complete. The cartridge keeps breathing."
+  ]
+}

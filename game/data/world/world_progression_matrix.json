@@ -1,0 +1,19 @@
+{
+  "progression": [
+    {"step": 1, "requires": [], "unlocks": ["dustcourt", "dustcourt_verge"]},
+    {"step": 2, "requires": ["dustcourt_verge_clear"], "unlocks": ["ivy_lake", "ivy_causeway"]},
+    {"step": 3, "requires": ["ivy_lake_checkpoint_seen"], "unlocks": ["spillwalk_spur", "false_care_ward"]},
+    {"step": 4, "requires": ["archive_switch_on"], "unlocks": ["bell_spec_archive_relic"]},
+    {"step": 5, "requires": ["receipt_fang_acquired"], "unlocks": ["decomposition_town"]},
+    {"step": 6, "requires": ["death_point_crossed"], "unlocks": ["final_descent_world"]},
+    {"step": 7, "requires": ["final_descent_completed"], "unlocks": ["signal_swamp_boardwalk", "pen15_klubs_lobby"]},
+    {"step": 8, "requires": ["drippy_rematch_cleared"], "unlocks": ["oracle_threshold", "oracle_atrium", "tarotte_engine", "installed_womb", "truth_static_court"]},
+    {"step": 9, "requires": ["mia_installed_truth_cleared", "memorial_written"], "unlocks": ["ng_plus_foyer", "oracle_mirror_verge", "installed_dustcourt"]}
+  ],
+  "faction_pressure": [
+    {"faction": "dll_do", "meters": ["battery", "shame"]},
+    {"faction": "master_quef", "meters": ["attention", "vanity", "slime"]},
+    {"faction": "cd_ease_attendant", "meters": ["attention", "vanity", "battery"]},
+    {"faction": "drippy", "meters": ["shell_corruption", "shame", "stalked"]}
+  ]
+}

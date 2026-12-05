@@ -1,0 +1,22 @@
+{
+  "source": "gemini_move_inbox",
+  "new_move_count": 4,
+  "new_move_ids": [
+    "acid_reflux",
+    "wire_whip",
+    "system_leech",
+    "void_stare"
+  ],
+  "species_assignments": {
+    "parlor_lichen": "acid_reflux",
+    "vape_lament": "wire_whip",
+    "battery_penance": "system_leech",
+    "chorus_leech": "void_stare"
+  },
+  "effect_aliases": {
+    "CorrosionUp": "stronger Corrode",
+    "Flinch": "Stunned plus Shaken",
+    "BatteryDown": "device battery drain plus small leech",
+    "AccuracyDown": "accuracy penalty plus Shaken"
+  }
+}

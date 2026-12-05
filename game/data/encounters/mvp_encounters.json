@@ -1,0 +1,1022 @@
+{
+  "false_care_ward": [
+    {
+      "species_id": "cdeel",
+      "weight": 11,
+      "exp_reward": 13,
+      "role": "support",
+      "reward_items": [
+        {
+          "item_id": "bug_salt",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "spa_ticklet",
+      "weight": 12,
+      "exp_reward": 13,
+      "role": "support",
+      "reward_items": [
+        {
+          "item_id": "snack_heal",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "vendo_leech",
+      "weight": 10,
+      "exp_reward": 13,
+      "role": "static",
+      "reward_items": [
+        {
+          "item_id": "battery_cell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "receipt_wasp",
+      "weight": 8,
+      "exp_reward": 14,
+      "role": "trick"
+    },
+    {
+      "species_id": "eyelug",
+      "weight": 7,
+      "exp_reward": 14,
+      "role": "trick"
+    },
+    {
+      "species_id": "cup_scab",
+      "weight": 5,
+      "exp_reward": 15,
+      "role": "mold",
+      "reward_items": [
+        {
+          "item_id": "slime_patch",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "saline_shrew",
+      "weight": 6,
+      "exp_reward": 13,
+      "role": "support"
+    },
+    {
+      "species_id": "gauze_gator",
+      "weight": 5,
+      "exp_reward": 14,
+      "role": "predator"
+    },
+    {
+      "species_id": "syrup_tick",
+      "weight": 5,
+      "exp_reward": 13,
+      "role": "mold"
+    },
+    {
+      "species_id": "clinic_ferret",
+      "weight": 3,
+      "exp_reward": 15,
+      "role": "static"
+    },
+    {
+      "species_id": "aftercare_amoeba",
+      "weight": 5,
+      "exp_reward": 13,
+      "role": "support"
+    },
+    {
+      "species_id": "chapel_mildew",
+      "weight": 2,
+      "exp_reward": 15,
+      "role": "mold"
+    }
+  ],
+  "spillwalk_spur": [
+    {
+      "species_id": "lounge_larva",
+      "weight": 13,
+      "exp_reward": 12,
+      "role": "mold",
+      "reward_items": [
+        {
+          "item_id": "slime_patch",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "motel_mite",
+      "weight": 12,
+      "exp_reward": 12,
+      "role": "predator"
+    },
+    {
+      "species_id": "cable_gob",
+      "weight": 10,
+      "exp_reward": 13,
+      "role": "static",
+      "reward_items": [
+        {
+          "item_id": "loose_cable",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "vendo_leech",
+      "weight": 11,
+      "exp_reward": 12,
+      "role": "support",
+      "reward_items": [
+        {
+          "item_id": "battery_cell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "receipt_wasp",
+      "weight": 9,
+      "exp_reward": 13,
+      "role": "trick",
+      "reward_items": [
+        {
+          "item_id": "bell_ball",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "boggob",
+      "weight": 8,
+      "exp_reward": 12,
+      "role": "brute"
+    },
+    {
+      "species_id": "lintimp",
+      "weight": 7,
+      "exp_reward": 13,
+      "role": "trick"
+    },
+    {
+      "species_id": "cup_scab",
+      "weight": 4,
+      "exp_reward": 15,
+      "role": "mold",
+      "reward_items": [
+        {
+          "item_id": "slime_rag",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "velourmaggot",
+      "weight": 7,
+      "exp_reward": 13,
+      "role": "mold"
+    },
+    {
+      "species_id": "minibar_mink",
+      "weight": 6,
+      "exp_reward": 13,
+      "role": "predator"
+    },
+    {
+      "species_id": "ashtray_ape",
+      "weight": 3,
+      "exp_reward": 15,
+      "role": "brute"
+    },
+    {
+      "species_id": "lobby_lurker",
+      "weight": 5,
+      "exp_reward": 14,
+      "role": "trick"
+    },
+    {
+      "species_id": "keycard_krill",
+      "weight": 5,
+      "exp_reward": 13,
+      "role": "static"
+    },
+    {
+      "species_id": "chaise_ghast",
+      "weight": 2,
+      "exp_reward": 15,
+      "role": "support"
+    },
+    {
+      "species_id": "sludge_soror",
+      "weight": 3,
+      "exp_reward": 14,
+      "role": "support"
+    },
+    {
+      "species_id": "hostel_hoof",
+      "weight": 4,
+      "exp_reward": 13,
+      "role": "brute"
+    },
+    {
+      "species_id": "booth_banshee",
+      "weight": 2,
+      "exp_reward": 15,
+      "role": "trick"
+    }
+  ],
+  "spillwalk": [
+    {
+      "species_id": "spec_bell",
+      "weight": 12,
+      "exp_reward": 11,
+      "role": "support",
+      "reward_items": [
+        {
+          "item_id": "bell_ball",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "garbage_truk",
+      "weight": 10,
+      "exp_reward": 12,
+      "role": "brute",
+      "reward_items": [
+        {
+          "item_id": "battery_cell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "hilo_tick",
+      "weight": 11,
+      "exp_reward": 12,
+      "role": "static",
+      "reward_items": [
+        {
+          "item_id": "bio_battery",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "lounge_larva",
+      "weight": 11,
+      "exp_reward": 12,
+      "role": "mold",
+      "reward_items": [
+        {
+          "item_id": "slime_patch",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "grubsack",
+      "weight": 10,
+      "exp_reward": 12,
+      "role": "mold"
+    },
+    {
+      "species_id": "lintimp",
+      "weight": 9,
+      "exp_reward": 13,
+      "role": "trick"
+    },
+    {
+      "species_id": "boggob",
+      "weight": 10,
+      "exp_reward": 12,
+      "role": "brute"
+    },
+    {
+      "species_id": "archive_mold",
+      "weight": 9,
+      "exp_reward": 13,
+      "role": "mold",
+      "reward_items": [
+        {
+          "item_id": "bug_salt",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "swampdad",
+      "weight": 7,
+      "exp_reward": 14,
+      "role": "predator"
+    },
+    {
+      "species_id": "nemesis_gemini_flux",
+      "weight": 3,
+      "exp_reward": 16,
+      "role": "trick",
+      "reward_items": [
+        {
+          "item_id": "bio_battery",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "funeral_chime",
+      "weight": 5,
+      "exp_reward": 13,
+      "role": "support"
+    },
+    {
+      "species_id": "copyleft_drake",
+      "weight": 6,
+      "exp_reward": 13,
+      "role": "predator"
+    },
+    {
+      "species_id": "stamp_louse",
+      "weight": 6,
+      "exp_reward": 13,
+      "role": "trick"
+    },
+    {
+      "species_id": "docket_newt",
+      "weight": 5,
+      "exp_reward": 13,
+      "role": "trick"
+    },
+    {
+      "species_id": "drawer_ghoul",
+      "weight": 5,
+      "exp_reward": 13,
+      "role": "brute"
+    },
+    {
+      "species_id": "catalog_slug",
+      "weight": 5,
+      "exp_reward": 12,
+      "role": "support"
+    },
+    {
+      "species_id": "carbon_moth",
+      "weight": 4,
+      "exp_reward": 13,
+      "role": "trick"
+    },
+    {
+      "species_id": "index_imp",
+      "weight": 2,
+      "exp_reward": 15,
+      "role": "trick"
+    },
+    {
+      "species_id": "mire_monk",
+      "weight": 4,
+      "exp_reward": 14,
+      "role": "support"
+    },
+    {
+      "species_id": "tapewormhole",
+      "weight": 3,
+      "exp_reward": 14,
+      "role": "trick"
+    },
+    {
+      "species_id": "billbug",
+      "weight": 4,
+      "exp_reward": 12,
+      "role": "trick"
+    },
+    {
+      "species_id": "booth_banshee",
+      "weight": 2,
+      "exp_reward": 15,
+      "role": "support"
+    },
+    {
+      "species_id": "rustvestor",
+      "weight": 3,
+      "exp_reward": 13,
+      "role": "brute"
+    }
+  ],
+  "ivy_causeway": [
+    {
+      "species_id": "snake_slake",
+      "weight": 6,
+      "exp_reward": 9,
+      "role": "brute"
+    },
+    {
+      "species_id": "fur_eel",
+      "weight": 13,
+      "exp_reward": 10,
+      "role": "trick",
+      "reward_items": [
+        {
+          "item_id": "snack_heal",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "slurm_limon",
+      "weight": 14,
+      "exp_reward": 10,
+      "role": "mold",
+      "reward_items": [
+        {
+          "item_id": "slime_rag",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "cdeel",
+      "weight": 12,
+      "exp_reward": 11,
+      "role": "support",
+      "reward_items": [
+        {
+          "item_id": "loose_cable",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "dampurr",
+      "weight": 12,
+      "exp_reward": 10,
+      "role": "predator"
+    },
+    {
+      "species_id": "plugroach",
+      "weight": 10,
+      "exp_reward": 11,
+      "role": "static",
+      "reward_items": [
+        {
+          "item_id": "battery_cell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "cansprout",
+      "weight": 10,
+      "exp_reward": 10,
+      "role": "support",
+      "reward_items": [
+        {
+          "item_id": "snack_heal",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "rotbun",
+      "weight": 10,
+      "exp_reward": 11,
+      "role": "predator"
+    },
+    {
+      "species_id": "eyelug",
+      "weight": 6,
+      "exp_reward": 12,
+      "role": "trick"
+    },
+    {
+      "species_id": "moldmutt",
+      "weight": 8,
+      "exp_reward": 10,
+      "role": "mold"
+    },
+    {
+      "species_id": "drainwink",
+      "weight": 8,
+      "exp_reward": 10,
+      "role": "trick"
+    },
+    {
+      "species_id": "puddlepup",
+      "weight": 6,
+      "exp_reward": 9,
+      "role": "brute"
+    },
+    {
+      "species_id": "algae_angel",
+      "weight": 7,
+      "exp_reward": 11,
+      "role": "support"
+    },
+    {
+      "species_id": "reed_runt",
+      "weight": 6,
+      "exp_reward": 10,
+      "role": "brute"
+    },
+    {
+      "species_id": "tolltoad",
+      "weight": 5,
+      "exp_reward": 11,
+      "role": "brute"
+    },
+    {
+      "species_id": "brine_brat",
+      "weight": 5,
+      "exp_reward": 10,
+      "role": "mold"
+    },
+    {
+      "species_id": "hose_hag",
+      "weight": 3,
+      "exp_reward": 13,
+      "role": "static"
+    },
+    {
+      "species_id": "plaque_hare",
+      "weight": 5,
+      "exp_reward": 11,
+      "role": "predator"
+    },
+    {
+      "species_id": "rindwitch",
+      "weight": 4,
+      "exp_reward": 11,
+      "role": "support"
+    },
+    {
+      "species_id": "copier_crow",
+      "weight": 4,
+      "exp_reward": 11,
+      "role": "trick"
+    },
+    {
+      "species_id": "inkeel",
+      "weight": 3,
+      "exp_reward": 12,
+      "role": "trick"
+    }
+  ],
+  "dustcourt_verge": [
+    {
+      "species_id": "snake_slake",
+      "weight": 18,
+      "exp_reward": 7,
+      "role": "brute"
+    },
+    {
+      "species_id": "gudg0y",
+      "weight": 15,
+      "exp_reward": 8,
+      "role": "predator",
+      "reward_items": [
+        {
+          "item_id": "snack_heal",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "plug_slug",
+      "weight": 14,
+      "exp_reward": 8,
+      "role": "static",
+      "reward_items": [
+        {
+          "item_id": "battery_cell",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "bugcell",
+      "weight": 12,
+      "exp_reward": 9,
+      "role": "static",
+      "reward_items": [
+        {
+          "item_id": "bug_salt",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "slorbunk",
+      "weight": 12,
+      "exp_reward": 8,
+      "role": "brute"
+    },
+    {
+      "species_id": "cupslug",
+      "weight": 10,
+      "exp_reward": 7,
+      "role": "support",
+      "reward_items": [
+        {
+          "item_id": "slime_rag",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "stinkit",
+      "weight": 10,
+      "exp_reward": 8,
+      "role": "predator"
+    },
+    {
+      "species_id": "puddlepup",
+      "weight": 9,
+      "exp_reward": 7,
+      "role": "brute"
+    },
+    {
+      "species_id": "drainwink",
+      "weight": 8,
+      "exp_reward": 9,
+      "role": "trick"
+    },
+    {
+      "species_id": "moldmutt",
+      "weight": 6,
+      "exp_reward": 10,
+      "role": "mold",
+      "reward_items": [
+        {
+          "item_id": "snack_heal",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "species_id": "sump_snail",
+      "weight": 7,
+      "exp_reward": 8,
+      "role": "brute"
+    },
+    {
+      "species_id": "curbleat",
+      "weight": 6,
+      "exp_reward": 8,
+      "role": "predator"
+    },
+    {
+      "species_id": "pumpgland",
+      "weight": 5,
+      "exp_reward": 9,
+      "role": "static"
+    },
+    {
+      "species_id": "scumprite",
+      "weight": 5,
+      "exp_reward": 8,
+      "role": "trick"
+    },
+    {
+      "species_id": "billbug",
+      "weight": 5,
+      "exp_reward": 8,
+      "role": "trick"
+    },
+    {
+      "species_id": "vellumpup",
+      "weight": 5,
+      "exp_reward": 8,
+      "role": "predator"
+    },
+    {
+      "species_id": "spigot_kid",
+      "weight": 5,
+      "exp_reward": 8,
+      "role": "static"
+    }
+  ],
+  "signal_swamp": [
+    {
+      "species_id": "adslug",
+      "weight": 12,
+      "exp_reward": 16,
+      "role": "trick"
+    },
+    {
+      "species_id": "vape_lament",
+      "weight": 10,
+      "exp_reward": 17,
+      "role": "static"
+    },
+    {
+      "species_id": "chorus_leech",
+      "weight": 9,
+      "exp_reward": 17,
+      "role": "support"
+    },
+    {
+      "species_id": "septic_emoji",
+      "weight": 8,
+      "exp_reward": 18,
+      "role": "trick"
+    },
+    {
+      "species_id": "grim_canary",
+      "weight": 6,
+      "exp_reward": 19,
+      "role": "predator"
+    },
+    {
+      "species_id": "prong_choir",
+      "weight": 4,
+      "exp_reward": 20,
+      "role": "boss"
+    },
+    {
+      "species_id": "ampnewt",
+      "weight": 5,
+      "exp_reward": 18,
+      "role": "static"
+    },
+    {
+      "species_id": "promo_tick",
+      "weight": 7,
+      "exp_reward": 17,
+      "role": "trick"
+    },
+    {
+      "species_id": "booth_banshee",
+      "weight": 4,
+      "exp_reward": 18,
+      "role": "support"
+    },
+    {
+      "species_id": "receipt_aphid",
+      "weight": 6,
+      "exp_reward": 18,
+      "role": "trick"
+    },
+    {
+      "species_id": "romance_gland",
+      "weight": 4,
+      "exp_reward": 22,
+      "role": "trick"
+    },
+    {
+      "species_id": "selfieghast",
+      "weight": 5,
+      "exp_reward": 21,
+      "role": "trick"
+    },
+    {
+      "species_id": "volt_choir",
+      "weight": 3,
+      "exp_reward": 24,
+      "role": "static"
+    }
+  ],
+  "leisure_rot": [
+    {
+      "species_id": "parlor_lichen",
+      "weight": 12,
+      "exp_reward": 16,
+      "role": "mold"
+    },
+    {
+      "species_id": "grudge_roach",
+      "weight": 11,
+      "exp_reward": 17,
+      "role": "predator"
+    },
+    {
+      "species_id": "fiberglass_fawn",
+      "weight": 9,
+      "exp_reward": 18,
+      "role": "brute"
+    },
+    {
+      "species_id": "doom_qtip",
+      "weight": 8,
+      "exp_reward": 16,
+      "role": "trick"
+    },
+    {
+      "species_id": "mucus_deacon",
+      "weight": 7,
+      "exp_reward": 18,
+      "role": "support"
+    },
+    {
+      "species_id": "angel_of_mildew",
+      "weight": 3,
+      "exp_reward": 21,
+      "role": "boss"
+    },
+    {
+      "species_id": "ashtray_ape",
+      "weight": 6,
+      "exp_reward": 17,
+      "role": "brute"
+    },
+    {
+      "species_id": "hostel_hoof",
+      "weight": 7,
+      "exp_reward": 17,
+      "role": "brute"
+    },
+    {
+      "species_id": "scar_motel",
+      "weight": 5,
+      "exp_reward": 22,
+      "role": "mold"
+    },
+    {
+      "species_id": "wound_fawn",
+      "weight": 6,
+      "exp_reward": 20,
+      "role": "predator"
+    },
+    {
+      "species_id": "romance_gland",
+      "weight": 4,
+      "exp_reward": 22,
+      "role": "support"
+    },
+    {
+      "species_id": "queue_maggot",
+      "weight": 7,
+      "exp_reward": 18,
+      "role": "trick"
+    }
+  ],
+  "final_descent": [
+    {
+      "species_id": "snailshame",
+      "weight": 11,
+      "exp_reward": 18,
+      "role": "support"
+    },
+    {
+      "species_id": "slug_judge",
+      "weight": 8,
+      "exp_reward": 20,
+      "role": "brute"
+    },
+    {
+      "species_id": "gallowplug",
+      "weight": 7,
+      "exp_reward": 19,
+      "role": "static"
+    },
+    {
+      "species_id": "rathole_oracle",
+      "weight": 6,
+      "exp_reward": 20,
+      "role": "trick"
+    },
+    {
+      "species_id": "battery_penance",
+      "weight": 5,
+      "exp_reward": 21,
+      "role": "boss"
+    },
+    {
+      "species_id": "womb_cache",
+      "weight": 4,
+      "exp_reward": 21,
+      "role": "support"
+    },
+    {
+      "species_id": "dirt_dualsoul",
+      "weight": 3,
+      "exp_reward": 22,
+      "role": "trick"
+    },
+    {
+      "species_id": "loopleech",
+      "weight": 5,
+      "exp_reward": 19,
+      "role": "mold"
+    },
+    {
+      "species_id": "krawktopus",
+      "weight": 3,
+      "exp_reward": 28,
+      "role": "boss"
+    },
+    {
+      "species_id": "tonguetackle",
+      "weight": 5,
+      "exp_reward": 24,
+      "role": "predator"
+    },
+    {
+      "species_id": "civic_ulcer",
+      "weight": 5,
+      "exp_reward": 22,
+      "role": "mold"
+    },
+    {
+      "species_id": "socket_widow",
+      "weight": 4,
+      "exp_reward": 25,
+      "role": "static"
+    },
+    {
+      "species_id": "battery_bride",
+      "weight": 2,
+      "exp_reward": 30,
+      "role": "boss"
+    },
+    {
+      "species_id": "drippy_presence",
+      "weight": 2,
+      "exp_reward": 32,
+      "role": "boss"
+    }
+  ],
+  "oracle_tarotte": [
+    {
+      "species_id": "oracle_phlegm",
+      "weight": 10,
+      "exp_reward": 22,
+      "role": "boss"
+    },
+    {
+      "species_id": "tarot_larva",
+      "weight": 10,
+      "exp_reward": 21,
+      "role": "trick"
+    },
+    {
+      "species_id": "beak_static",
+      "weight": 8,
+      "exp_reward": 22,
+      "role": "static"
+    },
+    {
+      "species_id": "tarotte_bristle",
+      "weight": 8,
+      "exp_reward": 21,
+      "role": "trick"
+    },
+    {
+      "species_id": "screen_rictus",
+      "weight": 6,
+      "exp_reward": 22,
+      "role": "predator"
+    },
+    {
+      "species_id": "dirt_dualsoul",
+      "weight": 4,
+      "exp_reward": 23,
+      "role": "trick"
+    },
+    {
+      "species_id": "asscream_saint",
+      "weight": 2,
+      "exp_reward": 24,
+      "role": "boss"
+    },
+    {
+      "species_id": "oracle_lint",
+      "weight": 7,
+      "exp_reward": 20,
+      "role": "support"
+    },
+    {
+      "species_id": "tarotte_nurse",
+      "weight": 5,
+      "exp_reward": 25,
+      "role": "support"
+    },
+    {
+      "species_id": "swill_sibyl",
+      "weight": 5,
+      "exp_reward": 25,
+      "role": "support"
+    },
+    {
+      "species_id": "slurm_factor",
+      "weight": 3,
+      "exp_reward": 30,
+      "role": "boss"
+    },
+    {
+      "species_id": "dripphora",
+      "weight": 7,
+      "exp_reward": 22,
+      "role": "trick"
+    },
+    {
+      "species_id": "drippy_presence",
+      "weight": 2,
+      "exp_reward": 32,
+      "role": "boss"
+    }
+  ]
+}

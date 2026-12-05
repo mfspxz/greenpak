@@ -1,0 +1,20 @@
+[
+  {
+    "id": "dustcourt",
+    "name": "Dustcourt",
+    "summary": "Starter town under dead food-court lights.",
+    "services": ["lab", "healer", "shop", "battery_broker"]
+  },
+  {
+    "id": "ivy_lake",
+    "name": "Ivy Lake",
+    "summary": "Wet green lake town full of reeds, gossip, and snake-slake sightings.",
+    "services": ["shop", "fishing", "false_care"]
+  },
+  {
+    "id": "decomposition_town",
+    "name": "Decomposition Town",
+    "summary": "A civic corpse pretending to be a checkpoint.",
+    "services": ["degraded_rest", "drippy_rematch", "dream_terminal"]
+  }
+]

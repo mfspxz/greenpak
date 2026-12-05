@@ -1,0 +1,47 @@
+{
+  "battle_profiles": [
+    {
+      "id": "battle_rear_low_default",
+      "camera_rule": "low_rear_up_angle",
+      "hitbox_hooks": ["enemy_hurtbox_core", "enemy_hurtbox_head", "mia_hurtbox_core", "cup_hitbox"],
+      "physics_hooks": ["slime_arc", "drip_fall", "impact_push", "screen_shake_light"],
+      "animation_notifies": ["on_cast_start", "on_cast_release", "on_enemy_hit", "on_miss_land"]
+    },
+    {
+      "id": "battle_drippy_breach",
+      "camera_rule": "rear_low_plus_ui_intrusion",
+      "hitbox_hooks": ["drippy_body", "drippy_shell", "drippy_spill"],
+      "physics_hooks": ["smear_slide", "contaminate_ui", "shake_clear_prompt", "screen_shake_medium"],
+      "animation_notifies": ["on_intrusion_start", "on_shrinkage_spray", "on_breach_hit"]
+    },
+    {
+      "id": "battle_oracle_nexus",
+      "camera_rule": "rear_low_truth_breach",
+      "hitbox_hooks": ["oracle_core", "oracle_panel", "oracle_echo"],
+      "physics_hooks": ["tarot_card_fall", "signal_ripple", "gravity_pull", "screen_shake_heavy"],
+      "animation_notifies": ["on_phase_shift", "on_truth_reveal", "on_recursion_start"]
+    }
+  ],
+  "field_profiles": [
+    {
+      "id": "overworld_standard",
+      "collision_hooks": ["npc_body", "gate_blocker", "item_pickup", "encounter_grass"],
+      "physics_hooks": ["slime_trail_tick", "battery_drain_step", "warning_popup_anchor"]
+    },
+    {
+      "id": "overworld_stalked",
+      "collision_hooks": ["stalker_spawn", "stalker_recontact", "smear_field_zone"],
+      "physics_hooks": ["predator_lock_ping", "trail_up_pulse", "camera_jolt_small"]
+    },
+    {
+      "id": "final_descent",
+      "collision_hooks": ["false_exit_gate", "oracle_lock", "death_point_barrier"],
+      "physics_hooks": ["brownout_flicker", "gravity_drag", "screen_bleed", "camera_jolt_heavy"]
+    }
+  ],
+  "team_notes": {
+    "animation_team": "Every boss and battle profile should wire notifies by symbolic hook name before final animation assets exist.",
+    "art_team": "Hitbox and physics hook ids are naming contracts, not final VFX.",
+    "engineering": "Hooks must remain data-driven so scenes can swap profiles without code rewrites."
+  }
+}
