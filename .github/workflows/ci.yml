@@ -1,0 +1,25 @@
+name: godot-fixture
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Download pinned official Godot
+        run: |
+          mkdir -p "$RUNNER_TEMP/godot"
+          curl --fail --location --retry 2 --max-time 120 \
+            https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_linux.x86_64.zip \
+            --output "$RUNNER_TEMP/godot/godot.zip"
+          cd "$RUNNER_TEMP/godot"
+          echo '7de56444b130b10af84d19c7e0cf63cf9e9937ee4ba94364c3b7dd114253ca21  godot.zip' | sha256sum --check
+          unzip -q godot.zip
+      - name: Run fresh scene-flow verification
+        run: sh verify.sh "$RUNNER_TEMP/godot/Godot_v4.3-stable_linux.x86_64"
