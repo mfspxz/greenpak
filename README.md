@@ -24,10 +24,13 @@ Verified by the RFC-GAME-0044 scene-flow acceptance harness:
 
 ## Run it
 
-- Engine: Godot **4.3.stable** (Linux binary in `engine/`, gitignored;
-  provenance + sha256 in `receipts/BUILD-LOG.md`).
-- `./engine/Godot_v4.3-stable_linux.x86_64 --path game`
-- Or open `game/project.godot` in any Godot 4.3+ editor.
+- A fresh clone does not include the gitignored engine. Download [official
+  Godot 4.3.stable](https://github.com/godotengine/godot/releases/tag/4.3-stable)
+  for your platform.
+- Linux x86-64 release archive SHA-256:
+  `7de56444b130b10af84d19c7e0cf63cf9e9937ee4ba94364c3b7dd114253ca21`.
+- Run `godot --path game` (or use the downloaded executable's path), or
+  open `game/project.godot` in a Godot 4.3 editor.
 
 ## Controls
 
@@ -42,12 +45,24 @@ Verified by the RFC-GAME-0044 scene-flow acceptance harness:
 
 ## Verify
 
-```bash
-engine/Godot_v4.3-stable_linux.x86_64 --headless --path game --script res://tools/validate_data.gd
-engine/Godot_v4.3-stable_linux.x86_64 --headless --path game --script res://tools/validate_assets.gd
-engine/Godot_v4.3-stable_linux.x86_64 --headless --path game --script res://tools/run_smoke_tests.gd
-engine/Godot_v4.3-stable_linux.x86_64 --headless --path game res://tests/scene_flow/SmokeHarness.tscn -- --smoke
+On Linux, with the official pinned Godot binary, Python 3 and GNU timeout:
+
+```sh
+sh verify.sh /path/to/Godot_v4.3-stable_linux.x86_64
 ```
+
+The script runs a clean import, data and asset validators, and the real
+scene-flow harness in an isolated copy. It rejects script errors and checks
+a fresh receipt contains every one of STEP-001…STEP-010 with a passing
+result, zero failures, and a completed slice. Your saved game and committed
+receipts are not modified. GitHub Actions uses the same SHA-256-pinned engine.
+
+The legacy standalone `tools/run_smoke_tests.gd` resource-loading check is
+not a script compilation test: autoload names are unavailable in that mode.
+Do not interpret its exit status as a clean game boot. The verification
+above uses the actual project scene flow rather than this legacy proxy.
+Known corpus findings are preserved; this is not a claim of error-free
+shutdown or exhaustive gameplay testing.
 
 Save data: `user://miazahole_green_pak_save.json`.
 
